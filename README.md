@@ -1,0 +1,9 @@
+# Consejo de Libros 2027 / The Book Council 2027
+
+**ES:** Planificador 2027 gratis, en español e inglés. Eliges entre 6 libros y 3 estudios, respondes unas preguntas y obtienes un plan para usar cada día o imprimir. Sin cuenta: tus respuestas se guardan solo en tu navegador.
+
+**EN:** A free 2027 planner in Spanish and English. Choose from 6 books and 3 studies, answer a few questions and get a plan to use every day or print. No account: your answers are saved only in your browser.
+
+- Todo está en `index.html`. Descárgalo y ábrelo. / Everything is in `index.html`. Download it and open it.
+- Idioma directo / Direct language link: `?lang=es`, `?lang=en`
+- Proyecto independiente, sin afiliación con los autores o editoriales. / Independent project, not affiliated with the authors or publishers.
