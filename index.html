@@ -84,8 +84,19 @@ main{padding-block:20px 72px}
 label,.lab{display:grid;gap:7px;font-weight:600}
 input:not([type=file]),select,textarea{width:100%;min-height:54px;border:2px solid transparent;border-radius:16px;padding:10px 18px;background:#fbf1ee;font-weight:500}
 input:focus,textarea:focus,select:focus{border-color:var(--coral);background:#fff;outline:0}
+.mw{position:relative;display:block}.mw input:not([type=file]),.mw textarea{padding-right:58px}.mic{position:absolute;right:6px;top:6px;width:44px;height:42px;border-radius:13px;display:grid;place-items:center;color:var(--coral)}.mic:hover{background:var(--tint)}.mic.on{background:var(--coral);color:#fff}
+.actc{background:#fbf1ee;border-radius:20px;padding:10px;display:grid;gap:10px}.actc input:not([type=file]){background:#fff}.actd{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:0 4px 4px}.dots{display:flex;gap:5px}.dot{width:40px;height:40px;border-radius:50%;background:#fff;font-weight:600;font-size:15px;color:var(--soft)}.dot[aria-pressed=true]{background:var(--coral);color:#fff}
+label.tm{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--soft)}.tm input:not([type=file]){min-height:42px;width:156px;padding:6px 10px;border-radius:12px}
+.ideas{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ideas .small{width:100%}.idea{min-height:42px;padding:6px 16px;border-radius:99px;border:2px dashed #e5b9ab;font-size:15.5px;font-weight:500;text-align:left}.idea:hover{background:var(--tint)}
+.err{background:#ffdcd2;color:#8f2a17;border-radius:16px;padding:14px 18px;font-weight:600}
+.gbar{background:var(--coral);color:#fff;border-radius:26px;padding:22px 26px;display:grid;gap:8px;box-shadow:var(--sh)}.gbar strong{font:700 clamp(25px,3.4vw,36px)/1.12 var(--disp);overflow-wrap:anywhere}.gbar .link{color:#fff}
+.how{list-style:none;margin:0;padding:0 4px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px 22px}.how li{display:flex;gap:12px;font-size:16px}.how i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--sun);font:700 16px/30px var(--disp);text-align:center}
+.wk{display:grid;gap:8px}.wk>div{display:grid;grid-template-columns:128px 1fr;gap:4px 16px;background:#fbf1ee;border-radius:16px;padding:13px 18px;align-items:baseline}.wk .all{background:#fff0c9}.wk .now{box-shadow:inset 0 0 0 2px var(--coral)}.wk p+p{margin-top:7px}.wk p{font-weight:600;overflow-wrap:anywhere}.wk time{color:#8f2a17;margin-right:4px}.wk small{font-weight:500;color:var(--soft);font-size:15px}.wk .foc{background:#dff0ee;color:#0b4f5a;border-radius:99px;padding:2px 10px;white-space:nowrap}.wk .free{font-weight:400;color:var(--soft)}
+.folds{display:grid;gap:12px}.folds .fold{margin:0}.fold .in{padding:2px 22px 22px;display:grid;gap:16px}.fold summary{font-size:18px}.ol{margin:0;padding-left:22px;font-weight:600}.ol li{margin:6px 0}
+.cyc label{background:#fbf1ee;border-radius:18px;padding:14px;align-content:start}.cyc input:not([type=file]){background:#fff}.day.pl:not([aria-pressed=true]){background:#ffd9cb;color:#6d2415}
+.todo small .ic{color:var(--coral)}
 textarea{min-height:130px;resize:vertical}::placeholder{color:#836f86;opacity:1;font-weight:400}
-.act{display:grid;grid-template-columns:1fr 128px;gap:10px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 /* app shell */
 .app{display:grid;grid-template-columns:212px minmax(0,1fr);gap:30px;align-items:start}
 .nav{position:sticky;top:96px;display:grid;gap:6px;margin-top:20px}
@@ -93,9 +104,9 @@ textarea{min-height:130px;resize:vertical}::placeholder{color:#836f86;opacity:1;
 .nav button:hover{background:#fff}.nav [aria-current]{background:#fff;color:var(--coral);box-shadow:var(--sh)}
 .sheet{display:grid;gap:22px;padding-top:20px}
 .card{background:#fff;border-radius:26px;padding:24px;box-shadow:var(--sh);display:grid;gap:14px;align-content:start}
-.card.warm{background:var(--tint)}.card.dark{background:var(--ink);color:#fff}.card.dark .small,.card.dark .tags{color:#dccbe2}
+.card.warm{background:var(--tint)}.warm .btn.alt{background:#fff}.card.dark{background:var(--ink);color:#fff}.card.dark .small,.card.dark .tags{color:#dccbe2}
 .cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}.cols>div{display:grid;gap:22px}.cols>div:empty{display:none}.cols>div:empty+div{grid-column:1/-1}
-.hero{position:relative;isolation:isolate;border-radius:32px;overflow:hidden;min-height:310px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:70px;--sz:118px}
+.hero{position:relative;isolation:isolate;border-radius:32px;overflow:hidden;min-height:230px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:70px;--sz:118px}
 .hero h2{font-size:clamp(32px,4.6vw,52px);max-width:11em}.hero .sub{color:#5b4564;font-weight:600;margin-top:6px}
 .focus{background:#fff;border-radius:22px;padding:14px 22px 16px;box-shadow:0 14px 34px #33203f40}.focus label{font-size:15px;color:var(--soft);gap:0}
 input.pen{background:none!important;border:0;border-radius:0;padding:2px 0;min-height:44px;font:700 25px/1.3 var(--disp);color:var(--ink)}
@@ -119,9 +130,6 @@ input.pen.line{border-bottom:2px solid #ecd6d3}input.pen:focus{box-shadow:0 2px 
 .day:hover:enabled{background:#ffe0d3}.day:disabled{color:#8d7a88;background:#fdf8f6}.day.now{box-shadow:inset 0 0 0 2px var(--coral)}
 .day[aria-pressed=true]{background:var(--f,var(--coral));color:var(--fk,#fff)}
 .g66{display:grid;grid-template-columns:repeat(11,1fr);gap:9px}.g66 .day{min-height:0;aspect-ratio:1;border-radius:50%}
-.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.goal{border-radius:26px;padding:24px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;font:700 24px/1.15 var(--disp);overflow-wrap:anywhere;box-shadow:var(--sh)}
-.goal i{font:600 15px Figtree,sans-serif}.goal:nth-child(3n+2){background:var(--sun)}.goal:nth-child(3n){background:#0f6672;color:#fff}.goal:nth-child(3n+4){background:#823a60;color:#fff}.goal:nth-child(1){background:var(--coral);color:#fff}
 .cyc,.woop{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .cyc div,.woop div{background:#fbf1ee;border-radius:18px;padding:16px;display:grid;gap:6px;align-content:start}.cyc .cur{background:#fff0c9}
 .track{height:8px;border-radius:9px;background:#fff;overflow:hidden;display:block}.track u{display:block;height:100%;width:calc(var(--p,0)*100%);background:var(--coral);border-radius:9px}
@@ -129,7 +137,7 @@ input.pen.line{border-bottom:2px solid #ecd6d3}input.pen:focus{box-shadow:0 2px 
 .council>div{display:flex;gap:16px;align-items:flex-end}.council .cv{width:58px}.council p{background:#fbf1ee;border-radius:20px 20px 20px 4px;padding:14px 18px;font-size:16px;flex:1}
 .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.flow div{border-radius:22px;padding:20px;background:#fff0c9;display:grid;gap:4px;align-content:start}.flow div:nth-child(2){background:var(--tint)}.flow div:nth-child(3){background:#dff0ee}.flow .hand{font:700 22px/1.2 var(--disp)}
 .why{background:#fff0c9;border-radius:18px;padding:16px 20px;font-size:16px;display:grid;gap:8px}
-.flow.duo{grid-template-columns:1fr 1fr}.duo div:last-child:nth-child(odd){grid-column:1/-1}.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}.steps li{display:flex;gap:16px;align-items:center;background:#fbf1ee;border-radius:18px;padding:16px 18px}.steps .badge{flex:none;width:46px;height:46px}.steps div{flex:1}.steps b{display:block;font:700 19px/1.2 var(--disp);margin-bottom:3px}
+
 .note{background:#fff0c9;border-radius:18px;padding:14px 20px;font-size:16px}
 .link{color:#b93620;font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:44px}
 .dark .link{color:#ffd98a}
@@ -141,21 +149,21 @@ input.pen.line{border-bottom:2px solid #ecd6d3}input.pen:focus{box-shadow:0 2px 
 dialog{border:0;border-radius:28px;padding:30px;max-width:430px;color:var(--ink)}dialog::backdrop{background:#33203f88}
 footer{font-size:14px;color:var(--soft);padding-block:20px 30px}
 #print{display:none}
-@media(max-width:980px){.shelf{grid-template-columns:repeat(2,1fr)}.aims{grid-template-columns:minmax(0,1fr)}.cols,.council{grid-template-columns:minmax(0,1fr)}.cyc,.woop{grid-template-columns:1fr 1fr}.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.shelf{grid-template-columns:repeat(2,1fr)}.aims{grid-template-columns:minmax(0,1fr)}.cols,.council{grid-template-columns:minmax(0,1fr)}.cyc{grid-template-columns:1fr 1fr}.three{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){
  .app{display:block}.nav{position:fixed;inset:auto 0 0;top:auto;margin:0;z-index:9;background:#fff;grid-template-columns:repeat(auto-fit,minmax(48px,1fr));gap:0;padding:6px 6px max(8px,env(safe-area-inset-bottom));box-shadow:0 -8px 30px #5a27351f}
  .nav button{flex-direction:column;gap:2px;padding:6px 0;font-size:12.5px;justify-content:center;min-height:54px}.nav [aria-current]{box-shadow:none;background:var(--tint)}
  [data-s=plan] footer{padding-bottom:100px}[data-s=plan] .toast{bottom:92px}main.sheet{padding-block:4px 20px}
- .ask{grid-template-columns:minmax(0,1fr);min-height:0;border-radius:26px}.panel{min-height:190px;--sz:120px;--sx:calc(50% - 60px)}.stack .cv{width:72px}
+ .ask{grid-template-columns:minmax(0,1fr);min-height:0;border-radius:26px}.panel{min-height:132px;--sz:96px;--sx:calc(50% - 48px)}.stack{padding:12px}.stack .cv{width:58px}
  .prog span:not(.on){display:none}.prog .on::before{display:none!important}
 }
 @media(max-width:600px){
  header .wrap{min-height:66px}.prog{display:none}.wrap{padding:0 16px}.two{grid-template-columns:minmax(0,1fr)}.shelf{grid-template-columns:1fr 1fr;gap:12px}
  .book{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 14px;align-content:start;align-items:start}.book .cv{width:68px}.book strong{font-size:17px;padding:0}.book small,.book p:not(.gives){display:none}.gives{font-size:14px!important;margin-top:4px}.gives b{display:none}.gives::first-letter{text-transform:uppercase}
  .aims{gap:12px}.aim{padding:16px 18px;gap:7px}.aim .cv{width:38px}.aim small{display:none}.back+.brand::before{display:none}[data-s=cover] .brand::before{display:block}.skyline .cv{width:21%}.skyline .cv:nth-child(n+6){display:none}
- .hero{padding:22px;min-height:300px;border-radius:26px;--sz:84px;--sx:70%}.card{padding:20px 18px;border-radius:22px}.days{gap:5px}.g66{grid-template-columns:repeat(6,1fr)}.day{border-radius:12px}
- .flow.duo{grid-template-columns:minmax(0,1fr)}.steps li{flex-wrap:wrap;gap:8px 14px}.steps div{flex:1 1 200px}.steps .link{margin-left:60px}
- .act{grid-template-columns:1fr 108px}.act select{padding-inline:12px}.bar .minis .cv{display:none}.bar .btn{padding-inline:20px}.minis span:last-child{margin:0}.form .btn{flex:1}.todo{padding:10px 14px}
+ .hero{padding:22px;min-height:200px;gap:40px;border-radius:26px;--sz:84px;--sx:70%}.card{padding:20px 18px;border-radius:22px}.days{gap:5px}.g66{grid-template-columns:repeat(6,1fr)}.day{border-radius:12px}
+ .how{grid-template-columns:minmax(0,1fr)}.wk>div{grid-template-columns:86px 1fr;gap:4px 10px;padding:11px 14px}.gbar{padding:20px;border-radius:22px}.dots{gap:4px}.dot{width:38px;height:38px}
+ .bar .minis .cv{display:none}.bar .btn{padding-inline:20px}.minis span:last-child{margin:0}.form .btn{flex:1}.todo{padding:10px 14px}
 }
 @media(max-width:420px){.cyc,.woop{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.pop .box,.day.pop{animation:pop .4s}@keyframes pop{40%{transform:scale(1.25)}}[data-s=ask] .form{animation:in .35s}@keyframes in{from{opacity:0;transform:translateY(10px)}}}
@@ -238,8 +246,8 @@ const AREAS=[['health','Salud','Health'],['work','Trabajo o negocio','Work or bu
 const TIMES=[[15,'15 min'],[30,'30 min'],[60,'1 h'],[120,'2 h +']];
 
 /* ---------- state ---------- */
-const blank=()=>({v:1,lang:'es',screen:'cover',step:0,tab:'today',ready:false,month:'',saved:'',adv:[],week:0,
- a:{areas:[],goals:['','',''],acts:[0,1,2,3,4].map(()=>({t:'',n:3})),time:60,start:today()<'2027-01-01'?'2027-01-01':today(),obst:'',ident:'',habit:'',anchor:'',mini:'',celeb:'',cycles:['','','',''],one:'',no:['','',''],dDays:[0,2,4],dTime:'08:00',dTask:'',then:'',outcome:''},
+const blank=()=>({v:1,lang:'es',screen:'cover',step:0,tab:'plan',ready:false,month:'',saved:'',mic:false,adv:[],week:0,
+ a:{areas:[],goals:[''],acts:[newRow('acts')],time:60,start:today()<'2027-01-01'?'2027-01-01':today(),obst:'',ident:'',habit:'',anchor:'',mini:'',celeb:'',cycles:['','','',''],one:'',no:[''],dDays:[0,2,4],dTime:'08:00',dTask:'',then:'',outcome:''},
  done:{},oneQ:{},oneW:{},oneD:{},rev:{}});
 /* Copies only known fields of the right type, so an old or damaged backup cannot break the page. */
 const merge=(base,x)=>{
@@ -250,13 +258,18 @@ const merge=(base,x)=>{
   return k.length?Object.fromEntries(k.map(n=>[n,merge(base[n],x[n])])):{...x}}
  return typeof x===typeof base?x:base};
 /* Goals, actions and the NO list can grow. The cap only protects the page from a damaged file. */
-const MAX=30,newRow=k=>k==='acts'?{t:'',n:3}:'';
+const MAX=30,newRow=k=>k==='acts'?{t:'',days:[0,2,4],time:'',focus:false}:'';
+const spread=n=>[[0],[0,3],[0,2,4],[0,1,3,4],[0,1,2,3,4],[0,1,2,3,4,5],[0,1,2,3,4,5,6]][Math.min(7,Math.max(1,n|0))-1];
 const clean=x=>{
  const b=blank();for(const k of['goals','acts','no']){const l=x?.a?.[k];if(Array.isArray(l))while(b.a[k].length<Math.min(MAX,l.length))b.a[k].push(newRow(k))}
  const s=merge(b,x),isD=v=>/^\d{4}-\d\d-\d\d$/.test(v)&&ymd(day(v))===v;
  s.adv=s.adv.filter(i=>A[i]);s.a.areas=s.a.areas.filter(i=>AREAS.some(r=>r[0]===i));
  s.a.dDays=s.a.dDays.filter(n=>Number.isInteger(n)&&n>=0&&n<7);
- s.a.acts.forEach(r=>r.n=Math.min(7,Math.max(1,r.n|0)));
+ s.a.acts.forEach((r,i)=>{const o=x.a?.acts?.[i];r.days=Array.isArray(o?.days)?[...new Set(r.days.filter(n=>Number.isInteger(n)&&n>=0&&n<7))].sort():spread(o?.n??3);if(!/^\d\d:\d\d$/.test(r.time))r.time=''});
+ /* Plans made before actions had days: the focus block becomes an action. */
+ const dt=s.a.dTask.trim();if(dt){let r=s.a.acts.find(r=>r.t.trim()===dt);if(!r&&s.a.acts.length<MAX)s.a.acts.push(r={t:dt,days:s.a.dDays.length?[...s.a.dDays].sort():[0,2,4]});if(r){r.time=/^\d\d:\d\d$/.test(s.a.dTime)?s.a.dTime:'';r.focus=true}s.a.dTask=''}
+ if(!s.a.mini.trim())s.a.mini=s.a.habit;
+ for(const k of['goals','acts','no']){const l=s.a[k];while(l.length>1&&!(l.at(-1).t??l.at(-1)).trim())l.pop()}
  if(!isD(s.a.start))s.a.start=blank().a.start;if(!isD(s.saved))s.saved='';
  if(!/^\d\d:\d\d$/.test(s.a.dTime))s.a.dTime='08:00';
  if(!TIMES.some(r=>r[0]===s.a.time))s.a.time=60;
@@ -272,7 +285,9 @@ const ql=new URLSearchParams(location.search).get('lang');if(ql==='es'||ql==='en
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));canSave=true}catch{if(canSave)toast(t('Este navegador no deja guardar. Descarga una copia.','This browser blocks saving. Download a backup.'));canSave=false}};
 const has=(...ids)=>ids.some(i=>S.adv.includes(i));
 const tags=(...ids)=>{const u=ids.filter(i=>has(i));return u.length?`<div class="tags">${t('Inspirado en','Inspired by')} ${u.map(i=>`<span class="tag" style="--c:${ART[i][0]}">${esc(name(i))}</span>`).join('')}</div>`:''};
-const bind=(p,v,o={})=>`<input id="f-${p.replace(/\./g,'-')}" data-b="${p}" value="${esc(v)}" maxlength="${o.max||160}" placeholder="${esc(o.ph||'')}" class="${o.cls||''}" type="${o.type||'text'}"${o.aria?` aria-label="${esc(o.aria)}"`:''} autocomplete="off">`;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const micB=id=>SR?`<button class="mic" data-act="mic" data-v="${id}" aria-label="${t('Responder con la voz','Answer by voice')}">${ic('mic')}</button>`:'';
+const bind=(p,v,o={})=>{const id='f-'+p.replace(/\./g,'-'),i=`<input id="${id}" data-b="${p}" value="${esc(v)}" maxlength="${o.max||160}" placeholder="${esc(o.ph||'')}" class="${o.cls||''}" type="${o.type||'text'}"${o.aria?` aria-label="${esc(o.aria)}"`:''} autocomplete="off">`;return o.type?i:`<span class="mw">${i}${micB(id)}</span>`};
 
 /* ---------- time maths ---------- */
 /* A start on Friday to Sunday gets a short warm-up week; week 1 begins the next Monday. */
@@ -286,12 +301,12 @@ const acts=()=>S.a.acts.map((x,i)=>({...x,i})).filter(x=>x.t.trim());
 const isDone=(d,k)=>!!(S.done[d]&&S.done[d][k]);
 const open=d=>d>=S.a.start&&d<=today();
 const count=(mon,k)=>[0,1,2,3,4,5,6].filter(i=>isDone(add(mon,i),k)).length;
-const need=(mon,n)=>Math.min(n,mon<S.a.start?7-diff(S.a.start,mon):7);
-const score=mon=>{let p=0,q=0;for(const x of acts()){const n=need(mon,x.n);p+=n;q+=Math.min(n,count(mon,'a'+x.i))}return p?Math.round(q/p*100):0};
+const need=(mon,x)=>x.days.filter(i=>add(mon,i)>=S.a.start).length;
+const score=mon=>{let p=0,q=0;for(const x of acts()){const n=need(mon,x);p+=n;q+=Math.min(n,count(mon,'a'+x.i))}return p?Math.round(q/p*100):0};
 const planMon=()=>monday(today()<S.a.start?S.a.start:today());
 
 /* ---------- drawing ---------- */
-const P={sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>',flag:'<path d="M6 21V4M6 5c5-3 7 3 12 0v9c-5 3-7-3-12 0"/>',loop:'<path d="M5 11a7 7 0 0 1 12-4l2 2M19 4v5h-5M19 13a7 7 0 0 1-12 4l-2-2M5 20v-5h5"/>',pen:'<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>',send:'<path d="M12 15V4M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>',ok:'<path d="M5 13l4.5 4.5L19 7"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',left:'<path d="M15 5l-7 7 7 7"/>',right:'<path d="M9 5l7 7-7 7"/>',star:'<path d="M12 4v16M4 12h16M6.5 6.5l11 11M17.5 6.5l-11 11"/>',page:'<path d="M7 3h7l4 4v14H7zM14 3v5h4M10 13h5M10 17h5"/>',phone:'<rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/>',safe:'<path d="M12 3l7 3v6c0 5-3.500 7.500-7 9-3.500-1.500-7-4-7-9V6z"/>'};
+const P={mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>',flag:'<path d="M6 21V4M6 5c5-3 7 3 12 0v9c-5 3-7-3-12 0"/>',loop:'<path d="M5 11a7 7 0 0 1 12-4l2 2M19 4v5h-5M19 13a7 7 0 0 1-12 4l-2-2M5 20v-5h5"/>',pen:'<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>',send:'<path d="M12 15V4M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>',ok:'<path d="M5 13l4.5 4.5L19 7"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',left:'<path d="M15 5l-7 7 7 7"/>',right:'<path d="M9 5l7 7-7 7"/>',star:'<path d="M12 4v16M4 12h16M6.5 6.5l11 11M17.5 6.5l-11 11"/>',page:'<path d="M7 3h7l4 4v14H7zM14 3v5h4M10 13h5M10 17h5"/>',phone:'<rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/>',safe:'<path d="M12 3l7 3v6c0 5-3.500 7.500-7 9-3.500-1.500-7-4-7-9V6z"/>'};
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${P[n]}</svg>`;
 /* Original abstract art, one per advisor. These are not the real book covers. */
 const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
@@ -319,26 +334,25 @@ const cover=()=>`<main class="cover">${scene(1,'cover')}<div class="txt">
 
 /* What each advisor adds to the finished plan. */
 const GIVES={
-atomic:['tu frase "Soy una persona que…" y tu hábito.','your "I am a person who…" sentence and your habit.'],
+atomic:['tu hábito y la persona que quieres ser.','your habit and the person you want to be.'],
 tiny:['la versión más pequeña de tu hábito y cómo celebrarlo.','the smallest version of your habit and how to celebrate it.'],
-twelve:['cuatro ciclos con fechas y un puntaje semanal.','four cycles with dates and a weekly score.'],
-one:['tu prioridad del año, del trimestre y de la semana.','your priority for the year, the quarter and the week.'],
+twelve:['fechas cada 12 semanas y un puntaje semanal.','dates every 12 weeks and a weekly score.'],
+one:['tu prioridad del año y la de cada día.','your priority for the year and for each day.'],
 essential:['tu lista de cosas a las que dices no.','your list of things you say no to.'],
-deep:['días y horas para trabajar sin distracciones.','days and times to work without distractions.'],
+deep:['qué acciones haces sin interrupciones.','which actions you do without interruptions.'],
 lally:['un registro de 66 días para seguir tu hábito.','a 66-day tracker to follow your habit.'],
 ifthen:['qué vas a hacer cuando algo te frene.','what you will do when something stops you.'],
 woop:['tu meta principal con su obstáculo y su plan.','your main goal with its obstacle and its plan.']};
 const PACKS=[
 {id:'habit',ids:['atomic','tiny','lally'],n:['Crear un hábito','Build a habit'],d:['Eliges un hábito pequeño, lo unes a algo que ya haces y marcas cada día que lo cumples.','You pick a small habit, attach it to something you already do and tick each day you do it.']},
-{id:'focus',ids:['one','essential','deep'],n:['Enfocarme','Focus'],d:['Defines lo más importante, a qué le dices no y en qué horas trabajas sin distracciones.','You define what matters most, what you say no to and when you work without distractions.']},
+{id:'focus',ids:['one','essential','deep'],n:['Enfocarme','Focus'],d:['Defines lo más importante, a qué le dices no y qué haces sin interrupciones.','You define what matters most, what you say no to and what you do without interruptions.']},
 {id:'goal',ids:['twelve','ifthen','woop'],n:['Cumplir una meta','Reach a goal'],d:['Divides el año en ciclos de 12 semanas, mides tu avance y decides qué hacer si algo te frena.','You split the year into 12-week cycles, track your progress and decide what to do if something stops you.']}];
 const packOn=p=>p.ids.every(i=>has(i));
 const card=a=>`<button class="book" id="b-${a.id}" data-act="adv" data-v="${a.id}" aria-pressed="${has(a.id)}">${cv(a.id)}<span><strong>${esc(name(a.id))}</strong><small>${esc(a.by)}${a.id==='woop'?'':', '+a.y}</small><p>${t(...a.d)}</p><p class="gives"><b>${t('En tu plan:','In your plan:')}</b> ${t(...GIVES[a.id])}</p></span><span class="tick" aria-hidden="true">${ic('ok')}</span></button>`;
-let whyOpen=false;document.addEventListener('toggle',e=>{if(e.target.matches?.('.fold'))whyOpen=e.target.open},true);
 const pick=()=>`<div class="wrap"><main><h2 tabindex="-1">${t('Elige a tus consejeros','Choose your advisors')}</h2>
 <p class="lead" style="margin:10px 0 0">${t('Tus consejeros son libros y estudios. Cada uno aporta un método a tu plan.','Your advisors are books and studies. Each one adds a method to your plan.')}</p>
-<details class="fold" ${whyOpen?'open':''}><summary>${t('¿Por qué usamos libros?','Why do we use books?')}${ic('right')}</summary><p>${t('Porque sus autores ya pensaron a fondo cómo crear hábitos y cumplir metas. Muchas personas los leen, se motivan y luego no saben por dónde empezar. Aquí pasas de la idea a la acción, y no necesitas haberlos leído.','Because their authors have already thought deeply about how to build habits and reach goals. Many people read them, get motivated and then do not know where to start. Here you go from idea to action, and you do not need to have read them.')}</p>
-<div class="flow">${[[t('1. Eliges','1. You choose'),t('Los libros que te sirven para lo que quieres.','The books that fit what you want.')],[t('2. Respondes','2. You answer'),t('Preguntas cortas basadas en el método de cada uno.','Short questions based on each method.')],[t('3. Usas tu plan','3. You use your plan'),t('Sabes qué hacer cada día, cada semana y cada mes.','You know what to do every day, week and month.')]].map(x=>`<div><span class="hand">${x[0]}</span><span>${x[1]}</span></div>`).join('')}</div></details>
+${fold('why',t('¿Por qué usamos libros?','Why do we use books?'),`<p>${t('Porque sus autores ya pensaron a fondo cómo crear hábitos y cumplir metas. Muchas personas los leen, se motivan y luego no saben por dónde empezar. Aquí pasas de la idea a la acción, y no necesitas haberlos leído.','Because their authors have already thought deeply about how to build habits and reach goals. Many people read them, get motivated and then do not know where to start. Here you go from idea to action, and you do not need to have read them.')}</p>
+<div class="flow">${[[t('1. Eliges','1. You choose'),t('Los libros que te sirven para lo que quieres.','The books that fit what you want.')],[t('2. Respondes','2. You answer'),t('Preguntas cortas basadas en el método de cada uno.','Short questions based on each method.')],[t('3. Usas tu plan','3. You use your plan'),t('Una semana organizada, con lo que haces cada día.','An organized week, with what you do each day.')]].map(x=>`<div><span class="hand">${x[0]}</span><span>${x[1]}</span></div>`).join('')}</div>`)}
 <h3 class="group">${t('¿Para qué quieres tu plan?','What do you want your plan for?')}</h3><p class="small">${t('Puedes elegir más de una opción. Activamos los consejeros por ti.','You can choose more than one. We select the advisors for you.')}</p>
 <div class="aims">${PACKS.map(p=>`<button class="aim" id="p-${p.id}" data-act="pack" data-v="${p.id}" aria-pressed="${packOn(p)}"><span class="fan">${p.ids.map((x,i)=>cv(x,`transform:rotate(${(i-1)*5}deg)`)).join('')}</span><strong>${t(...p.n)}</strong><span>${t(...p.d)}</span><small>${p.ids.map(x=>esc(name(x))).join(', ')}</small><span class="tick" aria-hidden="true">${ic('ok')}</span></button>`).join('')}</div>
 <button class="chip" id="p-all" data-act="packall" aria-pressed="${S.adv.length===ADV.length}">${t('Elegir todos','Choose all')}</button>
@@ -347,159 +361,161 @@ const pick=()=>`<div class="wrap"><main><h2 tabindex="-1">${t('Elige a tus conse
 <h3 class="group">${t('Estudios','Studies')}</h3><div class="shelf">${ADV.filter(a=>a.s).map(card).join('')}</div></main></div>
 <div class="bar"><div class="wrap row"><button class="btn alt" data-act="back">${t('Atrás','Back')}</button><div class="minis">${ADV.filter(a=>has(a.id)).map(a=>cv(a.id)).join('')}<span>${S.adv.length===1?t('1 elegido','1 chosen'):S.adv.length+t(' elegidos',' chosen')}</span></div><button class="btn" data-act="toask" ${S.adv.length?'':'disabled'}>${t('Continuar','Continue')}</button></div></div>`;
 
-/* For each question: why it matters, and where the answer is used. */
+/* For each question: why it matters, in one or two plain sentences. */
 const WHY={
-areas:[['Te ayuda a poner tus metas donde más te importa.','It helps you set goals where they matter most to you.'],['En tu página Año. Tu progreso se cuenta desde el día que elijas aquí.','On your Year page. Your progress counts from the day you choose here.']],
-goals:[['Es el destino. Todo lo que respondas después debe acercarte a estas metas.','This is the destination. Everything you answer next should move you toward these goals.'],['En Año. La usarás cada mes para revisar si vas por buen camino.','In Year. You will use it each month to check if you are on track.']],
-ident:[['Es más fácil mantener algo cuando sientes que es parte de quién eres.','It is easier to keep something up when it feels like part of who you are.'],['En Hoy, como recordatorio de por qué lo haces.','In Today, as a reminder of why you do it.']],
-one:[['Cuando todo parece urgente, esto te dice qué va primero.','When everything feels urgent, this tells you what goes first.'],['En Año. Cada semana escribirás una versión más pequeña en Semana.','In Year. Each week you will write a smaller version of it in Week.']],
-acts:[['Una meta no se puede hacer hoy, pero una acción sí. Esta es la parte más importante de tu plan.','You cannot do a goal today, but you can do an action. This is the most important part of your plan.'],['En Hoy. Marcarás cada una cuando la hagas y verás tu avance de la semana.','In Today. You will tick each one when you do it and see your progress for the week.']],
-cycles:[['Un año se siente lejos. Con una fecha cada 12 semanas es más fácil empezar ya.','A year feels far away. A date every 12 weeks makes it easier to start now.'],['En Año, con las fechas de cada ciclo y cuánto falta.','In Year, with the dates of each cycle and how much is left.']],
-habit:[['Un hábito muy pequeño, unido a algo que ya haces, es más fácil de recordar y de repetir.','A very small habit, attached to something you already do, is easier to remember and repeat.'],['En Hoy, para marcarlo cada día.','In Today, to tick it each day.']],
-deep:[['Si no apartas el tiempo, otras cosas lo ocupan.','If you do not set the time aside, other things take it.'],['En Hoy, los días que elijas aquí. Ponlo también en tu calendario.','In Today, on the days you choose here. Add it to your calendar too.']],
-no:[['Tu tiempo es limitado. Decidir antes qué rechazar te evita pensarlo cada vez.','Your time is limited. Deciding in advance what to turn down saves you from debating it each time.'],['En Hoy, para revisarla antes de aceptar algo nuevo.','In Today, to check before you accept something new.']],
-obst:[['Va a haber días difíciles. Si ya decidiste qué hacer, no dependes de las ganas.','There will be hard days. If you already decided what to do, you do not depend on motivation.'],['Vuelve a tu plan el día que algo te frene y haz lo que decidiste.','Come back to your plan the day something stops you and do what you decided.']]};
+areas:['Con esto te damos ideas en las próximas preguntas.','We use this to give you ideas in the next questions.'],
+goals:['Es el destino. Tu plan de cada semana sale de aquí.','This is the destination. Your weekly plan comes from here.'],
+acts:['Una meta no se puede hacer hoy, pero una acción sí. Con esto armamos tu semana, día por día.','You cannot do a goal today, but you can do an action. We build your week from this, day by day.'],
+one:['Cuando todo parece urgente, esto te dice qué va primero.','When everything feels urgent, this tells you what goes first.'],
+deep:['Algunas cosas salen mejor sin teléfono ni interrupciones. En tu plan las marcamos como tiempo protegido.','Some things go better with no phone and no interruptions. Your plan marks them as protected time.'],
+habit:['Algo muy pequeño, unido a algo que ya haces, es más fácil de recordar y de repetir.','Something very small, attached to something you already do, is easier to remember and repeat.'],
+ident:['Es más fácil mantener algo cuando sientes que es parte de quién eres. Tu plan te lo va a recordar.','It is easier to keep something up when it feels like part of who you are. Your plan will remind you.'],
+cycles:['Un año se siente lejos. Con una fecha más cercana es más fácil empezar ya.','A year feels far away. A closer date makes it easier to start now.'],
+no:['Tu tiempo es limitado. Decidirlo ahora te evita pensarlo cada vez.','Your time is limited. Deciding now saves you from debating it each time.'],
+obst:['Va a haber días difíciles. Si ya decidiste qué hacer, no dependes de las ganas.','There will be hard days. If you already decided what to do, you do not depend on motivation.']};
+/* Example answers people can tap. Goals and actions follow the areas they chose. */
+const IDEAS={
+goals:{health:[['Tener más energía','Have more energy'],['Dormir mejor','Sleep better']],work:[['Conseguir 10 clientes nuevos','Get 10 new clients'],['Encontrar un trabajo mejor','Find a better job']],money:[['Ahorrar tres meses de gastos','Save three months of expenses'],['Pagar mis deudas','Pay off my debts']],learn:[['Hablar inglés con confianza','Speak a new language with confidence'],['Leer 12 libros','Read 12 books']],people:[['Pasar más tiempo con mi familia','Spend more time with my family'],['Ver más a mis amigos','See my friends more often']],create:[['Publicar 40 videos','Publish 40 videos'],['Terminar un proyecto personal','Finish a personal project']]},
+acts:{health:[['Caminar 30 minutos','Walk 30 minutes'],['Cocinar en casa','Cook at home']],work:[['Contactar a 3 clientes','Contact 3 clients'],['Avanzar mi proyecto principal','Work on my main project']],money:[['Anotar mis gastos','Write down my expenses'],['Separar dinero para ahorrar','Put money aside']],learn:[['Estudiar 30 minutos','Study for 30 minutes'],['Leer 10 páginas','Read 10 pages']],people:[['Llamar a mi familia','Call my family'],['Comer sin teléfono','Have a meal with no phone']],create:[['Escribir un guion','Write a script'],['Crear algo durante una hora','Create something for an hour']]},
+no:[['Reuniones sin motivo claro','Meetings with no clear reason'],['Redes sociales en la mañana','Social media in the morning'],['Compromisos por obligación','Plans I accept out of guilt']],
+mini:[['leer una página','read one page'],['caminar 5 minutos','walk for 5 minutes'],['tomar un vaso de agua','drink a glass of water']],
+anchor:[['cepillarme los dientes','brushing my teeth'],['tomar café','having my coffee'],['llegar a casa','getting home']],
+ident:[['termina lo que empieza','finishes what they start'],['cuida su salud','takes care of their health'],['aprende algo cada día','learns something every day']],
+obst:[['No tengo tiempo','I have no time'],['Me distraigo con el teléfono','My phone distracts me'],['Llego sin energía','I get home with no energy']],
+then:[['hacer solo 10 minutos','do just 10 minutes'],['dejar el teléfono en otro cuarto','leave my phone in another room'],['hacerlo al día siguiente temprano','do it early the next day']]};
 const mainGoal=()=>S.a.goals.find(x=>x.trim())||'';
-const steps=()=>{const a=S.a,L=(txt,f)=>`<label>${txt}${f}</label>`,out=[];
- const put=(id,q,sub,by,html)=>out.push({id,q,sub,by,html}),more=(k,txt)=>a[k].length<MAX?`<div><button class="link" id="add-${k}" data-act="addrow" data-v="${k}">+ ${txt}</button></div>`:'';
- put('areas',t('¿Qué áreas importan más en 2027?','Which areas matter most in 2027?'),t('Elige todas las que quieras.','Choose as many as you like.'),[],
-  `<div class="row">${AREAS.map(r=>`<button class="chip" id="r-${r[0]}" data-act="area" data-v="${r[0]}" aria-pressed="${a.areas.includes(r[0])}">${t(r[1],r[2])}</button>`).join('')}</div>${L(t('¿Qué día empiezas?','What day do you start?'),bind('a.start',a.start,{type:'date'}))}`);
- put('goals',t('¿Qué quieres lograr en 2027?','What do you want to achieve in 2027?'),t('Agrega todas las que necesites. La primera es tu meta principal.','Add as many as you need. The first one is your main goal.'),['essential'],
-  a.goals.map((g,i)=>bind('a.goals.'+i,g,{aria:t('Meta ','Goal ')+(i+1),ph:[t('Ej.: Publicar 40 videos','E.g. Publish 40 videos'),t('Ej.: Ahorrar para tres meses de gastos','E.g. Save three months of expenses')][i]||t('Opcional','Optional')})).join('')+more('goals',t('Agregar otra meta','Add another goal')));
- if(has('atomic'))put('ident',t('¿Quién quieres ser al final de 2027?','Who do you want to be at the end of 2027?'),t('Completa la frase.','Finish the sentence.'),['atomic'],L(t('Soy una persona que…','I am a person who…'),bind('a.ident',a.ident,{ph:t('Ej.: termina lo que empieza','E.g. finishes what they start')})));
- if(has('one'))put('one',t('¿Cuál es la única cosa que haría más fácil todo lo demás?','What one thing would make everything else easier?'),t('Una sola para todo el año.','Just one for the whole year.'),['one'],bind('a.one',a.one,{aria:'ONE Thing',ph:t('Ej.: Grabar todos los martes','E.g. Record every Tuesday')}));
- put('acts',t('¿Qué vas a hacer cada semana?','What will you do every week?'),t('Acciones que puedas marcar como hechas, y cuántos días por semana.','Actions you can tick off, and how many days a week.'),['twelve'],
-  a.acts.map((x,i)=>`<div class="act">${bind(`a.acts.${i}.t`,x.t,{aria:t('Acción ','Action ')+(i+1),ph:[t('Ej.: Escribir un guion','E.g. Write a script'),t('Ej.: Caminar 30 minutos','E.g. Walk 30 minutes')][i]||t('Opcional','Optional')})}<select id="n-${i}" data-b="a.acts.${i}.n" data-num aria-label="${t('Días por semana, acción ','Days per week, action ')+(i+1)}">${[1,2,3,4,5,6,7].map(n=>`<option value="${n}" ${n===x.n?'selected':''}>${n} ${n>1?t('días','days'):t('día','day')}</option>`).join('')}</select></div>`).join('')+more('acts',t('Agregar otra acción','Add another action')));
- if(has('twelve'))put('cycles',t('¿Qué termina en cada ciclo?','What gets finished in each cycle?'),t('Doce semanas de trabajo y una para repasar y descansar. Define el primero; los demás pueden esperar.','Twelve weeks of work and one to review and rest. Define the first; the others can wait.'),['twelve'],
-  [0,1,2,3].map(i=>L(`${t('Ciclo ','Cycle ')+(i+1)}`,bind('a.cycles.'+i,a.cycles[i],{ph:i?t('Opcional','Optional'):t('Ej.: 10 videos publicados','E.g. 10 published videos')}))).join(''));
- if(has('atomic','tiny','lally','ifthen'))put('habit',t('Diseña un hábito','Design one habit'),t('Pégalo a algo que ya haces todos los días.','Attach it to something you already do every day.'),['atomic','tiny','lally','ifthen'],
-  L(t('El hábito que quiero','The habit I want'),bind('a.habit',a.habit,{ph:t('Ej.: Leer todas las noches','E.g. Read every night')}))+L(t('Después de…','After…'),bind('a.anchor',a.anchor,{ph:t('Ej.: cepillarme los dientes','E.g. brushing my teeth')}))+L(t('voy a… (la versión de dos minutos)','I will… (the two-minute version)'),bind('a.mini',a.mini,{ph:t('Ej.: leer una página','E.g. read one page')}))+(has('tiny')?L(t('y lo celebro así','and I celebrate like this'),bind('a.celeb',a.celeb,{ph:t('Ej.: decir "¡eso!" con una sonrisa','E.g. say "yes!" with a smile')})):''));
- if(has('deep'))put('deep',t('¿Cuándo vas a trabajar sin distracciones?','When will you work without distractions?'),t('Reserva los bloques ahora.','Book the blocks now.'),['deep'],
-  `<div class="days">${wd().map((n,i)=>`<button class="day" id="dd-${i}" data-act="dday" data-v="${i}" aria-pressed="${a.dDays.includes(i)}">${n}</button>`).join('')}</div><div class="two">${L(t('Hora de inicio','Start time'),bind('a.dTime',a.dTime,{type:'time'}))}${L(t('¿En qué vas a trabajar?','What will you work on?'),bind('a.dTask',a.dTask,{ph:t('Ej.: Editar el video','E.g. Edit the video')}))}</div>`);
- if(has('essential'))put('no',t('¿A qué le dices no en 2027?','What do you say no to in 2027?'),t('Lo que sacas deja espacio para lo que entra.','What you remove makes room for what matters.'),['essential'],a.no.map((x,i)=>bind('a.no.'+i,x,{aria:'No '+(i+1),ph:i?t('Opcional','Optional'):t('Ej.: Reuniones sin agenda','E.g. Meetings with no agenda')})).join('')+more('no',t('Agregar otra','Add another')));
- put('obst',t('¿Qué te suele frenar?','What usually stops you?'),t('Mejor saberlo hoy que en febrero.','Better to know today than in February.'),['ifthen','woop'],
-  L(t('Mi obstáculo','My obstacle'),bind('a.obst',a.obst,{ph:t('Ej.: Llego cansado del trabajo','E.g. I get home tired from work')}))+(has('ifthen','woop')?L(t('Si eso pasa, entonces voy a…','If that happens, then I will…'),bind('a.then',a.then,{ph:t('Ej.: hacer solo 10 minutos','E.g. do just 10 minutes')})):'')+(has('woop')?L(t('Si logro mi meta principal, lo mejor será…','If I reach my main goal, the best part will be…'),bind('a.outcome',a.outcome,{ph:t('Ej.: trabajar en lo que me gusta','E.g. working on what I love')})):'')+
-  `<div class="lab">${t('¿Cuánto tiempo tienes al día para lo importante?','How much time per day do you have for what matters?')}<div class="row">${TIMES.map(r=>`<button class="chip" id="t-${r[0]}" data-act="time" data-v="${r[0]}" aria-pressed="${a.time===r[0]}">${r[1]}</button>`).join('')}</div></div>`);
- return out};
+const chips=(path,list)=>{const cur=S.a[path],used=Array.isArray(cur)?cur.map(x=>x.t??x):[cur],l=list.filter(x=>!used.includes(x));
+ return l.length?`<div class="ideas"><span class="small">${t('Ideas, toca para usar:','Ideas, tap to use:')}</span>${l.map((x,i)=>`<button class="idea" id="i-${path}-${i}" data-act="idea" data-v="${path}" data-x="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:''};
+const byArea=k=>{const ar=S.a.areas.filter(x=>IDEAS[k][x]);return(ar.length?ar:['health','work','learn']).flatMap((x,_,l)=>IDEAS[k][x].slice(0,l.length>3?1:2)).slice(0,6).map(x=>t(...x))};
+const ideas=(path,k=path)=>chips(path,IDEAS[k].map(x=>t(...x)));
 const wd=()=>t('L,M,X,J,V,S,D','M,T,W,T,F,S,S').split(',');
-const wdl=()=>[0,1,2,3,4,5,6].map(i=>fmt(add('2027-01-04',i),{weekday:'long'}));
+const wdl=()=>[0,1,2,3,4,5,6].map(i=>cap(fmt(add('2027-01-04',i),{weekday:'long'})));
+const habitOn=()=>has('atomic','tiny','lally')||(has('ifthen')&&!!(S.a.mini||S.a.habit).trim());
+/* need: message shown if a required answer is missing. full: false when an optional question is still empty. */
+const steps=()=>{const a=S.a,L=(txt,f)=>`<label>${txt}${f}</label>`,out=[],any=l=>l.some(x=>x.trim());
+ const put=(id,q,sub,by,html,full,need='')=>out.push({id,q,sub,by,html,full,need}),more=(k,txt)=>a[k].length<MAX?`<div><button class="link" id="add-${k}" data-act="addrow" data-v="${k}">+ ${txt}</button></div>`:'';
+ put('areas',t('¿Qué quieres mejorar en 2027?','What do you want to improve in 2027?'),t('Elige todo lo que quieras.','Choose as many as you like.'),[],
+  `<div class="row">${AREAS.map(r=>`<button class="chip" id="r-${r[0]}" data-act="area" data-v="${r[0]}" aria-pressed="${a.areas.includes(r[0])}">${t(r[1],r[2])}</button>`).join('')}</div>${L(t('¿Qué día empiezas?','What day do you start?'),bind('a.start',a.start,{type:'date'}))}`,()=>a.areas.length>0);
+ put('goals',t('¿Qué quieres lograr en 2027?','What do you want to achieve in 2027?'),t('Escribe primero la más importante. Puedes agregar más.','Write the most important one first. You can add more.'),['essential'],
+  a.goals.map((g,i)=>bind('a.goals.'+i,g,{aria:t('Meta ','Goal ')+(i+1),ph:i?t('Otra meta','Another goal'):t('Mi meta principal','My main goal')})).join('')+chips('goals',byArea('goals'))+more('goals',t('Agregar otra meta','Add another goal')),()=>any(a.goals),t('Escribe al menos una meta para continuar.','Write at least one goal to continue.'));
+ put('acts',mainGoal()?t('¿Qué vas a hacer para lograrlo?','What will you do to get there?'):t('¿Qué vas a hacer cada semana?','What will you do every week?'),(mainGoal()?`${t('Tu meta:','Your goal:')} <b>${esc(mainGoal())}</b>. `:'')+t('Escribe una acción y elige los días.','Write an action and choose the days.'),['twelve'],
+  a.acts.map((x,i)=>`<div class="actc">${bind(`a.acts.${i}.t`,x.t,{aria:t('Acción ','Action ')+(i+1),ph:i?t('Otra acción','Another action'):t('Ej.: Caminar 30 minutos','E.g. Walk 30 minutes')})}<div class="actd"><div class="dots" role="group" aria-label="${t('Días','Days')}">${wd().map((n,j)=>`<button class="dot" id="d-${i}-${j}" data-act="day" data-v="${i}.${j}" aria-label="${wdl()[j]}" aria-pressed="${x.days.includes(j)}">${n}</button>`).join('')}</div>${x.time||timeAt===i?`<label class="tm">${t('Hora','Time')}${bind(`a.acts.${i}.time`,x.time,{type:'time'})}</label>`:`<button class="link" id="at-${i}" data-act="addtime" data-v="${i}">+ ${t('Poner hora','Set a time')}</button>`}</div></div>`).join('')+chips('acts',byArea('acts'))+more('acts',t('Agregar otra acción','Add another action')),
+  ()=>acts().length>0&&acts().every(x=>x.days.length),!acts().length&&S.adv.every(i=>['atomic','tiny','lally'].includes(i))?'':acts().length?t('Elige al menos un día para cada acción.','Choose at least one day for each action.'):t('Escribe al menos una acción. Sin acciones no hay plan.','Write at least one action. Without actions there is no plan.'));
+ if(has('one'))put('one',t('Si solo pudieras hacer una cosa, ¿cuál sería?','If you could do only one thing, what would it be?'),t('La que hace más fácil todo lo demás. Puede ser una de tus acciones.','The one that makes everything else easier. It can be one of your actions.'),['one'],bind('a.one',a.one,{aria:t('Mi única cosa','My ONE Thing'),ph:t('Mi prioridad número uno','My number one priority')})+chips('one',acts().map(x=>x.t.trim()).slice(0,6)),()=>!!a.one.trim());
+ if(has('deep')&&acts().length)put('deep',t('¿Qué acciones necesitan concentración?','Which actions need focus?'),t('Marca las que quieres hacer sin interrupciones.','Mark the ones you want to do without interruptions.'),['deep'],
+  `<div>${acts().map(x=>`<button class="todo" id="fo-${x.i}" data-act="focus" data-v="${x.i}" aria-pressed="${x.focus}"><span class="box" aria-hidden="true">${ic('ok')}</span><span class="hand">${esc(x.t)}</span><small>${x.time}</small></button>`).join('')}</div>${acts().some(x=>x.focus)?`<div class="lab">${t('¿Cuánto tiempo seguido?','For how long each time?')}<div class="row">${TIMES.map(r=>`<button class="chip" id="t-${r[0]}" data-act="time" data-v="${r[0]}" aria-pressed="${a.time===r[0]}">${r[1]}</button>`).join('')}</div></div>`:''}`,()=>acts().some(x=>x.focus));
+ if(habitOn())put('habit',t('¿Qué pequeño hábito quieres hacer cada día?','What small habit do you want to do every day?'),t('Tan pequeño que puedas hacerlo en dos minutos.','So small that you can do it in two minutes.'),['atomic','tiny','lally'],
+  L(t('Cada día voy a…','Every day I will…'),bind('a.mini',a.mini||a.habit,{ph:t('Ej.: leer una página','E.g. read one page')}))+ideas('mini')+L(t('justo después de…','right after…'),bind('a.anchor',a.anchor,{ph:t('Algo que ya haces todos los días','Something you already do every day')}))+ideas('anchor')+(has('tiny')?L(t('y lo celebro así (opcional)','and I celebrate like this (optional)'),bind('a.celeb',a.celeb,{ph:t('Ej.: decir "¡eso!" con una sonrisa','E.g. say "yes!" with a smile')})):''),()=>!!(a.mini||a.habit).trim(),t('Escribe tu hábito para continuar. Puede ser algo muy pequeño.','Write your habit to continue. It can be something very small.'));
+ if(has('atomic'))put('ident',t('¿Qué tipo de persona quieres ser?','What kind of person do you want to be?'),t('Completa la frase.','Finish the sentence.'),['atomic'],L(t('Soy una persona que…','I am a person who…'),bind('a.ident',a.ident,{ph:t('Ej.: termina lo que empieza','E.g. finishes what they start')}))+ideas('ident'),()=>!!a.ident.trim());
+ if(has('twelve'))put('cycles',t(`¿Qué quieres tener listo antes del ${longD(add(week1(),83))}?`,`What do you want finished by ${longD(add(week1(),83))}?`),t('Son tus primeras 12 semanas. Piensa en un resultado que puedas comprobar.','These are your first 12 weeks. Think of a result you can check.'),['twelve'],bind('a.cycles.0',a.cycles[0],{aria:t('Resultado de las primeras 12 semanas','Result of the first 12 weeks'),ph:t('Ej.: 10 videos publicados','E.g. 10 published videos')}),()=>!!a.cycles[0].trim());
+ if(has('essential'))put('no',t('¿A qué le vas a decir no?','What will you say no to?'),t('Cosas que te quitan tiempo para tu meta.','Things that take time away from your goal.'),['essential'],a.no.map((x,i)=>bind('a.no.'+i,x,{aria:'No '+(i+1),ph:i?t('Otra cosa','Something else'):t('Le digo no a…','I say no to…')})).join('')+ideas('no')+more('no',t('Agregar otra','Add another')),()=>any(a.no));
+ if(has('ifthen','woop'))put('obst',t('¿Qué te puede frenar?','What could stop you?'),t('Decide ahora qué harás cuando pase.','Decide now what you will do when it happens.'),['ifthen','woop'],
+  L(t('Si pasa esto…','If this happens…'),bind('a.obst',a.obst,{ph:t('Ej.: No tengo tiempo','E.g. I have no time')}))+ideas('obst')+L(t('entonces voy a…','then I will…'),bind('a.then',a.then,{ph:t('Ej.: hacer solo 10 minutos','E.g. do just 10 minutes')}))+ideas('then')+(has('woop')?L(t('Cuando logre mi meta, lo mejor será… (opcional)','When I reach my goal, the best part will be… (optional)'),bind('a.outcome',a.outcome,{ph:t('Ej.: sentirme con más tiempo libre','E.g. having more free time')})):''),()=>!!(a.obst.trim()&&a.then.trim()));
+ return out};
+const longD=d=>fmt(d,{day:'numeric',month:'long'});
+let err='',timeAt=-1;
+const nextLabel=(s,last)=>last?t('Ver mi plan','See my plan'):s.full()||s.need?t('Siguiente','Next'):t('Saltar','Skip');
 const ask=()=>{const q=steps();S.step=Math.min(S.step,q.length-1);const s=q[S.step],last=S.step===q.length-1,by=s.by.filter(i=>has(i));
  return `<div class="wrap"><main class="ask"><div class="panel">${scene(S.step/(q.length-1),'ask')}<div class="stack">${by.map((id,i)=>cv(id,`--r:${(i-(by.length-1)/2)*7}deg`)).join('')}</div></div>
- <div class="form"><div class="meter" role="progressbar" aria-label="${t('Pregunta','Question')}" aria-valuemin="1" aria-valuemax="${q.length}" aria-valuenow="${S.step+1}">${q.map((_,i)=>`<i class="${i<=S.step?'on':''}"></i>`).join('')}</div><div class="fields"><h2 tabindex="-1">${s.q}</h2><p class="lead">${s.sub}</p>${s.id==='acts'&&mainGoal()?`<p>${t('Tu meta principal:','Your main goal:')} <b>${esc(mainGoal())}</b></p>`:''}</div>
- <div class="why"><span><b>${t('Por qué importa.','Why it matters.')}</b> ${t(...WHY[s.id][0])}</span><span><b>${t('Dónde lo usarás.','Where you will use it.')}</b> ${t(...WHY[s.id][1])}</span>${tags(...by)}</div>
- <div class="fields">${s.html}</div>
- <div class="row"><button class="btn alt" data-act="back">${t('Atrás','Back')}</button><button class="btn" data-act="next">${last?t('Ver mi plan','See my plan'):t('Siguiente','Next')}</button></div></div></main></div>`};
+ <div class="form"><div><p class="small" style="margin-bottom:8px">${t(`Pregunta ${S.step+1} de ${q.length}`,`Question ${S.step+1} of ${q.length}`)}${s.need?'':' · '+t('Opcional','Optional')}</p><div class="meter" aria-hidden="true">${q.map((_,i)=>`<i class="${i<=S.step?'on':''}"></i>`).join('')}</div></div><div class="fields"><h2 tabindex="-1">${s.q}</h2><p class="lead">${s.sub}</p><p class="why"><span><b>${t('¿Por qué?','Why?')}</b> ${t(...WHY[s.id])}</span></p></div>
+ <div class="fields">${s.html}</div>${err?`<p class="err" role="alert">${err}</p>`:''}
+ <div class="row"><button class="btn alt" data-act="back">${t('Atrás','Back')}</button><button class="btn" id="nextb" data-act="next">${nextLabel(s,last)}</button>${S.ready&&!last?`<button class="link" data-act="finish">${t('Guardar y volver a mi plan','Save and return to my plan')}</button>`:''}</div></div></main></div>`};
 
 /* ---------- planner ---------- */
-const hand=v=>String(v).trim()?`<span class="hand">${esc(v)}</span>`:`<button class="link" data-act="edit">${t('Falta completar','Fill this in')}</button>`;
+const hand=(v,id='')=>String(v).trim()?`<span class="hand">${esc(v)}</span>`:`<button class="link" data-act="edit" data-v="${id}">${t('Agregar','Add')}</button>`;
 const sec=(h,by,html,cls='',hint='')=>`<section class="card ${cls}"><div><h3>${h}</h3>${hint?`<p class="small" style="margin-top:5px">${hint}</p>`:''}</div>${html}${tags(...by)}</section>`;
+const openF=new Set();document.addEventListener('toggle',e=>{const k=e.target.dataset?.f;if(k)e.target.open?openF.add(k):openF.delete(k)},true);
+const fold=(k,h,html)=>`<details class="fold" data-f="${k}" ${openF.has(k)?'open':''}><summary>${h}${ic('right')}</summary><div class="in">${html}</div></details>`;
 const mk=v=>`<mark>${esc(v.trim()||'______')}</mark>`;
-const flow=()=>{const a=S.a,b=(h,v)=>`<div><span class="small">${h}</span>${hand(v)}</div>`;
- return `<div class="flow">${b(t('Después de','After'),a.anchor)}${b(t('voy a','I will'),a.mini||a.habit)}${has('tiny')?b(t('y lo celebro','and celebrate'),a.celeb):''}</div>`};
-const ifthen=()=>`<p class="hand">${t('Si','If')} ${mk(S.a.obst)}, ${t('entonces voy a','then I will')} ${mk(S.a.then)}.</p>`;
+const ifthen=()=>`<p class="hand">${t('Si','If')}: ${mk(S.a.obst)}<br>${t('Entonces voy a','Then I will')} ${mk(S.a.then)}</p>`;
+const hasIf=()=>has('ifthen','woop')&&S.a.obst.trim()&&S.a.then.trim();
+const habitTxt=()=>habitOn()?(S.a.mini||S.a.habit).trim():'';
+const dur=()=>TIMES.find(r=>r[0]===S.a.time)[1].replace(' +','');
+const isF=x=>x.focus&&has('deep');
+/* What the plan says for one weekday (0 = Monday), earliest first. */
+const dayActs=w=>acts().filter(x=>x.days.includes(w)).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
 const todo=(d,k,txt,side='')=>`<button class="todo" id="k-${k}" data-act="done" data-d="${d}" data-k="${k}" aria-pressed="${isDone(d,k)}" ${open(d)?'':'disabled'}><span class="box" aria-hidden="true">${ic('ok')}</span><span class="hand">${esc(txt)}</span><small>${side}</small></button>`;
-const hasHabit=()=>has('atomic','tiny','lally','ifthen')&&(S.a.mini||S.a.habit).trim();
-const blockText=()=>`${S.a.dTime}, ${TIMES.find(r=>r[0]===S.a.time)[1]}`;
 const noList=l=>`<ul class="list">${l.map(x=>`<li><span class="x">${ic('no')}</span><span class="hand">${esc(x)}</span></li>`).join('')}</ul>`;
-const progress=mon=>{const ac=acts(),p=score(mon);return ac.length?sec(has('twelve')?t('Puntaje de la semana','Weekly score'):t('Mi semana','My week'),['twelve'],`<div class="ring">${ring(p/100,'wk'+mon)}<div><b>${p}%</b><span class="small">${has('twelve')?(p>=85?t('Vas muy bien. El libro propone llegar al 85%.','You are doing great. The book suggests reaching 85%.'):t('de tus acciones hechas. El libro propone llegar al 85%.','of your actions done. The book suggests reaching 85%.')):t('de tus acciones completadas','of your actions completed')}</span></div></div>`):''};
-
+const progress=mon=>{const p=score(mon);return acts().length?sec(t('Esta semana','This week'),['twelve'],`<div class="ring">${ring(p/100,'wk'+mon)}<div><b>${p}%</b><span class="small">${t('de tus acciones hechas','of your actions done')}${has('twelve')?t('. Apunta al 85%.','. Aim for 85%.'):''}</span></div></div>`):''};
 /* First reminder after a week of use, then every 30 days. */
 const remind=()=>Object.values(S.done).some(o=>Object.keys(o).length)&&diff(today(),S.saved||S.a.start)>=(S.saved?30:7);
-/* When to use the plan, and what to do each time. Used on screen and on paper. */
-const rhythm=()=>[
-['today','sun',t('Cada día','Every day'),t('Escribe lo más importante y marca cada acción que hagas.','Write the most important thing and tick each action you do.')+(hasHabit()?t(' Marca también tu hábito.',' Tick your habit too.'):'')],
-['week','cal',t('Una vez por semana','Once a week'),t('Mira qué marcaste. Si cumpliste casi todo, sigue igual. Si no, haz menos acciones o hazlas más pequeñas.','Look at what you ticked. If you did almost everything, keep going. If not, do fewer actions or make them smaller.')+(has('one')?t(' Escribe tu única cosa de la semana.',' Write your ONE Thing for the week.'):'')],
-['review','pen',t('Una vez al mes','Once a month'),t('Responde las cuatro preguntas del repaso. Cambia las acciones que no te acercan a tu meta.','Answer the four review questions. Change the actions that do not move you toward your goal.')],
-...(has('twelve')?[['year','flag',t('Cada 13 semanas','Every 13 weeks'),t('Compara el resultado con lo que querías terminar, descansa y define el ciclo siguiente.','Compare the result with what you wanted to finish, rest and define the next cycle.')]]:[])];
+const howTo=()=>[
+[t('Mira tu semana','Look at your week'),t('Aquí ves qué te toca cada día.','Here you see what to do each day.')],
+[t('Cada día, abre Hoy','Every day, open Today'),t('Marca lo que terminaste.','Tick what you finished.')],
+[t('Los domingos, abre Avance','On Sundays, open Progress'),t('Si algo no funcionó, cambia tu plan.','If something did not work, change your plan.')]];
 const V={
-guide(){const a=S.a,ac=acts(),pre=today()<a.start,b=(h,x)=>`<div><span class="small">${h}</span>${x}</div>`,miss=[...(mainGoal()?[]:[t('una meta','a goal')]),...(ac.length?[]:[t('al menos una acción semanal','at least one weekly action')])];
- return `<div><h2 tabindex="-1">${t('Cómo usar tu plan','How to use your plan')}</h2><p class="lead" style="margin-top:6px">${t('Tus respuestas ya son un plan. Aquí ves cómo se conectan y qué hacer con ellas.','Your answers are now a plan. Here is how they connect and what to do with them.')}</p></div>
- ${miss.length?`<div class="note row"><span style="flex:1 1 240px">${t('Para que funcione, te falta ','To make it work, you still need ')}${miss.join(t(' y ',' and '))}.</span><button class="btn" data-act="edit">${t('Completar','Complete it')}</button></div>`:''}
- ${sec(t('Tu plan en resumen','Your plan in short'),[],`<div class="flow duo">${b(t('Quieres lograr','You want to achieve'),hand(mainGoal()))}${b(t('Por eso, cada semana haces','So every week you do'),ac.length?ac.map(x=>`<span class="hand">${esc(x.t)} <span class="small">${x.n} ${x.n>1?t('días','days'):t('día','day')}</span></span>`).join(''):hand(''))}${hasHabit()?b(t('Y cada día, tu hábito','And every day, your habit'),`${hand(a.mini||a.habit)}${a.anchor.trim()?`<span class="small">${t('después de','after')} ${esc(a.anchor)}</span>`:''}`):''}${a.obst.trim()&&a.then.trim()&&has('ifthen','woop')?b(t('Si pasa esto:','If this happens:')+' '+esc(a.obst),`<span class="small">${t('entonces','then')}</span>${hand(a.then)}`):''}</div>`)}
- ${sec(t('Qué hacer y cuándo','What to do and when'),[],`<ol class="steps">${rhythm().map(x=>`<li><span class="badge">${ic(x[1])}</span><div><b>${x[2]}</b>${x[3]}</div><button class="link" data-act="tab" data-v="${x[0]}">${t('Abrir','Open')} ${TABS().find(y=>y[0]===x[0])[1]}</button></li>`).join('')}</ol>`)}
- ${ac.length?`<section class="card dark"><h3>${t('Tu primer paso','Your first step')}</h3><p class="hand">${pre?t(`El ${short(a.start)}`,`On ${short(a.start)}`):t('Hoy','Today')}: ${mk(ac[0].t)}</p><p class="small">${t('Cuando lo hagas, abre Hoy y márcalo.','When you do it, open Today and tick it.')}</p><div><button class="btn" data-act="tab" data-v="today">${t('Ir a Hoy','Go to Today')}</button></div></section>`:''}
- ${sec(t('¿Quieres otra opinión?','Want a second opinion?'),[],`<div><button class="btn alt" data-act="copyai">${t('Copiar prompt','Copy prompt')}</button></div>`,'',t('Este planificador organiza tus respuestas, pero no juzga si son realistas. Copia tu plan y pégalo en Claude, ChatGPT o Gemini: te dirá qué mejorar y te propondrá tus primeros 7 días.','This planner organizes your answers, but it does not judge if they are realistic. Copy your plan and paste it into Claude, ChatGPT or Gemini: it will tell you what to improve and suggest your first 7 days.'))}`},
-today(){const pre=today()<S.a.start,d=pre?S.a.start:today(),mon=monday(d),ac=acts(),no=S.a.no.filter(x=>x.trim());
- const it=[...ac.map(x=>isDone(d,'a'+x.i)||count(mon,'a'+x.i)>=need(mon,x.n)),...(hasHabit()?[isDone(d,'h')]:[])],p=it.length?it.filter(Boolean).length/it.length:0;
- return `<div class="hero">${scene(p,'today')}<div><h2 tabindex="-1">${cap(fmt(d,{weekday:'long',day:'numeric',month:'long'}))}</h2><p class="sub">${p===1?t('Día completo. El sol ya está arriba.','Day complete. The sun is up.'):weekName(mon)}</p><button class="chip" style="margin-top:14px" data-act="tab" data-v="guide">${t('Cómo usar mi plan','How to use my plan')}</button></div>
- <div class="focus"><label>${t('Lo más importante de hoy','The most important thing today')}${bind('oneD.'+d,S.oneD[d]||'',{cls:'pen',ph:t('Escribe una sola cosa','Write just one thing')})}</label></div></div>
- ${pre?`<div class="note row"><span>${t(`Tu plan empieza el ${short(d)}. Así se verá tu primer día.`,`Your plan starts on ${short(d)}. This is how your first day will look.`)}</span><button class="link" data-act="startnow">${t('Empezar hoy','Start today')}</button></div>`:''}
+plan(){const a=S.a,g=a.goals.filter(x=>x.trim()),no=a.no.filter(x=>x.trim()),h=habitTxt(),ci=cycOf(planMon()),pre=today()<a.start,tw=has('twelve');
+ const empty=!acts().length&&!h;
+ return `<div class="row"><div style="margin-right:auto"><h2 tabindex="-1">${t('Tu plan para 2027','Your plan for 2027')}</h2><p class="small">${pre?t('Empieza el ','Starts on '):t('Empezó el ','Started on ')}${longD(a.start)}</p></div><button class="chip" data-act="change">${t('Cambiar mi plan','Change my plan')}</button></div>
+ <section class="gbar"><span>${t('Tu meta principal','Your main goal')}</span><strong>${g.length?esc(g[0]):`<button class="link" data-act="edit" data-v="goals">${t('Agregar','Add')}</button>`}</strong>${tw&&a.cycles[ci].trim()?`<p><b>${t('Antes del','By')} ${longD(add(week1(),ci*91+83))}:</b> ${esc(a.cycles[ci])}</p>`:''}${has('woop')&&a.outcome.trim()?`<p><b>${t('Lo mejor será:','The best part:')}</b> ${esc(a.outcome)}</p>`:''}</section>
+ <ol class="how">${howTo().map((x,i)=>`<li><i>${i+1}</i><span><b>${x[0]}.</b> ${x[1]}</span></li>`).join('')}</ol>
+ ${empty?`<div class="note row"><span style="flex:1 1 240px">${t('Tu semana está vacía. Agrega una acción para tener un plan.','Your week is empty. Add an action to have a plan.')}</span><button class="btn" data-act="edit" data-v="acts">${t('Agregar acción','Add an action')}</button></div>`:
+ `<section class="card"><h3>${t('Tu semana','Your week')}</h3><div class="wk">${h?`<div class="all"><b>${t('Todos los días','Every day')}</b><div><p>${esc(h)}${a.anchor.trim()?` <small>${t('después de','after')} ${esc(a.anchor)}</small>`:''}</p></div></div>`:''}${!acts().length?`<div class="note row" style="display:flex;background:none;padding:6px 4px"><span style="flex:1 1 220px">${t('Tu hábito ya está en marcha. ¿Qué más puedes hacer en la semana para acercarte a tu meta?','Your habit is set. What else can you do during the week to get closer to your goal?')}</span><button class="btn alt" data-act="edit" data-v="acts">${t('Agregar una acción','Add an action')}</button></div>`:wdl().map((n,w)=>{const l=dayActs(w);return `<div class="${!pre&&w===dow(today())?'now':''}"><b>${n}</b><div>${l.length?l.map(x=>`<p>${x.time?`<time>${x.time}</time> `:''}${esc(x.t)}${isF(x)?` <small class="foc">${dur()} ${t('sin interrupciones','no interruptions')}</small>`:''}</p>`).join(''):`<p class="free">${t('Libre','Free')}</p>`}</div></div>`}).join('')}</div><div><button class="btn" data-act="tab" data-v="today">${pre?t('Ver mi primer día','See my first day'):t('Ver qué hago hoy','See what to do today')}</button></div></section>`}
+ ${hasIf()?sec(t('Si un día se complica','If a day gets hard'),['ifthen','woop'],ifthen(),'dark'):''}
+ <div class="folds">${g.length>1?fold('goals',t(`Todas mis metas (${g.length})`,`All my goals (${g.length})`),`<ol class="ol">${g.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`):''}
+ ${(has('one')&&a.one.trim())||(has('atomic')&&a.ident.trim())||(has('essential')&&no.length)?fold('rem',t('Mis recordatorios','My reminders'),`${has('one')&&a.one.trim()?`<div><span class="small">${t('Mi prioridad número uno','My number one priority')}</span><br>${hand(a.one)}</div>`:''}${has('atomic')&&a.ident.trim()?`<div><span class="small">${t('Soy una persona que','I am a person who')}</span><br>${hand(a.ident)}</div>`:''}${has('essential')&&no.length?`<div class="fields"><span class="small">${t('Le digo no a','I say no to')}</span>${noList(no)}</div>`:''}`):''}
+ ${tw?fold('cyc',t('Mi año en cuatro partes','My year in four parts'),`<p class="small">${t('Cada parte tiene 12 semanas de trabajo y una para revisar y descansar. Completa las siguientes cuando llegues a ellas.','Each part has 12 weeks of work and one to review and rest. Fill in the next ones when you get there.')}</p><div class="cyc">${a.cycles.map((c,i)=>{const s=add(week1(),i*91);return `<label class="${i===ci?'cur':''}"><span><b>${short(s)} – ${short(add(s,90))}</b></span>${bind('a.cycles.'+i,c,{ph:t('Qué quiero terminar','What I want to finish')})}</label>`}).join('')}</div>`):''}
+ ${fold('book',t('Qué aportó cada libro','What each book added'),`<div class="council">${ADV.filter(x=>has(x.id)).map(x=>`<div>${cv(x.id)}<p><b>${esc(name(x.id))}:</b> ${t(...GIVES[x.id])}</p></div>`).join('')}</div>`)}</div>`},
+today(){const pre=today()<S.a.start,h=habitTxt();let d=pre?S.a.start:today();
+ if(pre&&!h)for(let i=0;i<7&&!dayActs(dow(d)).length;i++)d=add(S.a.start,i);
+ const mon=monday(d),l=dayActs(dow(d)),rest=acts().filter(x=>!l.some(y=>y.i===x.i)),no=S.a.no.filter(x=>x.trim());
+ const it=[...l.map(x=>isDone(d,'a'+x.i)),...(h?[isDone(d,'h')]:[])],p=it.length?it.filter(Boolean).length/it.length:0;
+ const side=x=>[x.time,isF(x)?dur()+' '+t('sin interrupciones','no interruptions'):''].filter(Boolean).join('<br>');
+ return `<div class="hero">${scene(p,'today')}<div><h2 tabindex="-1">${cap(fmt(d,{weekday:'long',day:'numeric',month:'long'}))}</h2><p class="sub">${p===1?t('Terminaste todo por hoy.','You finished everything for today.'):pre?t('Tu primer día','Your first day'):it.length?t(`${it.filter(Boolean).length} de ${it.length} hechas`,`${it.filter(Boolean).length} of ${it.length} done`):t('Día libre','Free day')}</p></div>
+ ${has('one')?`<div class="focus"><label>${t('Si hoy solo haces una cosa, que sea:','If you do only one thing today, make it:')}${bind('oneD.'+d,S.oneD[d]||'',{cls:'pen',ph:S.a.one.trim()||t('Escribe una sola cosa','Write just one thing')})}</label></div>`:''}</div>
+ ${pre?`<div class="note row"><span style="flex:1 1 240px">${t(`Tu plan empieza el ${longD(S.a.start)}. Ese día podrás marcar tus acciones aquí.`,`Your plan starts on ${longD(S.a.start)}. From that day you can tick your actions here.`)}</span><button class="btn alt" data-act="startnow">${t('Empezar hoy','Start today')}</button></div>`:''}
  ${remind()?`<div class="note row"><span style="flex:1 1 260px"><b>${t('Guarda una copia de tu plan','Save a backup of your plan')}</b><br>${t('Tu progreso vive solo en este navegador.','Your progress lives only in this browser.')}</span><button class="btn" data-act="backup">${t('Descargar copia','Download backup')}</button><button class="link" data-act="later">${t('Ahora no','Not now')}</button></div>`:''}
- <div class="cols"><div>${sec(t('Acciones de la semana','This week\'s actions'),['twelve'],ac.length?`<div>${ac.map(x=>todo(d,'a'+x.i,x.t,t(`${count(mon,'a'+x.i)} de ${need(mon,x.n)}`,`${count(mon,'a'+x.i)} of ${need(mon,x.n)}`))).join('')}</div>`:`<div>${hand('')}</div>`,'',t('Toca el círculo cuando hagas una. El número es lo que llevas esta semana.','Tap the circle when you do one. The number is your count for this week.'))}
- ${hasHabit()?sec(t('Mi hábito','My habit'),['atomic','tiny','lally'],`<div>${todo(d,'h',S.a.mini||S.a.habit,S.a.anchor.trim()?t('después de ','after ')+esc(S.a.anchor):'')}</div>`,'',t('Márcalo cada día. La versión pequeña también cuenta.','Tick it each day. The small version counts too.')):''}
- ${has('essential')&&no.length?sec(t('Hoy le digo no a','Today I say no to'),['essential'],noList(no),'',t('Revísalo antes de aceptar algo nuevo.','Check this before you accept something new.')):''}</div>
- <div>${isRest(mon)?'':progress(mon)}${has('deep')&&S.a.dDays.includes(dow(d))?sec(t('Bloque sin distracciones','Distraction-free block'),['deep'],`<div><p class="small">${blockText()}</p>${hand(S.a.dTask)}</div>`,'warm',t('Silencia el teléfono y haz solo esto.','Silence your phone and do only this.')):''}
- ${has('ifthen','woop')?sec(t('Si se complica','If it gets hard'),['ifthen','woop'],ifthen(),'dark',t('Haz esto el día que no tengas ganas.','Do this on the day you do not feel like it.')):''}
- ${has('atomic')&&S.a.ident.trim()?sec(t('Soy una persona que','I am a person who'),['atomic'],hand(S.a.ident)):''}</div></div>`},
-week(){const mon=add(planMon(),S.week*7),ac=acts(),n=wd(),first=mon<=monday(S.a.start);
- return `<div class="row" style="flex-wrap:nowrap"><div style="margin-right:auto"><h2 tabindex="-1">${short(mon)} – ${short(add(mon,6))}</h2><p class="small">${weekName(mon)}</p></div><button class="chip" style="padding:8px 12px" id="wp" data-act="wk" data-v="-1" ${first?'disabled':''} aria-label="${t('Semana anterior','Previous week')}">${ic('left')}</button><button class="chip" style="padding:8px 12px" id="wn" data-act="wk" data-v="1" aria-label="${t('Semana siguiente','Next week')}">${ic('right')}</button></div>
- <p class="lead">${t('Marca los días en que hiciste cada acción. Si una casi nunca se marca, hazla más pequeña o quítala.','Tick the days you did each action. If one is almost never ticked, make it smaller or remove it.')}</p>
- ${isRest(mon)?`<p class="note">${t('Semana 13: repasa el ciclo, descansa y prepara el siguiente.','Week 13: review the cycle, rest and prepare the next one.')}</p>`:''}
- <div class="cols"><div>${ac.length?ac.map(x=>`<section class="card"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><h3 style="overflow-wrap:anywhere">${esc(x.t)}</h3><span class="cnt">${t(`${count(mon,'a'+x.i)} de ${need(mon,x.n)}`,`${count(mon,'a'+x.i)} of ${need(mon,x.n)}`)}</span></div><div class="days">${n.map((l,i)=>{const d=add(mon,i);return `<button class="day ${d===today()?'now':''}" id="w-${x.i}-${i}" data-act="done" data-d="${d}" data-k="a${x.i}" aria-pressed="${isDone(d,'a'+x.i)}" aria-label="${esc(x.t)}, ${fmt(d,{weekday:'long',day:'numeric'})}" ${open(d)?'':'disabled'}>${l}<br>${day(d).getDate()}</button>`}).join('')}</div></section>`).join(''):sec(t('Acciones','Actions'),[],`<div>${hand('')}</div>`)}${has('one')?sec(t('Mi única cosa de la semana','My ONE Thing this week'),['one'],bind('oneW.'+mon,S.oneW[mon]||'',{cls:'pen line',aria:t('Mi única cosa de la semana','My ONE Thing this week'),ph:t('Escríbela aquí','Write it here')})):''}</div>
- <div>${isRest(mon)?'':progress(mon)}
- ${has('deep')&&S.a.dDays.length?sec(t('Bloques sin distracciones','Distraction-free blocks'),['deep'],`<div>${hand(S.a.dTask)}</div><p>${[...S.a.dDays].sort().map(i=>cap(wdl()[i])).join(', ')}<br><span class="small">${blockText()}</span></p>`,'warm'):''}</div></div>`},
-year(){const a=S.a,g=a.goals.filter(x=>x.trim()),no=a.no.filter(x=>x.trim()),cur=cycOf(planMon()),q='q'+cur;
- return `<div><h2 tabindex="-1">${t('Mi 2027','My 2027')}</h2><p class="lead" style="margin:6px 0 4px">${t('Es tu mapa. Míralo una vez al mes y pregúntate: ¿lo que hago cada semana me acerca a esto?','This is your map. Look at it once a month and ask: does what I do each week move me toward this?')}</p>${a.areas.length?`<p class="small">${t('Mis áreas:','My areas:')} ${AREAS.filter(r=>a.areas.includes(r[0])).map(r=>t(r[1],r[2])).join(', ')}</p>`:''}</div>
- ${g.length?`<div class="goals">${g.map((x,i)=>`<div class="goal"><i>${i?t('Meta ','Goal ')+(i+1):t('Meta principal','Main goal')}</i>${esc(x)}</div>`).join('')}</div>`:sec(t('Mis metas','My goals'),[],`<div>${hand('')}</div>`)}
- ${has('atomic','one','essential')?`<div class="cols"><div>${has('one')?sec(t('Mi única cosa','My ONE Thing'),['one'],`<div><span class="small">${t('Del año','For the year')}</span><br>${hand(a.one)}</div><label class="small">${t('De este trimestre','For this quarter')}${bind('oneQ.'+q,S.oneQ[q]||'',{cls:'pen line',ph:t('Escríbela aquí','Write it here')})}</label>`):''}</div>
- <div>${has('atomic')?sec(t('Soy una persona que','I am a person who'),['atomic'],`<div>${hand(a.ident)}</div>`,'dark'):''}${has('essential')?sec(t('Mi lista de NO','My NO list'),['essential'],no.length?noList(no):`<div>${hand('')}</div>`):''}</div></div>`:''}
- ${has('twelve')?sec(t('Cuatro ciclos de 12 semanas, más una de repaso','Four 12-week cycles, plus one review week each'),['twelve'],`<div class="cyc">${a.cycles.map((c,i)=>{const s=add(week1(),i*91),p=Math.min(1,Math.max(0,diff(today(),s)/91));return `<div class="${i===cur?'cur':''}"><b>${t('Ciclo','Cycle')} ${i+1}</b><span class="small">${short(s)} – ${short(add(s,90))}</span><span class="track"><u style="--p:${p}"></u></span>${hand(c)}</div>`}).join('')}</div>`):''}
- ${has('woop')?sec(t('WOOP de mi meta principal','WOOP for my main goal'),['woop'],`<div class="woop">${woop().map(r=>`<div><span class="small">${r[0]}</span>${hand(r[1])}</div>`).join('')}</div>`):''}
- ${S.adv.length>1?sec(t('El consejo se reunió','The council met'),[],`<p class="small">${t(`Tu plan combina ${S.adv.length} métodos. Esto dijo cada uno.`,`Your plan combines ${S.adv.length} methods. Here is what each one said.`)}</p><div class="council">${ADV.filter(x=>has(x.id)).map(x=>`<div>${cv(x.id)}<p>${t(...x.say)}</p></div>`).join('')}</div>`):''}`},
-habit(){const s=S.a.start,n=diff(today(),s)+1,c=Array.from({length:66},(_,i)=>isDone(add(s,i),'h')).filter(Boolean).length;
- return `<h2 tabindex="-1">${S.a.habit.trim()?esc(S.a.habit):t('Mi hábito','My habit')}</h2><p class="lead">${t('Repite siempre el mismo orden. Marca el día cuando lo cumplas.','Always repeat the same order. Tick the day when you do it.')}</p><div class="sec">${flow()}</div>
- ${has('lally')?sec(n<1?t(`Empieza el ${short(s)}`,`Starts on ${short(s)}`):n>66?t('Pasaste los 66 días','You are past 66 days'):t(`Día ${n} de 66`,`Day ${n} of 66`),['lally'],`<div class="ring">${ring(c/66,'h66')}<div><b>${c}</b><span class="small">${c===1?t('día cumplido','day done'):t('días cumplidos','days done')}</span></div></div><div class="g66">${Array.from({length:66},(_,i)=>{const d=add(s,i);return `<button class="day ${d===today()?'now':''}" style="--f:color-mix(in oklab,#ffc04d,#823a60 ${Math.round(i/65*100)}%);--fk:${i<30?'#33203f':'#fff'}" id="h-${i}" data-act="done" data-d="${d}" data-k="h" aria-pressed="${isDone(d,'h')}" aria-label="${t('Día','Day')} ${i+1}, ${short(d)}" ${open(d)?'':'disabled'}>${i+1}</button>`}).join('')}</div><p class="note">${lallyNote()}</p>`):''}
- ${has('ifthen')?sec(t('Mis planes si-entonces','My if-then plans'),['ifthen'],`<p class="hand">${t('Si termino de','If I finish')} ${mk(S.a.anchor)}, ${t('entonces voy a','then I will')} ${mk(S.a.mini||S.a.habit)}.</p>${ifthen()}`,'dark'):''}`},
-review(){const ms=Array.from({length:12},(_,i)=>{const d=day(S.a.start);return ymd(new Date(d.getFullYear(),d.getMonth()+i,1)).slice(0,7)});
+ <div class="cols"><div>${sec(pre?t('Qué harás ese día','What you will do that day'):t('Qué hacer hoy','What to do today'),[],it.length?`<div>${l.map(x=>todo(d,'a'+x.i,x.t,side(x))).join('')}${h?todo(d,'h',h,S.a.anchor.trim()?t('después de ','after ')+esc(S.a.anchor):t('hábito','habit')):''}</div>`:`<p>${t('No hay nada en tu plan para hoy. Descansa o adelanta algo.','Nothing in your plan for today. Rest or get ahead.')}</p>`,'',it.length&&!pre?t('Toca el círculo cuando termines.','Tap the circle when you finish.'):'')}
+ ${rest.length&&!pre?fold('rest',t('Hacer algo de otro día','Do something from another day'),`<div>${rest.map(x=>todo(d,'a'+x.i,x.t,x.days.map(i=>wd()[i]).join(' '))).join('')}</div>`):''}</div>
+ <div>${pre||isRest(mon)?'':progress(mon)}${hasIf()?sec(t('Si hoy se complica','If today gets hard'),[],ifthen(),'dark'):''}${(has('atomic')&&S.a.ident.trim())||(has('essential')&&no.length)?sec(t('Recuerda','Remember'),[],`${has('atomic')&&S.a.ident.trim()?`<p>${t('Soy una persona que','I am a person who')} <b>${esc(S.a.ident)}</b>.</p>`:''}${has('essential')&&no.length?`<div class="fields"><span class="small">${t('Hoy le digo no a','Today I say no to')}</span>${noList(no)}</div>`:''}`):''}</div></div>`},
+progress(){const mon=add(planMon(),S.week*7),n=wd(),first=mon<=monday(S.a.start),h=habitTxt(),s=S.a.start,c=Array.from({length:66},(_,i)=>isDone(add(s,i),'h')).filter(Boolean).length,dn=diff(today(),s)+1;
+ const rows=[...acts().map(x=>({k:'a'+x.i,t:x.t,days:x.days,q:need(mon,x)})),...(h?[{k:'h',t:h,days:[0,1,2,3,4,5,6],q:need(mon,{days:[0,1,2,3,4,5,6]})}]:[])];
+ const ms=Array.from({length:12},(_,i)=>{const d=day(s);return ymd(new Date(d.getFullYear(),d.getMonth()+i,1)).slice(0,7)});
  if(!ms.includes(S.month))S.month=ms.includes(today().slice(0,7))?today().slice(0,7):ms[0];const r=S.rev[S.month]||[];
- return `<div class="row"><h2 tabindex="-1" style="margin-right:auto">${t('Repaso del mes','Monthly review')}</h2><select id="month" style="width:auto;background:#fff" aria-label="${t('Mes','Month')}">${ms.map(m=>`<option value="${m}" ${m===S.month?'selected':''}>${cap(fmt(m+'-01',{month:'long',year:'numeric'}))}</option>`).join('')}</select></div>
- <p class="lead">${t('Responde al final de cada mes. Después cambia en tu plan lo que no te funcionó.','Answer at the end of each month. Then change what did not work in your plan.')} <button class="link" data-act="edit">${t('Editar respuestas','Edit answers')}</button></p>
- <div class="two">${revQ().map((q,i)=>`<label class="card"><h3>${q}</h3><textarea id="rv-${i}" data-rev="${i}" maxlength="1500">${esc(r[i])}</textarea></label>`).join('')}</div>`},
+ return `<div class="row" style="flex-wrap:nowrap"><div style="margin-right:auto"><h2 tabindex="-1">${t('Tu avance','Your progress')}</h2><p class="small">${short(mon)} – ${short(add(mon,6))}. ${weekName(mon)}</p></div><button class="chip" style="padding:8px 12px" id="wp" data-act="wk" data-v="-1" ${first?'disabled':''} aria-label="${t('Semana anterior','Previous week')}">${ic('left')}</button><button class="chip" style="padding:8px 12px" id="wn" data-act="wk" data-v="1" aria-label="${t('Semana siguiente','Next week')}">${ic('right')}</button></div>
+ ${isRest(mon)?`<p class="note">${t('Semana 13: revisa cómo te fue, descansa y decide qué sigue.','Week 13: review how it went, rest and decide what comes next.')}</p>`:''}
+ <div class="cols"><div>${rows.length?sec(t('Lo que hiciste','What you did'),[],rows.map(x=>`<div class="fields" style="gap:8px"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><b style="overflow-wrap:anywhere">${esc(x.t)}</b><span class="cnt">${t(`${count(mon,x.k)} de ${x.q}`,`${count(mon,x.k)} of ${x.q}`)}</span></div><div class="days">${n.map((l,i)=>{const d=add(mon,i);return `<button class="day ${x.days.includes(i)&&d>=s?'pl':''} ${d===today()?'now':''}" id="w-${x.k}-${i}" data-act="done" data-d="${d}" data-k="${x.k}" aria-pressed="${isDone(d,x.k)}" aria-label="${esc(x.t)}, ${fmt(d,{weekday:'long',day:'numeric'})}" ${open(d)?'':'disabled'}>${l}<br>${day(d).getDate()}</button>`}).join('')}</div></div>`).join(''),'',t('Los días más oscuros son los de tu plan. Si olvidaste marcar uno, tócalo aquí.','The darker days are the ones in your plan. If you forgot to tick one, tap it here.')):sec(t('Lo que hiciste','What you did'),[],`<div>${hand('','acts')}</div>`)}</div>
+ <div>${isRest(mon)?'':progress(mon)}${sec(t('¿Cómo leerlo?','How to read it'),[],`<p>${t('<b>Hiciste casi todo:</b> sigue igual.','<b>You did almost everything:</b> keep going.')}</p><p>${t('<b>Hiciste menos de la mitad:</b> quita una acción o usa menos días.','<b>You did less than half:</b> remove an action or use fewer days.')}</p><div><button class="btn alt" data-act="edit" data-v="acts">${t('Cambiar mis acciones','Change my actions')}</button></div>`,'warm')}</div></div>
+ <div class="folds">${has('lally')&&h?fold('h66',t('Mi hábito, día por día','My habit, day by day'),`<div class="ring">${ring(c/66,'h66')}<div><b>${c}</b><span class="small">${t('días hechos de 66','days done out of 66')}${dn<1?'':dn<=66?t(`. Hoy es el día ${dn}.`,`. Today is day ${dn}.`):''}</span></div></div><div class="g66">${Array.from({length:66},(_,i)=>{const d=add(s,i);return `<button class="day ${d===today()?'now':''}" style="--f:color-mix(in oklab,#ffc04d,#823a60 ${Math.round(i/65*100)}%);--fk:${i<30?'#33203f':'#fff'}" id="h-${i}" data-act="done" data-d="${d}" data-k="h" aria-pressed="${isDone(d,'h')}" aria-label="${t('Día','Day')} ${i+1}, ${short(d)}" ${open(d)?'':'disabled'}>${i+1}</button>`}).join('')}</div><p class="note">${lallyNote()}</p>`):''}
+ ${fold('rev',t('Repaso del mes: cuatro preguntas','Monthly review: four questions'),`<select id="month" aria-label="${t('Mes','Month')}">${ms.map(m=>`<option value="${m}" ${m===S.month?'selected':''}>${cap(fmt(m+'-01',{month:'long',year:'numeric'}))}</option>`).join('')}</select><div class="two">${revQ().map((q,i)=>`<label>${q}<span class="mw"><textarea id="rv-${i}" data-rev="${i}" maxlength="1500">${esc(r[i])}</textarea>${micB('rv-'+i)}</span></label>`).join('')}</div>`)}</div>`},
 more(){const c=(i,h,p,b)=>`<section class="card"><span class="badge">${ic(i)}</span><h3>${h}</h3><p>${p}</p><div class="fields">${b}</div></section>`;
- return `<h2 tabindex="-1">${t('Llévate tu plan','Take your plan with you')}</h2><div class="three">
- ${c('star',t('Mejóralo con una IA','Improve it with an AI'),t('Copia tu plan y pégalo en Claude, ChatGPT o Gemini. Te propondrá tus primeros 7 días.','Copy your plan and paste it into Claude, ChatGPT or Gemini. It will suggest your first 7 days.'),`<button class="btn" data-act="copyai">${t('Copiar prompt','Copy prompt')}</button>`)}
- ${c('phone',t('Pasar a mi teléfono','Move to my phone'),t('Escanea un código y abre una copia de tu plan. Los cambios que hagas después no se sincronizan.','Scan a code to open a copy of your plan. Changes you make later do not sync.'),`<button class="btn alt" data-act="phone">${t('Mostrar código','Show code')}</button>`)}
- ${c('page',t('En papel','On paper'),t('Tu plan, una semana en blanco y el repaso del mes, listos para imprimir.','Your plan, a blank week and the monthly review, ready to print.'),`<button class="btn alt" data-act="print">${t('Imprimir o PDF','Print or PDF')}</button><button class="btn alt" data-act="copyplan">${t('Copiar texto','Copy text')}</button>`)}
+ return `<h2 tabindex="-1">${t('Más opciones','More options')}</h2><div class="three">
+ ${c('phone',t('Pasar a mi teléfono','Move to my phone'),t('Escanea un código y abre una copia de tu plan. Los cambios que hagas después no se sincronizan.','Scan a code to open a copy of your plan. Changes you make later do not sync.'),`<button class="btn" data-act="phone">${t('Mostrar código','Show code')}</button>`)}
+ ${c('page',t('En papel','On paper'),t('Tu plan y una hoja semanal para marcar, listos para imprimir.','Your plan and a weekly sheet to tick, ready to print.'),`<button class="btn alt" data-act="print">${t('Imprimir o PDF','Print or PDF')}</button><button class="btn alt" data-act="copyplan">${t('Copiar texto','Copy text')}</button>`)}
+ ${c('star',t('Pedir otra opinión a una IA','Ask an AI for a second opinion'),t('Copia tu plan y pégalo en Claude, ChatGPT o Gemini. Te dirá si es realista y qué mejorar.','Copy your plan and paste it into Claude, ChatGPT or Gemini. It will tell you if it is realistic and what to improve.'),`<button class="btn alt" data-act="copyai">${t('Copiar mi plan para la IA','Copy my plan for the AI')}</button>`)}
  ${c('safe',t('Copia de seguridad','Backup'),t('El plan vive en este navegador. Guarda una copia si cambias de equipo.','The plan lives in this browser. Save a backup if you switch devices.'),`<button class="btn alt" data-act="backup">${t('Descargar copia','Download backup')}</button><button class="btn alt" data-act="restore">${t('Abrir una copia','Open a backup')}</button>`)}</div>
- ${sec(t('Cambiar el plan','Change the plan'),[],`<div class="row" style="gap:4px 24px"><button class="link" data-act="edit">${t('Editar respuestas','Edit answers')}</button><button class="link" data-act="go" data-v="pick">${t('Cambiar consejeros','Change advisors')}</button><button class="link" data-act="reset">${t('Empezar de nuevo','Start over')}</button></div>`)}
- ${sec(t('Fuentes','Sources'),[],`<ol class="src">${SRC.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`)}`}};
-const woop=()=>[[t('Deseo','Wish'),mainGoal()],[t('Resultado','Outcome'),S.a.outcome],[t('Obstáculo','Obstacle'),S.a.obst],['Plan',S.a.then]];
+ ${sec(t('Cambiar mi plan','Change my plan'),[],`<div>${changeList()}</div>`)}
+ ${fold('src',t('Fuentes','Sources'),`<ol class="src">${SRC.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`)}`}};
+const changeList=()=>[['edit','',t('Cambiar mis respuestas','Change my answers'),t('Tus libros se quedan igual.','Your books stay the same.')],['go','pick',t('Elegir otros libros','Choose other books'),t('Tus respuestas se quedan guardadas.','Your answers are kept.')],['reset','',t('Empezar de cero','Start from scratch'),t('Borra todo y vuelves a elegir los libros.','Deletes everything and you choose the books again.')]].map(x=>`<button class="todo" data-act="${x[0]}" data-v="${x[1]}"><span><b>${x[2]}</b><br><span class="small">${x[3]}</span></span><small>${ic('right')}</small></button>`).join('');
 const lallyNote=()=>t('66 días es una referencia, no una meta final. En el estudio de Lally y colegas (UCL, 2010) el rango fue de 18 a 254 días, y el valor más alto fue una proyección. Si fallas un día, vuelve al día siguiente.','66 days is a reference, not a finish line. In the study by Lally and colleagues (UCL, 2010) the range was 18 to 254 days, and the highest value was a projection. If you miss a day, come back the next day.');
-const revQ=()=>[t('¿Qué avancé?','What did I move forward?'),t('¿Qué no funcionó?','What did not work?'),t('¿Qué voy a ajustar?','What will I adjust?'),t('¿Cuál es mi prioridad para el próximo mes?','What is my priority for next month?')];
-const TABS=()=>[['today',t('Hoy','Today'),'sun'],['week',t('Semana','Week'),'cal'],['year',t('Año','Year'),'flag'],...(has('atomic','tiny','lally','ifthen')?[['habit',t('Hábito','Habit'),'loop']]:[]),['review',t('Repaso','Review'),'pen'],['more',t('Llevar','Take it'),'send']];
-const plan=()=>{const T=TABS();if(S.tab!=='guide'&&!T.some(x=>x[0]===S.tab))S.tab='today';
+const revQ=()=>[t('¿Qué avancé?','What did I move forward?'),t('¿Qué no funcionó?','What did not work?'),t('¿Qué voy a cambiar?','What will I change?'),t('¿Cuál es mi prioridad para el próximo mes?','What is my priority for next month?')];
+const TABS=()=>[['plan',t('Mi plan','My plan'),'cal'],['today',t('Hoy','Today'),'sun'],['progress',t('Avance','Progress'),'flag'],['more',t('Más','More'),'send']];
+const plan=()=>{const T=TABS();if(!T.some(x=>x[0]===S.tab))S.tab='plan';
  return `<div class="wrap app"><nav class="nav" aria-label="${t('Secciones','Sections')}">${T.map(x=>`<button id="tab-${x[0]}" data-act="tab" data-v="${x[0]}" ${x[0]===S.tab?'aria-current="page"':''}>${ic(x[2])}${x[1]}</button>`).join('')}</nav><main class="sheet">${V[S.tab]()}</main></div>`};
 
 /* ---------- text, AI prompt and print ---------- */
-const sections=()=>{const a=S.a,f=l=>l.filter(x=>x[1].trim()),o=[];const p=(h,by,l)=>o.push({h,by:by.filter(i=>has(i)),l});
- if(has('atomic'))p(t('Soy una persona que','I am a person who'),['atomic'],[['',a.ident]]);
- p(t('Mis metas','My goals'),['essential'],a.goals.map((x,i)=>[(i+1)+'.',x]).filter((x,i)=>x[1].trim()||!i));
- if(has('one'))p(t('Mi única cosa','My ONE Thing'),['one'],[[t('Año:','Year:'),a.one],[t('Trimestre:','Quarter:'),S.oneQ['q'+cycOf(planMon())]||'']]);
- if(has('essential'))p(t('Mi lista de NO','My NO list'),['essential'],f(a.no.map(x=>['✕',x])));
- p(t('Acciones de cada semana','Weekly actions'),['twelve'],acts().map(x=>[`${x.n}×`,x.t]));
- if(has('twelve'))p(t('Ciclos','Cycles'),['twelve'],a.cycles.map((c,i)=>{const s=add(week1(),i*91);return[`${i+1} (${short(s)} – ${short(add(s,90))}):`,c]}));
- if(has('deep'))p(t('Bloques sin distracciones','Distraction-free blocks'),['deep'],[...a.dDays].sort().map(i=>[`${cap(wdl()[i])} ${blockText()}:`,a.dTask]));
- if(has('atomic','tiny','lally','ifthen'))p(t('Mi hábito','My habit'),['atomic','tiny','lally','ifthen'],[[t('Hábito:','Habit:'),a.habit],[t('Después de:','After:'),a.anchor],[t('Voy a:','I will:'),a.mini],...(has('tiny')?[[t('Celebro:','I celebrate:'),a.celeb]]:[])]);
- if(has('ifthen','woop'))p(t('Plan si-entonces','If-then plan'),['ifthen','woop'],[[t('Si:','If:'),a.obst],[t('Entonces:','Then:'),a.then]]);
- else p(t('Mi obstáculo','My obstacle'),[],[['',a.obst]]);
- if(has('woop'))p('WOOP',['woop'],woop().map(r=>[r[0]+':',r[1]]));
+const sections=()=>{const a=S.a,f=l=>l.filter(x=>x[1].trim()),o=[],h=habitTxt();const p=(h,by,l)=>{if(l.length)o.push({h,by:by.filter(i=>has(i)),l})};
+ p(t('Mis metas','My goals'),['essential'],f(a.goals.map((x,i)=>[(i+1)+'.',x])));
+ if(has('twelve'))p(t('Qué quiero terminar','What I want to finish'),['twelve'],a.cycles.map((c,i)=>{const s=add(week1(),i*91);return[`${short(s)} – ${short(add(s,90))}:`,c]}));
+ p(t('Mi semana','My week'),['twelve','deep'],[...(h?[[t('Todos los días:','Every day:'),h+(a.anchor.trim()?` (${t('después de','after')} ${a.anchor.trim()})`:'')]]:[]),...(acts().length?wdl().map((n,w)=>[n+':',dayActs(w).map(x=>(x.time?x.time+' ':'')+x.t.trim()+(isF(x)?` (${dur()} ${t('sin interrupciones','no interruptions')})`:'')).join('; ')||t('libre','free')]):[])]);
+ if(has('ifthen','woop'))p(t('Si un día se complica','If a day gets hard'),['ifthen','woop'],f([[t('Si pasa esto:','If this happens:'),a.obst],[t('Entonces voy a:','Then I will:'),a.then]]));
+ p(t('Mis recordatorios','My reminders'),['one','atomic','tiny','essential','woop'],f([...(has('one')?[[t('Mi prioridad número uno:','My number one priority:'),a.one]]:[]),...(has('atomic')?[[t('Soy una persona que:','I am a person who:'),a.ident]]:[]),...(has('tiny')&&h?[[t('Celebro mi hábito así:','I celebrate my habit like this:'),a.celeb]]:[]),...(has('woop')?[[t('Lo mejor de lograrlo:','The best part of getting there:'),a.outcome]]:[]),...(has('essential')?a.no.map(x=>[t('Le digo no a:','I say no to:'),x]):[])]));
  return o};
-const planText=()=>t('MI PLANIFICADOR 2027','MY 2027 PLANNER')+'\n'+t('Empieza: ','Starts: ')+S.a.start+'\n\n'+sections().map(s=>`${s.h.toUpperCase()}${s.by.length?` (${s.by.map(name).join(', ')})`:''}\n${s.l.map(x=>`${x[0]} ${x[1].trim()||'—'}`.trim()).join('\n')||'—'}`).join('\n\n');
-const aiText=()=>{const T=TIMES.find(r=>r[0]===S.a.time)[1],ar=AREAS.filter(r=>S.a.areas.includes(r[0])).map(r=>t(r[1],r[2])).join(', ')||'—',ad=ADV.filter(x=>has(x.id)).map(x=>`- ${name(x.id)} (${x.by})`).join('\n');
+const planText=()=>t('MI PLAN 2027','MY 2027 PLAN')+'\n'+t('Empieza: ','Starts: ')+S.a.start+'\n\n'+sections().map(s=>`${s.h.toUpperCase()}${s.by.length?` (${s.by.map(name).join(', ')})`:''}\n${s.l.map(x=>`${x[0]} ${x[1].trim()||'—'}`.trim()).join('\n')}`).join('\n\n');
+const aiText=()=>{const ar=AREAS.filter(r=>S.a.areas.includes(r[0])).map(r=>t(r[1],r[2])).join(', ')||'—',ad=ADV.filter(x=>has(x.id)).map(x=>`- ${name(x.id)} (${x.by})`).join('\n');
  return t(`Actúa como mi consejo de planificación para 2027. Responde en español, con lenguaje claro y directo.
 
 Usa solo estos métodos:
 ${ad}
 
 Áreas: ${ar}
-Tiempo disponible al día: ${T}
 
 ${planText()}
 
 Haz esto, en orden:
 1. Dime qué parte del plan es vaga, demasiado ambiciosa o contradictoria. Sé honesto.
 2. Hazme hasta 3 preguntas si te falta algo importante, y espera mis respuestas.
-3. Reescribe las metas y acciones para que sean concretas y quepan en mi tiempo.
+3. Reescribe las metas y acciones para que sean concretas y realistas.
 4. Propón mis primeros 7 días, día por día.
 Indica qué método inspira cada recomendación. No inventes citas de los libros ni datos de los estudios.`,
 `Act as my planning council for 2027. Reply in English, in clear and direct language.
@@ -508,20 +524,19 @@ Use only these methods:
 ${ad}
 
 Areas: ${ar}
-Time available per day: ${T}
 
 ${planText()}
 
 Do this, in order:
 1. Tell me which parts of the plan are vague, too ambitious or contradictory. Be honest.
 2. Ask me up to 3 questions if something important is missing, and wait for my answers.
-3. Rewrite the goals and actions so they are concrete and fit my time.
+3. Rewrite the goals and actions so they are concrete and realistic.
 4. Propose my first 7 days, day by day.
 Say which method inspires each recommendation. Do not invent quotes from the books or data from the studies.`)};
 const buildPrint=()=>{if(!S.adv.length){$('#print').innerHTML='<h1>Consejo de Libros 2027</h1>';return}
  const by=s=>s.by.length?`<small>${t('Inspirado en','Inspired by')} ${s.by.map(i=>esc(name(i))).join(', ')}</small>`:'',ac=acts();
- $('#print').innerHTML=`<h1>${t('Mi 2027','My 2027')}</h1><br><div class="ps"><h3>${t('Cómo usar este plan','How to use this plan')}</h3>${rhythm().map(x=>`<p><b>${x[2]}:</b> ${x[3]}</p>`).join('')}</div>${sections().map(s=>`<div class="ps"><h3>${s.h}</h3>${(s.l.length?s.l:[['','']]).map(x=>`<p><b>${esc(x[0])}</b> ${esc(x[1])}</p>`).join('')}${by(s)}</div>`).join('')}
- <div class="pg"><h2>${t('Mi semana','My week')}</h2><div class="ps"><p>${t('Semana del:','Week of:')}</p><p>${t('Lo más importante:','Most important thing:')}</p></div><table class="pt"><tr><th>${t('Acción','Action')}</th>${wd().map(x=>`<th>${x}</th>`).join('')}</tr>${[...ac.map(x=>`${esc(x.t)} (${x.n}×)`),...(hasHabit()?[esc(S.a.mini||S.a.habit)]:[]),'','',''].map(x=>`<tr><td>${x}</td>${'<td></td>'.repeat(7)}</tr>`).join('')}</table>${has('twelve')?`<br><div class="ps"><p>${t('Puntaje (hechas ÷ planeadas):','Score (done ÷ planned):')}</p></div>`:''}<h3>${t('Notas','Notes')}</h3><div class="lines"></div><div class="lines"></div></div>
+ $('#print').innerHTML=`<h1>${t('Mi plan 2027','My 2027 plan')}</h1><br><div class="ps"><h3>${t('Cómo usar este plan','How to use this plan')}</h3><p>${t('Cada día mira qué te toca y márcalo en la hoja semanal. Los domingos revisa qué cumpliste. Si algo no funcionó, cámbialo.','Each day, check what is planned and tick it on the weekly sheet. On Sundays, review what you did. If something did not work, change it.')}</p></div>${sections().map(s=>`<div class="ps"><h3>${s.h}</h3>${s.l.map(x=>`<p><b>${esc(x[0])}</b> ${esc(x[1])}</p>`).join('')}${by(s)}</div>`).join('')}
+ <div class="pg"><h2>${t('Hoja semanal','Weekly sheet')}</h2><div class="ps"><p>${t('Semana del:','Week of:')}</p><p>${t('Lo más importante:','Most important thing:')}</p></div><table class="pt"><tr><th>${t('Acción','Action')}</th>${wd().map(x=>`<th>${x}</th>`).join('')}</tr>${[...ac.map(x=>[esc(x.t),x.days]),...(habitTxt()?[[esc(habitTxt()),[0,1,2,3,4,5,6]]]:[]),['',[]],['',[]],['',[]]].map(x=>`<tr><td>${x[0]}</td>${[0,1,2,3,4,5,6].map(i=>`<td>${x[1].includes(i)?'○':''}</td>`).join('')}</tr>`).join('')}</table>${has('twelve')?`<br><div class="ps"><p>${t('Puntaje (hechas ÷ planeadas):','Score (done ÷ planned):')}</p></div>`:''}<h3>${t('Notas','Notes')}</h3><div class="lines"></div><div class="lines"></div></div>
  ${has('lally')?`<div class="pg"><h2>${t('66 días','66 days')}</h2><div class="p66">${Array.from({length:66},(_,i)=>`<span>${i+1}</span>`).join('')}</div><br><p>${lallyNote()}</p></div>`:''}
  <div class="pg"><h2>${t('Repaso del mes','Monthly review')}</h2>${revQ().map(q=>`<div class="ps"><h3>${q}</h3><div class="lines"></div></div>`).join('')}</div>
  <div class="ps"><h3>${t('Fuentes','Sources')}</h3><small>${SRC.map(esc).join(' ')}</small></div>`};
@@ -576,7 +591,7 @@ const from64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c
 const planLink=async lite=>{const p={v:1,lang:S.lang,adv:S.adv,a:S.a,d:packDone(),oneQ:S.oneQ};if(!lite)Object.assign(p,{oneW:S.oneW,oneD:S.oneD,rev:S.rev});
  const b=new TextEncoder().encode(JSON.stringify(p)),z='CompressionStream'in window;
  return (location.protocol==='https:'?location.origin+location.pathname:'https://celfiew.github.io/consejo-de-libros-2027/')+'#p='+(z?'z':'j')+to64(z?await pipe(b,new CompressionStream('deflate-raw')):b)};
-const usePlan=x=>{S=clean(x);S.screen='plan';S.ready=true;S.tab='today';S.saved=today();render(1);toast(t('Tu plan ya está en este dispositivo.','Your plan is now on this device.'))};
+const usePlan=x=>{S=clean(x);S.screen='plan';S.ready=true;S.tab='plan';S.saved=today();render(1);toast(t('Tu plan ya está en este dispositivo.','Your plan is now on this device.'))};
 const readLink=async()=>{const h=location.hash;if(!h.startsWith('#p='))return;if(cur)cur={...cur,d:cur.d+1};history.replaceState(cur,'',location.pathname+location.search);await 0;
  try{if(h.length>4000)throw 0;const b=from64(h.slice(4)),x=JSON.parse(new TextDecoder().decode(h[3]==='z'?await pipe(b,new DecompressionStream('deflate-raw')):b));
   if(!x||x.v!==1||!x.a)throw 0;x.done=unpackDone(x.d);
@@ -587,7 +602,7 @@ const readLink=async()=>{const h=location.hash;if(!h.startsWith('#p='))return;if
 let toastT;const toast=m=>{const e=$('.toast');e.textContent=m;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const copy=async x=>{let ok=false;try{await navigator.clipboard.writeText(x);ok=true}catch{const e=document.createElement('textarea');e.value=x;document.body.append(e);e.select();try{ok=document.execCommand('copy')}catch{}e.remove()}
  toast(ok?t('Copiado. Ya puedes pegarlo.','Copied. You can paste it now.'):t('No se pudo copiar en este navegador.','This browser could not copy it.'))};
-const render=(move)=>{
+const render=(move)=>{if(rec){const x=rec;rec=null;x.abort()}if(move){err='';timeAt=-1;$('.toast').hidden=true}
  const keep=document.activeElement?.id,nx=$('.nav')?.scrollLeft||0;
  document.documentElement.lang=S.lang;document.title=t('Consejo de Libros 2027','The Book Council 2027');
  $('#goback').setAttribute('aria-label',t('Atrás','Back'));$('.brand').textContent=t('Consejo de Libros 2027','The Book Council 2027');
@@ -611,33 +626,49 @@ const startHistory=()=>{history.scrollRestoration='manual';const k=spot(),old=hi
  const e=(screen,step=0,tab='')=>({screen,step,tab}),l=[e('cover')];
  if(k.screen==='pick'||k.screen==='ask')l.push(e('pick'));
  if(k.screen==='ask')for(let i=0;i<=k.step;i++)l.push(e('ask',i));
- if(k.screen==='plan'){l.push(e('plan',0,'today'));if(k.tab!=='today')l.push(k)}
+ if(k.screen==='plan'){l.push(e('plan',0,'plan'));if(k.tab!=='plan')l.push(k)}
  l.forEach((x,d)=>{cur={...x,d};d?history.pushState(cur,''):history.replaceState(cur,'')})};
 addEventListener('popstate',ev=>{const s=ev.state,d=$('#dlg');if(!s||!Number.isInteger(s.d)||!cur)return;
  if(same(s,cur)){cur=s;return}
  if(d.open){d.close();return history.go(cur.d-s.d)}
  cur=null;S.screen=s.screen;S.step=s.step;S.week=0;if(s.tab)S.tab=s.tab;
- if((S.screen==='ask'&&!S.adv.length)||(S.screen==='plan'&&!(S.ready&&S.adv.length)))S.screen='cover';
+ if((S.screen==='ask'&&!S.adv.length)||(S.screen==='plan'&&!(S.ready&&S.adv.length))){if(s.d>0){cur=s;return history.go(-s.d)}S.screen='cover'}
  render(1);cur={...spot(),d:s.d};history.replaceState(cur,'')});
 /* The sun and the rings travel from their last position to the new one. */
 const last={},moveSun=()=>document.querySelectorAll('[data-p]').forEach(e=>{const{k,p}=e.dataset;e.style.setProperty('--p',last[k]??0);e.getBoundingClientRect();getComputedStyle(e).top;e.style.setProperty('--p',p);last[k]=p});
 const toggle=(l,v)=>{const i=l.indexOf(v);if(i>=0)l.splice(i,1);else l.push(v)};
 const confirmBox=(txt,yes,fn)=>{const d=$('#dlg');d.className='';d.innerHTML=`<p style="margin-bottom:18px">${txt}</p><div class="row"><button class="btn alt" id="dn">${t('Cancelar','Cancel')}</button><button class="btn" id="dy">${yes}</button></div>`;d.showModal();$('#dn').onclick=()=>d.close();$('#dy').onclick=()=>{d.close();fn()}};
+/* Voice answers, only where the browser supports them. */
+let rec=null;
+const listen=id=>{const el=()=>document.getElementById(id),mark=on=>document.querySelectorAll('.mic').forEach(b=>b.classList.toggle('on',on&&b.dataset.v===id)),base=el()?.value.trim()||'';
+ const r=rec=new SR(),nav=navigator.language||'';r.lang=nav.toLowerCase().startsWith(S.lang)?nav:t('es-US','en-US');r.interimResults=true;
+ r.onresult=e=>{const f=el();if(!f||rec!==r)return;const said=[...e.results].map(x=>x[0].transcript).join('').trim().replace(/\.$/,'');f.value=((base?base+' ':'')+said).slice(0,f.maxLength>0?f.maxLength:1500);f.dispatchEvent(new Event('input',{bubbles:true}))};
+ r.onerror=e=>{if(e.error==='aborted')return;toast(e.error==='not-allowed'||e.error==='service-not-allowed'?t('El navegador no dio permiso para usar el micrófono.','The browser did not allow the microphone.'):e.error==='no-speech'?t('No escuché nada. Toca el micrófono e intenta otra vez.','I did not hear anything. Tap the microphone and try again.'):t('La voz no funcionó en este navegador. Puedes escribir tu respuesta.','Voice did not work in this browser. You can type your answer.'))};
+ r.onend=()=>{if(rec===r){rec=null;mark(false)}};
+ try{r.start();mark(true);toast(t('Te escucho. Habla ahora.','Listening. Speak now.'))}catch{rec=null;mark(false);toast(t('La voz no funcionó en este navegador. Puedes escribir tu respuesta.','Voice did not work in this browser. You can type your answer.'))}};
 const ACT={
  home(){S.screen='cover';render(1)},
  lang(v){S.lang=v;render()},
  go(v){S.screen=v==='pick'&&S.ready&&S.adv.length&&!$('.sheet')?'plan':v;render(1)},
  adv(v){toggle(S.adv,v);render()},
+ idea(p,b){const l=S.a[p],x=b.dataset.x;if(!Array.isArray(l))S.a[p]=x;else{let i=l.findIndex(y=>!(y.t??y).trim());if(i<0){if(l.length>=MAX)return;i=l.push(newRow(p))-1}if(p==='acts')l[i].t=x;else l[i]=x}err='';render()},
+ day(v){const[i,j]=v.split('.').map(Number),x=S.a.acts[i];toggle(x.days,j);x.days.sort();err='';render()},
+ addtime(v){timeAt=+v;render();document.getElementById('f-a-acts-'+v+'-time')?.focus()},
+ focus(v){S.a.acts[v].focus=!S.a.acts[v].focus;render()},
+ finish(){S.screen='plan';S.tab='plan';render(1)},
+ change(){const d=$('#dlg');d.className='wide';d.innerHTML=`<h3>${t('¿Qué quieres cambiar?','What do you want to change?')}</h3><div style="margin:14px 0">${changeList()}</div><button class="btn alt" id="dn">${t('Cancelar','Cancel')}</button>`;d.showModal();$('#dn').onclick=()=>d.close()},
+ mic(id){if(rec)return rec.stop();if(S.mic)return listen(id);
+  confirmBox(t('Vas a responder con la voz. Tu navegador convierte el audio en texto y puede enviarlo a su proveedor, por ejemplo Google o Apple. Nosotros no lo guardamos.','You will answer by voice. Your browser turns the audio into text and may send it to its provider, for example Google or Apple. We do not store it.'),t('Usar mi voz','Use my voice'),()=>{S.mic=true;save();listen(id)})},
  pack(v){const p=PACKS.find(x=>x.id===v),on=packOn(p);S.adv=S.adv.filter(i=>!p.ids.includes(i));if(!on)S.adv.push(...p.ids);render()},
  packall(){S.adv=S.adv.length===ADV.length?[]:ADV.map(a=>a.id);render()},
  addrow(k){const l=S.a[k];if(l.length<MAX)l.push(newRow(k));render();document.getElementById('f-a-'+k+'-'+(l.length-1)+(k==='acts'?'-t':''))?.focus()},
  toask(){S.screen='ask';S.step=0;render(1)},
  area(v){toggle(S.a.areas,v);render()},
  time(v){S.a.time=+v;render()},
- dday(v){toggle(S.a.dDays,+v);render()},
  back(){if(cur?.d>0)history.back();else{S.screen='cover';render(1)}},
- next(){if(S.step<steps().length-1)S.step++;else{S.screen='plan';S.ready=true;S.tab='guide';S.week=0}render(1)},
- edit(){S.screen='ask';S.step=0;render(1)},
+ next(){const q=steps(),s=q[S.step];if(s.need&&!s.full()){err=s.need;render();$('.err')?.scrollIntoView({block:'center'});return}
+  if(S.step<q.length-1)S.step++;else{S.screen='plan';S.ready=true;S.tab='plan';S.week=0}render(1)},
+ edit(v){S.screen='ask';S.step=Math.max(0,steps().findIndex(x=>x.id===v));render(1)},
  tab(v){S.tab=v;S.week=0;render(1)},
  wk(v){S.week+=+v;render()},
  startnow(){S.a.start=today();render()},
@@ -650,14 +681,15 @@ const ACT={
   d.showModal();$('#dn').onclick=()=>d.close()},
  backup(){S.saved=today();render();const u=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='planner-2027.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),2000)},
  restore(){$('#file').click()},
- reset(){confirmBox(t('Se borran tus respuestas y tu progreso en este navegador. No se puede deshacer.','This deletes your answers and progress in this browser. It cannot be undone.'),t('Borrar todo','Delete everything'),()=>{const l=S.lang;S=blank();S.lang=l;save();if(cur?.d>0)history.go(-cur.d);else render(1)})}
+ reset(){confirmBox(t('Se borran tus respuestas y tu progreso en este navegador. No se puede deshacer.','This deletes your answers and progress in this browser. It cannot be undone.'),t('Borrar todo','Delete everything'),()=>{const l=S.lang,m=S.mic;S=blank();S.lang=l;S.mic=m;S.screen='pick';render(1)})}
 };
-document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b&&!b.disabled)ACT[b.dataset.act](b.dataset.v,b)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b&&!b.disabled){if(b.closest('#dlg'))$('#dlg').close();ACT[b.dataset.act](b.dataset.v,b)}});
 document.addEventListener('input',e=>{const el=e.target;
  if(el.dataset.rev!==undefined){(S.rev[S.month]??=['','','',''])[+el.dataset.rev]=el.value;return save()}
  if(!el.dataset.b)return;
- if(el.type==='date'&&!/^20\d\d-/.test(el.value))return;if(el.type==='time'&&!el.value)return;
- const p=el.dataset.b.split('.'),k=p.pop();let o=S;for(const x of p)o=o[x];o[k]='num'in el.dataset?+el.value:el.value;save()});
+ if(el.type==='date'&&!/^20\d\d-/.test(el.value))return;
+ const p=el.dataset.b.split('.'),k=p.pop();let o=S;for(const x of p)o=o[x];o[k]=el.value;save();
+ if(S.screen==='ask'){const q=steps(),s=q[S.step],b=$('#nextb');if(b&&s)b.textContent=nextLabel(s,S.step===q.length-1);if(err){err='';$('.err')?.remove()}}});
 document.addEventListener('change',e=>{if(e.target.id==='month'){S.month=e.target.value;render()}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S.screen==='ask'&&e.target.matches('input'))ACT.next()});
 $('#file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;

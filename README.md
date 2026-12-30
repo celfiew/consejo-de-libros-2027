@@ -6,5 +6,6 @@
 
 - Todo está en `index.html`. Descárgalo y ábrelo. / Everything is in `index.html`. Download it and open it.
 - Pasa una copia del plan a tu teléfono con un código QR (no se sincroniza). / Move a copy of the plan to your phone with a QR code (it does not sync).
+- Puedes responder con la voz. El navegador convierte el audio en texto y puede enviarlo a su proveedor. / You can answer by voice. The browser turns audio into text and may send it to its provider.
 - Idioma directo / Direct language link: `?lang=es`, `?lang=en`
 - Proyecto independiente, sin afiliación con los autores o editoriales. / Independent project, not affiliated with the authors or publishers.
