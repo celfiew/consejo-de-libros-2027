@@ -5,5 +5,6 @@
 **EN:** A free 2027 planner in Spanish and English. Choose from 6 books and 3 studies, answer a few questions and get a plan to use every day or print. No account: your answers are saved only in your browser.
 
 - Todo está en `index.html`. Descárgalo y ábrelo. / Everything is in `index.html`. Download it and open it.
+- Pasa una copia del plan a tu teléfono con un código QR (no se sincroniza). / Move a copy of the plan to your phone with a QR code (it does not sync).
 - Idioma directo / Direct language link: `?lang=es`, `?lang=en`
 - Proyecto independiente, sin afiliación con los autores o editoriales. / Independent project, not affiliated with the authors or publishers.
