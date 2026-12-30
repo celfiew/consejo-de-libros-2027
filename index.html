@@ -90,8 +90,18 @@ label.tm{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--soft
 .ideas{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ideas .small{width:100%}.idea{min-height:42px;padding:6px 16px;border-radius:99px;border:2px dashed #e5b9ab;font-size:15.5px;font-weight:500;text-align:left}.idea:hover{background:var(--tint)}
 .err{background:#ffdcd2;color:#8f2a17;border-radius:16px;padding:14px 18px;font-weight:600}
 .gbar{background:var(--coral);color:#fff;border-radius:26px;padding:22px 26px;display:grid;gap:8px;box-shadow:var(--sh)}.gbar strong{font:700 clamp(25px,3.4vw,36px)/1.12 var(--disp);overflow-wrap:anywhere}.gbar .link{color:#fff}
-.how{list-style:none;margin:0;padding:0 4px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px 22px}.how li{display:flex;gap:12px;font-size:16px}.how i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--sun);font:700 16px/30px var(--disp);text-align:center}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px 22px}.how li{display:flex;gap:12px;font-size:16px}.how .btn{justify-self:start}.how i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--sun);font:700 16px/30px var(--disp);text-align:center}
 .wk{display:grid;gap:8px}.wk>div{display:grid;grid-template-columns:128px 1fr;gap:4px 16px;background:#fbf1ee;border-radius:16px;padding:13px 18px;align-items:baseline}.wk .all{background:#fff0c9}.wk .now{box-shadow:inset 0 0 0 2px var(--coral)}.wk p+p{margin-top:7px}.wk p{font-weight:600;overflow-wrap:anywhere}.wk time{color:#8f2a17;margin-right:4px}.wk small{font-weight:500;color:var(--soft);font-size:15px}.wk .foc{background:#dff0ee;color:#0b4f5a;border-radius:99px;padding:2px 10px;white-space:nowrap}.wk .free{font-weight:400;color:var(--soft)}
+#mis{display:inline-flex;align-items:center;gap:8px;flex-wrap:nowrap;text-align:left}#mis .ic{flex:none}
+.gl,.gp{display:grid;gap:12px}.gl>div{border-left:6px solid var(--g);background:#fbf1ee;border-radius:14px;padding:13px 18px;overflow-wrap:anywhere}.gl b{font:700 19px/1.2 var(--disp)}.gl p{margin-top:5px}.gl small{color:var(--soft);font-size:15px}
+.wait{background:#fdf8f6;border-radius:18px;padding:14px 18px;display:grid;gap:4px}.gp>div{display:grid;gap:8px}.gp b{overflow-wrap:anywhere}.gp .track{background:#fbe5de}.gp u{background:var(--g)}
+.gd{position:relative;padding-left:18px}.gd::before{content:"";position:absolute;left:0;top:.48em;width:10px;height:10px;border-radius:50%;background:var(--g)}
+.gt{font-size:14px;font-weight:600;border-radius:99px;padding:4px 13px;background:color-mix(in srgb,var(--g) 13%,#fff);color:color-mix(in srgb,var(--g) 78%,#000);overflow-wrap:anywhere}.gt.pri{--g:#d99a1c}
+.path{list-style:none;margin:0;padding:0;display:grid}.path li{display:flex;gap:16px;position:relative;padding-bottom:20px}.path li:not(:last-child)::before{content:"";position:absolute;left:25px;top:52px;bottom:0;border-left:4px dotted #ecc9c0}.path .ok:not(:last-child)::before{border-left:4px solid var(--sun)}
+.node{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:var(--sh),0 4px 0 #ecd6d3;display:grid;place-items:center;font:700 21px var(--disp);color:var(--soft)}.on>.node{background:var(--coral);color:#fff;box-shadow:0 4px 0 #a92f1a}.ok>.node{background:var(--sun);color:var(--ink);box-shadow:0 4px 0 #dfa52f}.sk>.node{opacity:.6}
+.nb{padding-top:7px;display:grid;align-content:start;min-height:54px;overflow-wrap:anywhere}.ok>.nb b{color:var(--soft)}.stepc{flex:1;gap:12px}.stepc h3{font-size:25px;overflow-wrap:anywhere}.alt{background:#fff0c9;border-radius:18px;padding:16px;display:grid;gap:12px}
+.road{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:16px}.road li{display:flex;align-items:center;gap:16px;padding-left:calc(var(--x)*24px);position:relative}.road span{display:grid}.road small{color:var(--soft);font-size:14.5px}
+.wn{flex:none;width:62px;height:62px;border-radius:50%;padding:6px;background:conic-gradient(var(--sun) calc(var(--p)*1%),#f3e4e2 0)}.wn i{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#fff;font:700 20px var(--disp);color:var(--soft)}.wn.past i{color:var(--ink)}.wn.cur i{background:var(--coral);color:#fff}.wn.sel{outline:3px solid var(--ink);outline-offset:3px}#wkd{scroll-margin-top:84px;align-content:start}
 .folds{display:grid;gap:12px}.folds .fold{margin:0}.fold .in{padding:2px 22px 22px;display:grid;gap:16px}.fold summary{font-size:18px}.ol{margin:0;padding-left:22px;font-weight:600}.ol li{margin:6px 0}
 .cyc label{background:#fbf1ee;border-radius:18px;padding:14px;align-content:start}.cyc input:not([type=file]){background:#fff}.day.pl:not([aria-pressed=true]){background:#ffd9cb;color:#6d2415}
 .todo small .ic{color:var(--coral)}
@@ -162,7 +172,7 @@ footer{font-size:14px;color:var(--soft);padding-block:20px 30px}
  .book{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 14px;align-content:start;align-items:start}.book .cv{width:68px}.book strong{font-size:17px;padding:0}.book small,.book p:not(.gives){display:none}.gives{font-size:14px!important;margin-top:4px}.gives b{display:none}.gives::first-letter{text-transform:uppercase}
  .aims{gap:12px}.aim{padding:16px 18px;gap:7px}.aim .cv{width:38px}.aim small{display:none}.back+.brand::before{display:none}[data-s=cover] .brand::before{display:block}.skyline .cv{width:21%}.skyline .cv:nth-child(n+6){display:none}
  .hero{padding:22px;min-height:200px;gap:40px;border-radius:26px;--sz:84px;--sx:70%}.card{padding:20px 18px;border-radius:22px}.days{gap:5px}.g66{grid-template-columns:repeat(6,1fr)}.day{border-radius:12px}
- .how{grid-template-columns:minmax(0,1fr)}.wk>div{grid-template-columns:86px 1fr;gap:4px 10px;padding:11px 14px}.gbar{padding:20px;border-radius:22px}.dots{gap:4px}.dot{width:38px;height:38px}
+ .how ol{grid-template-columns:minmax(0,1fr)}.how .btn{width:100%}.stepc{padding:18px}.path li{gap:12px}.stepc .btn{flex:1 1 auto}.wk>div{grid-template-columns:86px 1fr;gap:4px 10px;padding:11px 14px}.gbar{padding:20px;border-radius:22px}.dots{gap:4px}.dot{width:38px;height:38px}
  .bar .minis .cv{display:none}.bar .btn{padding-inline:20px}.minis span:last-child{margin:0}.form .btn{flex:1}.todo{padding:10px 14px}
 }
 @media(max-width:420px){.cyc,.woop{grid-template-columns:minmax(0,1fr)}}
@@ -241,13 +251,13 @@ const A=Object.fromEntries(ADV.map(a=>[a.id,a]));
 const name=id=>id==='ifthen'?t('Planes si-entonces','If-then plans'):A[id].n;
 const SRC=[
 'Clear, J. (2018). Atomic Habits.','Fogg, B. J. (2019). Tiny Habits.','Moran, B. P. & Lennington, M. (2013). The 12 Week Year.','Keller, G. & Papasan, J. (2013). The ONE Thing.','McKeown, G. (2014). Essentialism.','Newport, C. (2016). Deep Work.',
-'Lally, P., van Jaarsveld, C., Potts, H. & Wardle, J. (2010). How are habits formed. European Journal of Social Psychology.','Gollwitzer, P. M. (1999). Implementation intentions. American Psychologist.','Wang, G., Wang, Y. & Gai, X. (2021). Meta-analysis of mental contrasting with implementation intentions. Frontiers in Psychology.'];
+'Lally, P., van Jaarsveld, C., Potts, H. & Wardle, J. (2010). How are habits formed. European Journal of Social Psychology.','Dalton, A. N. & Spiller, S. A. (2012). Too much of a good thing: The benefits of implementation intentions depend on the number of goals. Journal of Consumer Research.','Gollwitzer, P. M. (1999). Implementation intentions. American Psychologist.','Wang, G., Wang, Y. & Gai, X. (2021). Meta-analysis of mental contrasting with implementation intentions. Frontiers in Psychology.'];
 const AREAS=[['health','Salud','Health'],['work','Trabajo o negocio','Work or business'],['money','Dinero','Money'],['learn','Aprendizaje','Learning'],['people','Relaciones','Relationships'],['create','Creatividad','Creativity'],['other','Otra','Other']];
 const TIMES=[[15,'15 min'],[30,'30 min'],[60,'1 h'],[120,'2 h +']];
 
 /* ---------- state ---------- */
-const blank=()=>({v:1,lang:'es',screen:'cover',step:0,tab:'plan',ready:false,month:'',saved:'',mic:false,adv:[],week:0,
- a:{areas:[],goals:[''],acts:[newRow('acts')],time:60,start:today()<'2027-01-01'?'2027-01-01':today(),obst:'',ident:'',habit:'',anchor:'',mini:'',celeb:'',cycles:['','','',''],one:'',no:[''],dDays:[0,2,4],dTime:'08:00',dTask:'',then:'',outcome:''},
+const blank=()=>({v:1,lang:'es',screen:'cover',step:0,tab:'plan',ready:false,month:'',saved:'',mic:false,langSet:false,mis:{},skip:{},adv:[],week:0,
+ a:{areas:[],on:[],goals:[''],acts:[newRow('acts')],time:60,start:today()<'2027-01-01'?'2027-01-01':today(),obst:'',ident:'',habit:'',anchor:'',mini:'',celeb:'',cycles:['','','',''],one:'',no:[''],dDays:[0,2,4],dTime:'08:00',dTask:'',then:'',outcome:''},
  done:{},oneQ:{},oneW:{},oneD:{},rev:{}});
 /* Copies only known fields of the right type, so an old or damaged backup cannot break the page. */
 const merge=(base,x)=>{
@@ -258,16 +268,16 @@ const merge=(base,x)=>{
   return k.length?Object.fromEntries(k.map(n=>[n,merge(base[n],x[n])])):{...x}}
  return typeof x===typeof base?x:base};
 /* Goals, actions and the NO list can grow. The cap only protects the page from a damaged file. */
-const MAX=30,newRow=k=>k==='acts'?{t:'',days:[0,2,4],time:'',focus:false}:'';
+const MAX=30,newRow=k=>k==='acts'?{t:'',days:[0,2,4],time:'',focus:false,g:0}:'';
 const spread=n=>[[0],[0,3],[0,2,4],[0,1,3,4],[0,1,2,3,4],[0,1,2,3,4,5],[0,1,2,3,4,5,6]][Math.min(7,Math.max(1,n|0))-1];
 const clean=x=>{
  const b=blank();for(const k of['goals','acts','no']){const l=x?.a?.[k];if(Array.isArray(l))while(b.a[k].length<Math.min(MAX,l.length))b.a[k].push(newRow(k))}
  const s=merge(b,x),isD=v=>/^\d{4}-\d\d-\d\d$/.test(v)&&ymd(day(v))===v;
  s.adv=s.adv.filter(i=>A[i]);s.a.areas=s.a.areas.filter(i=>AREAS.some(r=>r[0]===i));
  s.a.dDays=s.a.dDays.filter(n=>Number.isInteger(n)&&n>=0&&n<7);
- s.a.acts.forEach((r,i)=>{const o=x.a?.acts?.[i];r.days=Array.isArray(o?.days)?[...new Set(r.days.filter(n=>Number.isInteger(n)&&n>=0&&n<7))].sort():spread(o?.n??3);if(!/^\d\d:\d\d$/.test(r.time))r.time=''});
+ s.a.acts.forEach((r,i)=>{const o=x.a?.acts?.[i];r.days=Array.isArray(o?.days)?[...new Set(r.days.filter(n=>Number.isInteger(n)&&n>=0&&n<7))].sort():spread(o?.n??3);if(!/^\d\d:\d\d$/.test(r.time))r.time='';if(!Number.isInteger(r.g)||r.g<0||r.g>=MAX)r.g=0});
  /* Plans made before actions had days: the focus block becomes an action. */
- const dt=s.a.dTask.trim();if(dt){let r=s.a.acts.find(r=>r.t.trim()===dt);if(!r&&s.a.acts.length<MAX)s.a.acts.push(r={t:dt,days:s.a.dDays.length?[...s.a.dDays].sort():[0,2,4]});if(r){r.time=/^\d\d:\d\d$/.test(s.a.dTime)?s.a.dTime:'';r.focus=true}s.a.dTask=''}
+ const dt=s.a.dTask.trim();if(dt){let r=s.a.acts.find(r=>r.t.trim()===dt);if(!r&&s.a.acts.length<MAX)s.a.acts.push(r={g:0,t:dt,days:s.a.dDays.length?[...s.a.dDays].sort():[0,2,4]});if(r){r.time=/^\d\d:\d\d$/.test(s.a.dTime)?s.a.dTime:'';r.focus=true}s.a.dTask=''}
  if(!s.a.mini.trim())s.a.mini=s.a.habit;
  for(const k of['goals','acts','no']){const l=s.a[k];while(l.length>1&&!(l.at(-1).t??l.at(-1)).trim())l.pop()}
  if(!isD(s.a.start))s.a.start=blank().a.start;if(!isD(s.saved))s.saved='';
@@ -275,14 +285,22 @@ const clean=x=>{
  if(!TIMES.some(r=>r[0]===s.a.time))s.a.time=60;
  if(!['es','en'].includes(s.lang))s.lang='es';
  if(!['cover','pick','ask','plan'].includes(s.screen))s.screen='cover';
+ /* One goal per plan. Older plans could list several: the first one keeps its actions and the others wait. */
+ const g0=s.a.goals.findIndex(g=>g.trim());s.a.on=(Array.isArray(x.a?.on)?s.a.on:s.ready?[g0]:[]).filter(i=>s.a.goals[i]?.trim()).slice(0,1);
+ if(s.ready&&!s.a.on.length&&g0>=0)s.a.on=[g0];
+ if(!Array.isArray(x.a?.on))s.a.acts.forEach(r=>r.g=Math.max(0,g0));
+ for(const k in s.skip)if(!s.skip[k]||typeof s.skip[k]!=='object')delete s.skip[k];
  for(const k in s.done)if(!s.done[k]||typeof s.done[k]!=='object')delete s.done[k];
  for(const k in s.rev)if(!Array.isArray(s.rev[k]))delete s.rev[k];
  s.week=0;s.step=Math.max(0,s.step|0);return s};
+/* S is the open plan; the plans for other goals wait in MORE. */
+const MORE=KEY+'.more',readMore=x=>(Array.isArray(x)?x:[]).filter(p=>p&&typeof p==='object'&&p.a).slice(0,20).map(clean);
+let more=[];try{more=readMore(JSON.parse(localStorage.getItem(MORE)))}catch{}
 let S,canSave=true;
 try{const raw=localStorage.getItem(KEY);S=raw?clean(JSON.parse(raw)):null}catch{S=null}
 if(!S){S=blank();S.lang=(navigator.language||'es').toLowerCase().startsWith('es')?'es':'en'}
-const ql=new URLSearchParams(location.search).get('lang');if(ql==='es'||ql==='en')S.lang=ql;
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));canSave=true}catch{if(canSave)toast(t('Este navegador no deja guardar. Descarga una copia.','This browser blocks saving. Download a backup.'));canSave=false}};
+const ql=new URLSearchParams(location.search).get('lang');if((ql==='es'||ql==='en')&&!S.langSet&&!S.adv.length)S.lang=ql;
+const save=()=>{if(quiet)return;try{if(more.length||localStorage.getItem(MORE))localStorage.setItem(MORE,JSON.stringify(more));localStorage.setItem(KEY,JSON.stringify(S));canSave=true}catch{if(canSave)toast(t('Este navegador no deja guardar. Descarga una copia.','This browser blocks saving. Download a backup.'));canSave=false}};
 const has=(...ids)=>ids.some(i=>S.adv.includes(i));
 const tags=(...ids)=>{const u=ids.filter(i=>has(i));return u.length?`<div class="tags">${t('Inspirado en','Inspired by')} ${u.map(i=>`<span class="tag" style="--c:${ART[i][0]}">${esc(name(i))}</span>`).join('')}</div>`:''};
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -295,9 +313,20 @@ const week1=()=>{const s=S.a.start;return dow(s)>=4?add(monday(s),7):monday(s)};
 const weekNo=mon=>Math.floor(diff(mon,week1())/7);          // 0-based, -1 = warm-up
 const cycOf=mon=>Math.min(3,Math.max(0,Math.floor(weekNo(mon)/13)));
 const weekName=mon=>{const n=weekNo(mon);if(n<0)return t('Semana de arranque','Warm-up week');
- return has('twelve')&&n<52?t(`Ciclo ${cycOf(mon)+1}, semana ${n%13+1} de 13`,`Cycle ${cycOf(mon)+1}, week ${n%13+1} of 13`):t(`Semana ${n+1}`,`Week ${n+1}`)};
-const isRest=mon=>{const n=weekNo(mon);return has('twelve')&&n>=0&&n<52&&n%13===12};
-const acts=()=>S.a.acts.map((x,i)=>({...x,i})).filter(x=>x.t.trim());
+ return n%13===12?t('Semana de repaso','Review week'):t(`Semana ${n%13+1} de 12`,`Week ${n%13+1} of 12`)};
+const acts=()=>S.a.acts.map((x,i)=>({...x,i})).filter(x=>x.t.trim()&&(!S.a.on.length||x.g===S.a.on[0]));
+const aGoals=()=>S.a.on.filter(i=>S.a.goals[i]?.trim());
+const goalOf=p=>(p.a.goals[p.a.on[0]]||p.a.goals.find(x=>x.trim())||'').trim();
+const inPlan=(p,fn)=>{const o=S;S=p;try{return fn()}finally{S=o}};
+/* Goals written down that do not have a plan yet. */
+const waits=()=>{const has=[goalOf(S),...more.map(goalOf)];return S.a.goals.map((g,i)=>i).filter(i=>S.a.on.length&&!S.a.on.includes(i)&&S.a.goals[i].trim()&&!has.includes(S.a.goals[i].trim()))};
+/* Opens another plan. The waiting goals travel along, so they are always in the open plan. */
+const swap=n=>{const w=waits();for(const i of w)if(n.a.goals.length<MAX&&!n.a.goals.some(g=>g.trim()===S.a.goals[i].trim())){n.a.goals.push(S.a.goals[i]);S.a.goals[i]=''}
+ if(S.ready||S.a.acts.some(x=>x.t.trim())||S.a.mini.trim())more.push(S);
+ else if(goalOf(S)&&n.a.goals.length<MAX&&!n.a.goals.some(g=>g.trim()===goalOf(S)))n.a.goals.push(goalOf(S));
+ n.lang=S.lang;n.langSet=S.langSet;n.mic=S.mic;S=n;S.week=0};
+const gc=g=>g<0?'#d99a1c':'#d5432a';
+const dayList=l=>l.length===7?t('todos los días','every day'):l.map(i=>fmt(add('2027-01-04',i),{weekday:'short'}).replace('.','')).join(', ');
 const isDone=(d,k)=>!!(S.done[d]&&S.done[d][k]);
 const open=d=>d>=S.a.start&&d<=today();
 const count=(mon,k)=>[0,1,2,3,4,5,6].filter(i=>isDone(add(mon,i),k)).length;
@@ -326,8 +355,8 @@ const ring=(p,k)=>`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50"
 
 /* ---------- screens ---------- */
 const cover=()=>`<main class="cover">${scene(1,'cover')}<div class="txt">
-<h1 tabindex="-1">${t('Nueve libros y estudios planean tu 2027','Nine books and studies plan your 2027')}</h1>
-<p class="lead">${t('Hay libros y estudios muy buenos sobre hábitos y metas. Lo difícil es aplicarlos. Este planificador convierte sus métodos en tu propio plan para 2027.','There are great books and studies about habits and goals. The hard part is applying them. This planner turns their methods into your own plan for 2027.')}</p>
+<h1 tabindex="-1">${t('Una meta. Nueve libros y estudios. Un plan.','One goal. Nine books and studies. One plan.')}</h1>
+<p class="lead">${t('¿Qué quieres lograr en 2027, pase lo que pase? Elige una sola meta y te ayudamos a cumplirla, un paso cada día. ¿Tienes más metas? Crea un plan para cada una.','What do you want to achieve in 2027, no matter what? Choose just one goal and we help you reach it, one step each day. Have more goals? Make a plan for each one.')}</p>
 <button class="btn" data-act="go" data-v="pick">${S.adv.length?t('Seguir con mi plan','Continue my plan'):t('Crear mi plan','Create my plan')}</button>
 <p class="small" style="color:#5b4564">${t('Gratis y sin cuenta. Tus respuestas se quedan en este navegador.','Free, no account. Your answers stay in this browser.')}</p></div>
 <div class="skyline" aria-hidden="true">${['tiny','deep','atomic','one','woop','essential','twelve','lally','ifthen'].map((id,i)=>cv(id,`--y:${[8,-8,4,-16,0,-10,6,-6,8][i]}px;--r:${[-5,2,-2,1,-1,2,-2,3,5][i]}deg`)).join('')}</div></main>`;
@@ -336,8 +365,8 @@ const cover=()=>`<main class="cover">${scene(1,'cover')}<div class="txt">
 const GIVES={
 atomic:['tu hábito y la persona que quieres ser.','your habit and the person you want to be.'],
 tiny:['la versión más pequeña de tu hábito y cómo celebrarlo.','the smallest version of your habit and how to celebrate it.'],
-twelve:['fechas cada 12 semanas y un puntaje semanal.','dates every 12 weeks and a weekly score.'],
-one:['tu prioridad del año y la de cada día.','your priority for the year and for each day.'],
+twelve:['un camino de 12 semanas con tu porcentaje de cada una.','a 12-week road with your percentage for each one.'],
+one:['tu prioridad número uno, señalada en tu plan.','your number one priority, marked in your plan.'],
 essential:['tu lista de cosas a las que dices no.','your list of things you say no to.'],
 deep:['qué acciones haces sin interrupciones.','which actions you do without interruptions.'],
 lally:['un registro de 66 días para seguir tu hábito.','a 66-day tracker to follow your habit.'],
@@ -349,7 +378,7 @@ const PACKS=[
 {id:'goal',ids:['twelve','ifthen','woop'],n:['Cumplir una meta','Reach a goal'],d:['Divides el año en ciclos de 12 semanas, mides tu avance y decides qué hacer si algo te frena.','You split the year into 12-week cycles, track your progress and decide what to do if something stops you.']}];
 const packOn=p=>p.ids.every(i=>has(i));
 const card=a=>`<button class="book" id="b-${a.id}" data-act="adv" data-v="${a.id}" aria-pressed="${has(a.id)}">${cv(a.id)}<span><strong>${esc(name(a.id))}</strong><small>${esc(a.by)}${a.id==='woop'?'':', '+a.y}</small><p>${t(...a.d)}</p><p class="gives"><b>${t('En tu plan:','In your plan:')}</b> ${t(...GIVES[a.id])}</p></span><span class="tick" aria-hidden="true">${ic('ok')}</span></button>`;
-const pick=()=>`<div class="wrap"><main><h2 tabindex="-1">${t('Elige a tus consejeros','Choose your advisors')}</h2>
+const pick=()=>`<div class="wrap"><main><h2 tabindex="-1">${t('Elige a tus consejeros','Choose your advisors')}</h2>${!S.ready&&more.length?`<div class="note"><p><b>${mainGoal()?t('Nuevo plan para: ','New plan for: ')+esc(mainGoal()):t('Nuevo plan','New plan')}</b></p><button class="link" data-act="openplan" data-v="${more.length-1}">${t('Volver a mi otro plan','Back to my other plan')}</button></div>`:''}
 <p class="lead" style="margin:10px 0 0">${t('Tus consejeros son libros y estudios. Cada uno aporta un método a tu plan.','Your advisors are books and studies. Each one adds a method to your plan.')}</p>
 ${fold('why',t('¿Por qué usamos libros?','Why do we use books?'),`<p>${t('Porque sus autores ya pensaron a fondo cómo crear hábitos y cumplir metas. Muchas personas los leen, se motivan y luego no saben por dónde empezar. Aquí pasas de la idea a la acción, y no necesitas haberlos leído.','Because their authors have already thought deeply about how to build habits and reach goals. Many people read them, get motivated and then do not know where to start. Here you go from idea to action, and you do not need to have read them.')}</p>
 <div class="flow">${[[t('1. Eliges','1. You choose'),t('Los libros que te sirven para lo que quieres.','The books that fit what you want.')],[t('2. Respondes','2. You answer'),t('Preguntas cortas basadas en el método de cada uno.','Short questions based on each method.')],[t('3. Usas tu plan','3. You use your plan'),t('Una semana organizada, con lo que haces cada día.','An organized week, with what you do each day.')]].map(x=>`<div><span class="hand">${x[0]}</span><span>${x[1]}</span></div>`).join('')}</div>`)}
@@ -363,8 +392,8 @@ ${fold('why',t('¿Por qué usamos libros?','Why do we use books?'),`<p>${t('Porq
 
 /* For each question: why it matters, in one or two plain sentences. */
 const WHY={
-areas:['Con esto te damos ideas en las próximas preguntas.','We use this to give you ideas in the next questions.'],
-goals:['Es el destino. Tu plan de cada semana sale de aquí.','This is the destination. Your weekly plan comes from here.'],
+pick:['Elegir es lo más difícil y lo que más ayuda. No pierdes las otras metas, solo esperan su turno.','Choosing is the hardest part and the one that helps most. You do not lose the other goals, they just wait their turn.'],
+goals:['Todo el plan trabaja para una sola meta. En un estudio de 2012 (Dalton y Spiller), planear con detalle ayudó a quienes tenían una meta, pero en general no a quienes tenían varias.','The whole plan works toward one goal. In a 2012 study (Dalton and Spiller), detailed planning helped people with one goal, but generally not people with several.'],
 acts:['Una meta no se puede hacer hoy, pero una acción sí. Con esto armamos tu semana, día por día.','You cannot do a goal today, but you can do an action. We build your week from this, day by day.'],
 one:['Cuando todo parece urgente, esto te dice qué va primero.','When everything feels urgent, this tells you what goes first.'],
 deep:['Algunas cosas salen mejor sin teléfono ni interrupciones. En tu plan las marcamos como tiempo protegido.','Some things go better with no phone and no interruptions. Your plan marks them as protected time.'],
@@ -376,15 +405,28 @@ obst:['Va a haber días difíciles. Si ya decidiste qué hacer, no dependes de l
 /* Example answers people can tap. Goals and actions follow the areas they chose. */
 const IDEAS={
 goals:{health:[['Tener más energía','Have more energy'],['Dormir mejor','Sleep better']],work:[['Conseguir 10 clientes nuevos','Get 10 new clients'],['Encontrar un trabajo mejor','Find a better job']],money:[['Ahorrar tres meses de gastos','Save three months of expenses'],['Pagar mis deudas','Pay off my debts']],learn:[['Hablar inglés con confianza','Speak a new language with confidence'],['Leer 12 libros','Read 12 books']],people:[['Pasar más tiempo con mi familia','Spend more time with my family'],['Ver más a mis amigos','See my friends more often']],create:[['Publicar 40 videos','Publish 40 videos'],['Terminar un proyecto personal','Finish a personal project']]},
-acts:{health:[['Caminar 30 minutos','Walk 30 minutes'],['Cocinar en casa','Cook at home']],work:[['Contactar a 3 clientes','Contact 3 clients'],['Avanzar mi proyecto principal','Work on my main project']],money:[['Anotar mis gastos','Write down my expenses'],['Separar dinero para ahorrar','Put money aside']],learn:[['Estudiar 30 minutos','Study for 30 minutes'],['Leer 10 páginas','Read 10 pages']],people:[['Llamar a mi familia','Call my family'],['Comer sin teléfono','Have a meal with no phone']],create:[['Escribir un guion','Write a script'],['Crear algo durante una hora','Create something for an hour']]},
 no:[['Reuniones sin motivo claro','Meetings with no clear reason'],['Redes sociales en la mañana','Social media in the morning'],['Compromisos por obligación','Plans I accept out of guilt']],
 mini:[['leer una página','read one page'],['caminar 5 minutos','walk for 5 minutes'],['tomar un vaso de agua','drink a glass of water']],
 anchor:[['cepillarme los dientes','brushing my teeth'],['tomar café','having my coffee'],['llegar a casa','getting home']],
 ident:[['termina lo que empieza','finishes what they start'],['cuida su salud','takes care of their health'],['aprende algo cada día','learns something every day']],
 obst:[['No tengo tiempo','I have no time'],['Me distraigo con el teléfono','My phone distracts me'],['Llego sin energía','I get home with no energy']],
 then:[['hacer solo 10 minutos','do just 10 minutes'],['dejar el teléfono en otro cuarto','leave my phone in another room'],['hacerlo al día siguiente temprano','do it early the next day']]};
-const mainGoal=()=>S.a.goals.find(x=>x.trim())||'';
-const chips=(path,list)=>{const cur=S.a[path],used=Array.isArray(cur)?cur.map(x=>x.t??x):[cur],l=list.filter(x=>!used.includes(x));
+const mainGoal=()=>goalOf(S);
+/* Ideas for actions, guessed from the words of the goal. */
+const KW=[
+[/youtube|video|canal|channel|conten/i,[['Escribir un guion','Write a script'],['Grabar un video','Record a video'],['Editar y publicar','Edit and publish']]],
+[/ingl[eé]s|english|idioma|language|franc[eé]s|french|spanish|español/i,[['Practicar 15 minutos','Practice for 15 minutes'],['Ver un video en ese idioma','Watch a video in that language'],['Hablar con alguien en ese idioma','Talk to someone in that language']]],
+[/negocio|business|empresa|client|emprend|vend|\bsell/i,[['Hablar con un posible cliente','Talk to a possible client'],['Avanzar una tarea del negocio','Move one business task forward'],['Revisar mis números','Check my numbers']]],
+[/salud|health|ejerc|exerc|f[ií]sic|physical|peso|weight|correr|\brun|\bgym|energ|dormir|sleep|deporte/i,[['Caminar 30 minutos','Walk 30 minutes'],['Hacer ejercicio 20 minutos','Exercise for 20 minutes'],['Dormir a la misma hora','Go to bed at the same time']]],
+[/ahorr|dinero|money|deud|debt|\bsav|finan|gasto|expens/i,[['Anotar mis gastos','Write down my expenses'],['Separar dinero para ahorrar','Put money aside'],['Revisar mis cuentas','Check my accounts']]],
+[/enfo|focus|h[aá]bit|concentr|produc|organiz/i,[['Planear mi día en la mañana','Plan my day in the morning'],['Trabajar 25 minutos sin teléfono','Work 25 minutes with no phone'],['Ordenar mi espacio','Tidy my space']]],
+[/famil|amig|friend|pareja|partner|hij|relaci/i,[['Llamar a alguien que quiero','Call someone I love'],['Comer juntos sin teléfono','Eat together with no phones'],['Planear algo para el fin de semana','Plan something for the weekend']]],
+[/trabajo|\bjob|empleo|carrera|career/i,[['Enviar una solicitud','Send an application'],['Mejorar mi currículum','Improve my resume'],['Contactar a una persona','Contact one person']]],
+[/leer|\bread|libro|book|aprend|learn|estudi|study|curso|course/i,[['Leer 10 páginas','Read 10 pages'],['Estudiar 30 minutos','Study for 30 minutes'],['Practicar lo que aprendí','Practice what I learned']]]];
+const goalIdeas=g=>{const m=KW.filter(k=>k[0].test(g)).slice(0,2),l=m.length>1?m.flatMap(k=>k[1].slice(0,2)):m.length?m[0][1]:[['Dedicarle 30 minutos','Spend 30 minutes on it'],['Hacer una parte pequeña','Do one small part'],['Aprender algo sobre esto','Learn something about it']];return l.map(x=>t(...x))};
+/* Suggests days with little planned, so goals do not pile up. */
+const freeDays=k=>{if(!k)return[0,2,4];const load=[0,1,2,3,4,5,6].map(w=>dayActs(w).length);return[[1,3],[0,3],[1,4],[2,4],[0,2]].map(p=>[p,load[p[0]]+load[p[1]]]).sort((a,b)=>a[1]-b[1])[0][0]};
+const chips=(path,list)=>{const cur=S.a[path.split(':')[0]],used=Array.isArray(cur)?cur.map(x=>x.t??x):[cur],l=list.filter(x=>!used.includes(x));
  return l.length?`<div class="ideas"><span class="small">${t('Ideas, toca para usar:','Ideas, tap to use:')}</span>${l.map((x,i)=>`<button class="idea" id="i-${path}-${i}" data-act="idea" data-v="${path}" data-x="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:''};
 const byArea=k=>{const ar=S.a.areas.filter(x=>IDEAS[k][x]);return(ar.length?ar:['health','work','learn']).flatMap((x,_,l)=>IDEAS[k][x].slice(0,l.length>3?1:2)).slice(0,6).map(x=>t(...x))};
 const ideas=(path,k=path)=>chips(path,IDEAS[k].map(x=>t(...x)));
@@ -392,22 +434,26 @@ const wd=()=>t('L,M,X,J,V,S,D','M,T,W,T,F,S,S').split(',');
 const wdl=()=>[0,1,2,3,4,5,6].map(i=>cap(fmt(add('2027-01-04',i),{weekday:'long'})));
 const habitOn=()=>has('atomic','tiny','lally')||(has('ifthen')&&!!(S.a.mini||S.a.habit).trim());
 /* need: message shown if a required answer is missing. full: false when an optional question is still empty. */
+const more1=x=>S.a.goals.length<MAX?`<div><button class="link" id="add-goals" data-act="addrow" data-v="goals">+ ${x}</button></div>`:'';
 const steps=()=>{const a=S.a,L=(txt,f)=>`<label>${txt}${f}</label>`,out=[],any=l=>l.some(x=>x.trim());
  const put=(id,q,sub,by,html,full,need='')=>out.push({id,q,sub,by,html,full,need}),more=(k,txt)=>a[k].length<MAX?`<div><button class="link" id="add-${k}" data-act="addrow" data-v="${k}">+ ${txt}</button></div>`:'';
- put('areas',t('¿Qué quieres mejorar en 2027?','What do you want to improve in 2027?'),t('Elige todo lo que quieras.','Choose as many as you like.'),[],
-  `<div class="row">${AREAS.map(r=>`<button class="chip" id="r-${r[0]}" data-act="area" data-v="${r[0]}" aria-pressed="${a.areas.includes(r[0])}">${t(r[1],r[2])}</button>`).join('')}</div>${L(t('¿Qué día empiezas?','What day do you start?'),bind('a.start',a.start,{type:'date'}))}`,()=>a.areas.length>0);
- put('goals',t('¿Qué quieres lograr en 2027?','What do you want to achieve in 2027?'),t('Escribe primero la más importante. Puedes agregar más.','Write the most important one first. You can add more.'),['essential'],
-  a.goals.map((g,i)=>bind('a.goals.'+i,g,{aria:t('Meta ','Goal ')+(i+1),ph:i?t('Otra meta','Another goal'):t('Mi meta principal','My main goal')})).join('')+chips('goals',byArea('goals'))+more('goals',t('Agregar otra meta','Add another goal')),()=>any(a.goals),t('Escribe al menos una meta para continuar.','Write at least one goal to continue.'));
- put('acts',mainGoal()?t('¿Qué vas a hacer para lograrlo?','What will you do to get there?'):t('¿Qué vas a hacer cada semana?','What will you do every week?'),(mainGoal()?`${t('Tu meta:','Your goal:')} <b>${esc(mainGoal())}</b>. `:'')+t('Escribe una acción y elige los días.','Write an action and choose the days.'),['twelve'],
-  a.acts.map((x,i)=>`<div class="actc">${bind(`a.acts.${i}.t`,x.t,{aria:t('Acción ','Action ')+(i+1),ph:i?t('Otra acción','Another action'):t('Ej.: Caminar 30 minutos','E.g. Walk 30 minutes')})}<div class="actd"><div class="dots" role="group" aria-label="${t('Días','Days')}">${wd().map((n,j)=>`<button class="dot" id="d-${i}-${j}" data-act="day" data-v="${i}.${j}" aria-label="${wdl()[j]}" aria-pressed="${x.days.includes(j)}">${n}</button>`).join('')}</div>${x.time||timeAt===i?`<label class="tm">${t('Hora','Time')}${bind(`a.acts.${i}.time`,x.time,{type:'time'})}</label>`:`<button class="link" id="at-${i}" data-act="addtime" data-v="${i}">+ ${t('Poner hora','Set a time')}</button>`}</div></div>`).join('')+chips('acts',byArea('acts'))+more('acts',t('Agregar otra acción','Add another action')),
-  ()=>acts().length>0&&acts().every(x=>x.days.length),!acts().length&&S.adv.every(i=>['atomic','tiny','lally'].includes(i))?'':acts().length?t('Elige al menos un día para cada acción.','Choose at least one day for each action.'):t('Escribe al menos una acción. Sin acciones no hay plan.','Write at least one action. Without actions there is no plan.'));
+ put('goals',t('¿Cuál es la meta que quieres lograr en 2027?','What is the one goal you want to reach in 2027?'),t('Esa que quieres cumplir pase lo que pase.','The one you want to reach no matter what.'),['one','essential'],
+  a.goals.map((g,i)=>bind('a.goals.'+i,g,{aria:t('Meta ','Goal ')+(i+1),ph:i?t('Otra meta','Another goal'):t('Mi meta','My goal')})).join('')+(a.goals.length>1?'':chips('goals',byArea('goals')))+more1(t('¿Tienes varias? Agrega otra y luego eliges','Have several? Add another, then choose'))+L(t('¿Qué día empiezas?','What day do you start?'),bind('a.start',a.start,{type:'date'})),()=>any(a.goals),t('Escribe tu meta para continuar.','Write your goal to continue.'));
+ const filled=a.goals.map((x,i)=>i).filter(i=>a.goals[i].trim()),G=aGoals(),habitOnly=S.adv.every(i=>['atomic','tiny','lally'].includes(i));
+ if(filled.length>1)put('pick',t('Elige una sola meta para este plan','Choose just one goal for this plan'),t('¿Cuál te alegraría más haber logrado cuando termine 2027? Las demás quedan guardadas y puedes crear un plan para cada una.','Which one would you be happiest to have reached when 2027 ends? The others are saved and you can make a plan for each one.'),['one','essential'],
+  `<div>${filled.map(i=>`<button class="todo" id="go-${i}" data-act="ongoal" data-v="${i}" aria-pressed="${a.on.includes(i)}"><span class="box" aria-hidden="true">${ic('ok')}</span><span class="hand">${esc(a.goals[i])}</span></button>`).join('')}</div>`,()=>G.length>0,t('Elige una meta para continuar.','Choose one goal to continue.'));
+ G.forEach(g=>{if(!a.acts.some(x=>x.g===g)&&a.acts.length<MAX)a.acts.push({...newRow('acts'),g});
+  const mine=a.acts.map((x,i)=>({x,i})).filter(o=>o.x.g===g),full=mine.filter(o=>o.x.t.trim());
+  put('acts',t('¿Qué vas a hacer cada semana para lograrlo?','What will you do every week to get there?'),`${t('Tu meta:','Your goal:')} <b>${esc(a.goals[g])}</b>. ${t('Con una acción basta. Dos o tres es ideal.','One action is enough. Two or three is ideal.')}`,['twelve'],
+   mine.map(({x,i},j)=>`<div class="actc">${bind(`a.acts.${i}.t`,x.t,{aria:t('Acción ','Action ')+(j+1),ph:j?t('Otra acción','Another action'):t('Escribe una acción','Write an action')})}<div class="actd"><div class="dots" role="group" aria-label="${t('Días','Days')}">${wd().map((n,k)=>`<button class="dot" id="d-${i}-${k}" data-act="day" data-v="${i}.${k}" aria-label="${wdl()[k]}" aria-pressed="${x.days.includes(k)}">${n}</button>`).join('')}</div>${x.time||timeAt===i?`<label class="tm">${t('Hora','Time')}${bind(`a.acts.${i}.time`,x.time,{type:'time'})}</label>`:`<button class="link" id="at-${i}" data-act="addtime" data-v="${i}">+ ${t('Poner hora','Set a time')}</button>`}</div></div>`).join('')+chips('acts:'+g,goalIdeas(a.goals[g]))+(a.acts.length<MAX?`<div><button class="link" id="add-acts" data-act="addrow" data-v="acts:${g}">+ ${t('Agregar otra acción','Add another action')}</button></div>`:''),
+   ()=>full.length>0&&full.every(o=>o.x.days.length),!full.length&&habitOnly?'':full.length?t('Elige al menos un día para cada acción.','Choose at least one day for each action.'):t('Escribe una acción para tu meta. Puedes tocar una idea.','Write an action for your goal. You can tap an idea.'))});
  if(has('one'))put('one',t('Si solo pudieras hacer una cosa, ¿cuál sería?','If you could do only one thing, what would it be?'),t('La que hace más fácil todo lo demás. Puede ser una de tus acciones.','The one that makes everything else easier. It can be one of your actions.'),['one'],bind('a.one',a.one,{aria:t('Mi única cosa','My ONE Thing'),ph:t('Mi prioridad número uno','My number one priority')})+chips('one',acts().map(x=>x.t.trim()).slice(0,6)),()=>!!a.one.trim());
  if(has('deep')&&acts().length)put('deep',t('¿Qué acciones necesitan concentración?','Which actions need focus?'),t('Marca las que quieres hacer sin interrupciones.','Mark the ones you want to do without interruptions.'),['deep'],
   `<div>${acts().map(x=>`<button class="todo" id="fo-${x.i}" data-act="focus" data-v="${x.i}" aria-pressed="${x.focus}"><span class="box" aria-hidden="true">${ic('ok')}</span><span class="hand">${esc(x.t)}</span><small>${x.time}</small></button>`).join('')}</div>${acts().some(x=>x.focus)?`<div class="lab">${t('¿Cuánto tiempo seguido?','For how long each time?')}<div class="row">${TIMES.map(r=>`<button class="chip" id="t-${r[0]}" data-act="time" data-v="${r[0]}" aria-pressed="${a.time===r[0]}">${r[1]}</button>`).join('')}</div></div>`:''}`,()=>acts().some(x=>x.focus));
  if(habitOn())put('habit',t('¿Qué pequeño hábito quieres hacer cada día?','What small habit do you want to do every day?'),t('Tan pequeño que puedas hacerlo en dos minutos.','So small that you can do it in two minutes.'),['atomic','tiny','lally'],
   L(t('Cada día voy a…','Every day I will…'),bind('a.mini',a.mini||a.habit,{ph:t('Ej.: leer una página','E.g. read one page')}))+ideas('mini')+L(t('justo después de…','right after…'),bind('a.anchor',a.anchor,{ph:t('Algo que ya haces todos los días','Something you already do every day')}))+ideas('anchor')+(has('tiny')?L(t('y lo celebro así (opcional)','and I celebrate like this (optional)'),bind('a.celeb',a.celeb,{ph:t('Ej.: decir "¡eso!" con una sonrisa','E.g. say "yes!" with a smile')})):''),()=>!!(a.mini||a.habit).trim(),t('Escribe tu hábito para continuar. Puede ser algo muy pequeño.','Write your habit to continue. It can be something very small.'));
  if(has('atomic'))put('ident',t('¿Qué tipo de persona quieres ser?','What kind of person do you want to be?'),t('Completa la frase.','Finish the sentence.'),['atomic'],L(t('Soy una persona que…','I am a person who…'),bind('a.ident',a.ident,{ph:t('Ej.: termina lo que empieza','E.g. finishes what they start')}))+ideas('ident'),()=>!!a.ident.trim());
- if(has('twelve'))put('cycles',t(`¿Qué quieres tener listo antes del ${longD(add(week1(),83))}?`,`What do you want finished by ${longD(add(week1(),83))}?`),t('Son tus primeras 12 semanas. Piensa en un resultado que puedas comprobar.','These are your first 12 weeks. Think of a result you can check.'),['twelve'],bind('a.cycles.0',a.cycles[0],{aria:t('Resultado de las primeras 12 semanas','Result of the first 12 weeks'),ph:t('Ej.: 10 videos publicados','E.g. 10 published videos')}),()=>!!a.cycles[0].trim());
+ if(has('twelve'))put('cycles',t(`¿Qué quieres tener listo antes del ${longD(add(week1(),83))}?`,`What do you want finished by ${longD(add(week1(),83))}?`),t('Son tus primeras 12 semanas. Piensa en un resultado de tu meta que puedas comprobar.','These are your first 12 weeks. Think of a result for your goal that you can check.'),['twelve'],bind('a.cycles.0',a.cycles[0],{aria:t('Resultado de las primeras 12 semanas','Result of the first 12 weeks'),ph:t('Ej.: 10 videos publicados','E.g. 10 published videos')}),()=>!!a.cycles[0].trim());
  if(has('essential'))put('no',t('¿A qué le vas a decir no?','What will you say no to?'),t('Cosas que te quitan tiempo para tu meta.','Things that take time away from your goal.'),['essential'],a.no.map((x,i)=>bind('a.no.'+i,x,{aria:'No '+(i+1),ph:i?t('Otra cosa','Something else'):t('Le digo no a…','I say no to…')})).join('')+ideas('no')+more('no',t('Agregar otra','Add another')),()=>any(a.no));
  if(has('ifthen','woop'))put('obst',t('¿Qué te puede frenar?','What could stop you?'),t('Decide ahora qué harás cuando pase.','Decide now what you will do when it happens.'),['ifthen','woop'],
   L(t('Si pasa esto…','If this happens…'),bind('a.obst',a.obst,{ph:t('Ej.: No tengo tiempo','E.g. I have no time')}))+ideas('obst')+L(t('entonces voy a…','then I will…'),bind('a.then',a.then,{ph:t('Ej.: hacer solo 10 minutos','E.g. do just 10 minutes')}))+ideas('then')+(has('woop')?L(t('Cuando logre mi meta, lo mejor será… (opcional)','When I reach my goal, the best part will be… (optional)'),bind('a.outcome',a.outcome,{ph:t('Ej.: sentirme con más tiempo libre','E.g. having more free time')})):''),()=>!!(a.obst.trim()&&a.then.trim()));
@@ -417,7 +463,7 @@ let err='',timeAt=-1;
 const nextLabel=(s,last)=>last?t('Ver mi plan','See my plan'):s.full()||s.need?t('Siguiente','Next'):t('Saltar','Skip');
 const ask=()=>{const q=steps();S.step=Math.min(S.step,q.length-1);const s=q[S.step],last=S.step===q.length-1,by=s.by.filter(i=>has(i));
  return `<div class="wrap"><main class="ask"><div class="panel">${scene(S.step/(q.length-1),'ask')}<div class="stack">${by.map((id,i)=>cv(id,`--r:${(i-(by.length-1)/2)*7}deg`)).join('')}</div></div>
- <div class="form"><div><p class="small" style="margin-bottom:8px">${t(`Pregunta ${S.step+1} de ${q.length}`,`Question ${S.step+1} of ${q.length}`)}${s.need?'':' · '+t('Opcional','Optional')}</p><div class="meter" aria-hidden="true">${q.map((_,i)=>`<i class="${i<=S.step?'on':''}"></i>`).join('')}</div></div><div class="fields"><h2 tabindex="-1">${s.q}</h2><p class="lead">${s.sub}</p><p class="why"><span><b>${t('¿Por qué?','Why?')}</b> ${t(...WHY[s.id])}</span></p></div>
+ <div class="form"><div><p class="small" style="margin-bottom:8px">${t(`Pregunta ${S.step+1} de ${q.length}`,`Question ${S.step+1} of ${q.length}`)}${s.need?'':' · '+t('Opcional','Optional')}</p><div class="meter" aria-hidden="true">${q.map((_,i)=>`<i class="${i<=S.step?'on':''}"></i>`).join('')}</div></div><div class="fields"><h2 tabindex="-1">${s.q}</h2><p class="lead">${s.sub}</p><p class="why"><span><b>${t('¿Por qué?','Why?')}</b> ${t(...WHY[s.id.replace(/\d+$/,'')])}</span></p></div>
  <div class="fields">${s.html}</div>${err?`<p class="err" role="alert">${err}</p>`:''}
  <div class="row"><button class="btn alt" data-act="back">${t('Atrás','Back')}</button><button class="btn" id="nextb" data-act="next">${nextLabel(s,last)}</button>${S.ready&&!last?`<button class="link" data-act="finish">${t('Guardar y volver a mi plan','Save and return to my plan')}</button>`:''}</div></div></main></div>`};
 
@@ -436,46 +482,77 @@ const isF=x=>x.focus&&has('deep');
 const dayActs=w=>acts().filter(x=>x.days.includes(w)).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
 const todo=(d,k,txt,side='')=>`<button class="todo" id="k-${k}" data-act="done" data-d="${d}" data-k="${k}" aria-pressed="${isDone(d,k)}" ${open(d)?'':'disabled'}><span class="box" aria-hidden="true">${ic('ok')}</span><span class="hand">${esc(txt)}</span><small>${side}</small></button>`;
 const noList=l=>`<ul class="list">${l.map(x=>`<li><span class="x">${ic('no')}</span><span class="hand">${esc(x)}</span></li>`).join('')}</ul>`;
-const progress=mon=>{const p=score(mon);return acts().length?sec(t('Esta semana','This week'),['twelve'],`<div class="ring">${ring(p/100,'wk'+mon)}<div><b>${p}%</b><span class="small">${t('de tus acciones hechas','of your actions done')}${has('twelve')?t('. Apunta al 85%.','. Aim for 85%.'):''}</span></div></div>`):''};
 /* First reminder after a week of use, then every 30 days. */
 const remind=()=>Object.values(S.done).some(o=>Object.keys(o).length)&&diff(today(),S.saved||S.a.start)>=(S.saved?30:7);
 const howTo=()=>[
-[t('Mira tu semana','Look at your week'),t('Aquí ves qué te toca cada día.','Here you see what to do each day.')],
-[t('Cada día, abre Hoy','Every day, open Today'),t('Marca lo que terminaste.','Tick what you finished.')],
-[t('Los domingos, abre Avance','On Sundays, open Progress'),t('Si algo no funcionó, cambia tu plan.','If something did not work, change your plan.')]];
+[t('Cada día, abre Hoy','Every day, open Today'),t('Te muestra un paso a la vez.','It shows you one step at a time.')],
+[t('Cada semana, una misión','Each week, one mission'),t('Está en Camino y sale de tus libros.','It is in Road and comes from your books.')],
+[t('Cada domingo, mira tu Camino','Each Sunday, check your Road'),t('Si fue demasiado, cambia tu plan.','If it was too much, change your plan.')]];
+const gtag=x=>x.g<0?`<span class="gt" style="--g:${gc(-1)}">${t('Tu hábito','Your habit')}</span>`:'';
+/* Plans for other goals, and goals still without one. */
+const others=()=>{const w=waits();return `${more.map((p,i)=>{const x=inPlan(p,()=>{const d=today(),l=d<S.a.start?[]:[...(habitTxt()?['h']:[]),...dayActs(dow(d)).map(y=>'a'+y.i)];return{n:l.length,k:l.filter(k=>isDone(d,k)).length}});return `<button class="todo" data-act="openplan" data-v="${i}"><span><b>${esc(goalOf(p)||t('Plan sin meta','Plan with no goal'))}</b><br><span class="small">${!p.ready?t('Sin terminar','Not finished'):x.n?t(`Hoy: ${x.k} de ${x.n} pasos`,`Today: ${x.k} of ${x.n} steps`):t('Hoy no tiene pasos','No steps today')}</span></span><small>${t('Abrir','Open')}</small></button>`}).join('')}${w.map(i=>`<button class="todo" data-act="newplan" data-v="${i}"><span><b>${esc(S.a.goals[i])}</b><br><span class="small">${t('Todavía sin plan','No plan yet')}</span></span><small>${t('Crear plan','Create plan')}</small></button>`).join('')}`};
+let hard='';
+/* ---------- weekly missions: each book's method, one small thing at a time ---------- */
+const MIS={
+atomic:[[['Déjalo a la vista','Keep it in sight'],['Pon donde lo veas lo que necesitas para tu hábito.','Put what you need for your habit where you can see it.']],[['Actúa como esa persona','Act like that person'],['Antes de una acción, piensa qué haría la persona que quieres ser.','Before an action, think what the person you want to be would do.']]],
+tiny:[[['Hazlo más pequeño','Make it smaller'],['Si un día te cuesta, haz solo la versión de dos minutos.','If a day feels hard, do only the two-minute version.']],[['Celebra al terminar','Celebrate when you finish'],['Apenas termines, haz un gesto de alegría. Suena raro, pero pruébalo.','As soon as you finish, do something happy. It sounds odd, but try it.']]],
+twelve:[[['Mira la semana completa','Look at the whole week'],['El lunes, revisa qué te toca cada día antes de empezar.','On Monday, check what each day has before you start.']],[['Cambia una sola cosa','Change just one thing'],['El domingo, mira tu porcentaje y decide un solo cambio.','On Sunday, look at your percentage and decide one change.']]],
+one:[[['Lo primero, primero','First things first'],['Haz tu acción más importante antes que las demás.','Do your most important action before the others.']],[['Una cosa a la vez','One thing at a time'],['Cierra todo lo demás mientras haces tu acción.','Close everything else while you do your action.']]],
+essential:[[['Di un no','Say one no'],['Rechaza una cosa que no te acerca a tu meta.','Turn down one thing that does not help your goal.']],[['Quita algo','Remove something'],['Elimina una tarea que nadie va a extrañar.','Drop one task nobody will miss.']]],
+deep:[[['Aleja el teléfono','Move the phone away'],['Haz una acción completa con el teléfono en otro cuarto.','Do one full action with your phone in another room.']],[['Mismo lugar','Same place'],['Haz tus acciones de concentración siempre en el mismo lugar.','Do your focus actions always in the same place.']]],
+lally:[[['Vuelve al día siguiente','Come back the next day'],['Si fallas un día, no pasa nada. Vuelve mañana.','If you miss a day, nothing is lost. Come back tomorrow.']],[['Mismo momento','Same moment'],['Haz tu hábito siempre después de lo mismo.','Always do your habit after the same thing.']]],
+ifthen:[[['Ponle hora y lugar','Give it a time and place'],['Elige una acción que se te escapa y decide dónde y cuándo.','Pick an action that slips away and decide where and when.']],[['Usa tu plan B','Use your plan B'],['Lee tus recordatorios y usa tu plan para un día difícil.','Read your reminders and use your plan for a hard day.']]],
+woop:[[['Imagina y prepárate','Imagine and prepare'],['Piensa dos minutos en cómo será lograrlo y en qué te puede frenar.','Spend two minutes picturing success and what could stop you.']],[['Revisa qué te frena','Check what stops you'],['¿Te frenó lo que esperabas? Si fue otra cosa, cambia tu plan.','Did the thing you expected stop you? If not, change your plan.']]]};
+const MISG=[[['Cuéntaselo a alguien','Tell someone'],['Dile a una persona qué quieres lograr.','Tell one person what you want to achieve.']],[['Prepara lo de mañana','Prepare for tomorrow'],['Cada noche, deja listo lo que vas a necesitar.','Each night, set out what you will need.']],[['Repite lo que funciona','Repeat what works'],['Mira qué acción te salió mejor y cuida ese momento.','See which action went best and protect that moment.']],[['Pide ayuda','Ask for help'],['Pregúntale algo a alguien que ya logró lo que quieres.','Ask someone who already did it one question.']]];
+/* Week 1 starts, week 12 looks back, week 13 rests; the rest follow the chosen books. */
+const mission=mon=>{const n=weekNo(mon),st=cycOf(mon),w=n%13,x=(a,b,by='')=>({t:t(...a),d:t(...b),by});
+ if(n<0)return x(['Prepárate','Get ready'],['Son días de práctica. Prueba tus acciones sin presión.','These are practice days. Try your actions with no pressure.']);
+ if(w===0)return st?x(['Empieza la etapa','Start the stage'],['Revisa tu meta. ¿Tus acciones todavía te acercan a ella?','Check your goal. Do your actions still bring you closer?']):x(['Da el primer paso','Take the first step'],['Haz tu primera acción, aunque no salga perfecta.','Do your first action, even if it is not perfect.']);
+ if(w===11)return x(['Mira cuánto avanzaste','See how far you came'],['Compara esta semana con la primera.','Compare this week with the first one.']);
+ if(w===12)return x(['Revisa y descansa','Review and rest'],['Contesta el repaso y decide qué sigue.','Answer the review and decide what comes next.']);
+ const ad=ADV.filter(a=>has(a.id)),pool=[0,1].flatMap(r=>ad.map(a=>[...MIS[a.id][r],a.id])).concat(MISG);return x(...pool[(st*10+w-1)%pool.length])};
+const misCard=mon=>{const m=mission(mon),on=!!S.mis[mon];return `<section class="card dark"><span class="small">${t('Misión de la semana','Mission of the week')}</span><h3>${m.t}</h3><p>${m.d}</p>${m.by?tags(m.by):''}${mon<=planMon()&&today()>=S.a.start?`<div><button class="btn ${on?'':'alt'}" id="mis" data-act="mis" data-v="${mon}" aria-pressed="${on}">${ic('ok')}${on?t('Cumplida','Done'):t('Marcar como cumplida','Mark as done')}</button></div>`:''}</section>`};
+
 const V={
-plan(){const a=S.a,g=a.goals.filter(x=>x.trim()),no=a.no.filter(x=>x.trim()),h=habitTxt(),ci=cycOf(planMon()),pre=today()<a.start,tw=has('twelve');
- const empty=!acts().length&&!h;
+plan(){const a=S.a,G=aGoals(),no=a.no.filter(x=>x.trim()),h=habitTxt(),ci=cycOf(planMon()),pre=today()<a.start,tw=has('twelve');
+ const empty=!acts().length&&!h,busy=[0,1,2,3,4,5,6].find(w=>dayActs(w).length>4);
  return `<div class="row"><div style="margin-right:auto"><h2 tabindex="-1">${t('Tu plan para 2027','Your plan for 2027')}</h2><p class="small">${pre?t('Empieza el ','Starts on '):t('Empezó el ','Started on ')}${longD(a.start)}</p></div><button class="chip" data-act="change">${t('Cambiar mi plan','Change my plan')}</button></div>
- <section class="gbar"><span>${t('Tu meta principal','Your main goal')}</span><strong>${g.length?esc(g[0]):`<button class="link" data-act="edit" data-v="goals">${t('Agregar','Add')}</button>`}</strong>${tw&&a.cycles[ci].trim()?`<p><b>${t('Antes del','By')} ${longD(add(week1(),ci*91+83))}:</b> ${esc(a.cycles[ci])}</p>`:''}${has('woop')&&a.outcome.trim()?`<p><b>${t('Lo mejor será:','The best part:')}</b> ${esc(a.outcome)}</p>`:''}</section>
- <ol class="how">${howTo().map((x,i)=>`<li><i>${i+1}</i><span><b>${x[0]}.</b> ${x[1]}</span></li>`).join('')}</ol>
+ <section class="card how"><ol>${howTo().map((x,i)=>`<li><i>${i+1}</i><span><b>${x[0]}.</b> ${x[1]}</span></li>`).join('')}</ol><button class="btn" data-act="tab" data-v="today">${pre?t('Ver mi primer día','See my first day'):t('Empezar con lo de hoy','Start with today')}</button></section>
+ ${G.length?`<section class="card"><h3>${t('Tu meta','Your goal')}</h3><div class="gl">${G.map(i=>`<div style="--g:${gc(i)}"><b>${esc(a.goals[i])}</b>${acts().filter(x=>x.g===i).map(x=>`<p>${esc(x.t)} <small>${dayList(x.days)}${x.time?', '+x.time:''}</small></p>`).join('')||`<p><button class="link" data-act="edit" data-v="acts">+ ${t('Agregar una acción','Add an action')}</button></p>`}</div>`).join('')}</div>
+ ${tw&&a.cycles[ci].trim()?`<p><b>${t('Antes del','By')} ${longD(add(week1(),ci*91+83))}:</b> ${esc(a.cycles[ci])}</p>`:''}
+ </section>`:`<div class="note row"><span style="flex:1 1 240px">${t('Te falta escribir una meta.','You still need to write a goal.')}</span><button class="btn" data-act="edit" data-v="goals">${t('Agregar meta','Add a goal')}</button></div>`}
  ${empty?`<div class="note row"><span style="flex:1 1 240px">${t('Tu semana está vacía. Agrega una acción para tener un plan.','Your week is empty. Add an action to have a plan.')}</span><button class="btn" data-act="edit" data-v="acts">${t('Agregar acción','Add an action')}</button></div>`:
- `<section class="card"><h3>${t('Tu semana','Your week')}</h3><div class="wk">${h?`<div class="all"><b>${t('Todos los días','Every day')}</b><div><p>${esc(h)}${a.anchor.trim()?` <small>${t('después de','after')} ${esc(a.anchor)}</small>`:''}</p></div></div>`:''}${!acts().length?`<div class="note row" style="display:flex;background:none;padding:6px 4px"><span style="flex:1 1 220px">${t('Tu hábito ya está en marcha. ¿Qué más puedes hacer en la semana para acercarte a tu meta?','Your habit is set. What else can you do during the week to get closer to your goal?')}</span><button class="btn alt" data-act="edit" data-v="acts">${t('Agregar una acción','Add an action')}</button></div>`:wdl().map((n,w)=>{const l=dayActs(w);return `<div class="${!pre&&w===dow(today())?'now':''}"><b>${n}</b><div>${l.length?l.map(x=>`<p>${x.time?`<time>${x.time}</time> `:''}${esc(x.t)}${isF(x)?` <small class="foc">${dur()} ${t('sin interrupciones','no interruptions')}</small>`:''}</p>`).join(''):`<p class="free">${t('Libre','Free')}</p>`}</div></div>`}).join('')}</div><div><button class="btn" data-act="tab" data-v="today">${pre?t('Ver mi primer día','See my first day'):t('Ver qué hago hoy','See what to do today')}</button></div></section>`}
- ${hasIf()?sec(t('Si un día se complica','If a day gets hard'),['ifthen','woop'],ifthen(),'dark'):''}
- <div class="folds">${g.length>1?fold('goals',t(`Todas mis metas (${g.length})`,`All my goals (${g.length})`),`<ol class="ol">${g.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`):''}
- ${(has('one')&&a.one.trim())||(has('atomic')&&a.ident.trim())||(has('essential')&&no.length)?fold('rem',t('Mis recordatorios','My reminders'),`${has('one')&&a.one.trim()?`<div><span class="small">${t('Mi prioridad número uno','My number one priority')}</span><br>${hand(a.one)}</div>`:''}${has('atomic')&&a.ident.trim()?`<div><span class="small">${t('Soy una persona que','I am a person who')}</span><br>${hand(a.ident)}</div>`:''}${has('essential')&&no.length?`<div class="fields"><span class="small">${t('Le digo no a','I say no to')}</span>${noList(no)}</div>`:''}`):''}
- ${tw?fold('cyc',t('Mi año en cuatro partes','My year in four parts'),`<p class="small">${t('Cada parte tiene 12 semanas de trabajo y una para revisar y descansar. Completa las siguientes cuando llegues a ellas.','Each part has 12 weeks of work and one to review and rest. Fill in the next ones when you get there.')}</p><div class="cyc">${a.cycles.map((c,i)=>{const s=add(week1(),i*91);return `<label class="${i===ci?'cur':''}"><span><b>${short(s)} – ${short(add(s,90))}</b></span>${bind('a.cycles.'+i,c,{ph:t('Qué quiero terminar','What I want to finish')})}</label>`}).join('')}</div>`):''}
+ `<section class="card"><h3>${t('Tu semana','Your week')}</h3>${busy!==undefined?`<p class="note">${t(`${wdl()[busy]}: tienes ${dayActs(busy).length} acciones. Si es mucho, mueve alguna a otro día.`,`${wdl()[busy]}: you have ${dayActs(busy).length} actions. If that is a lot, move one to another day.`)}</p>`:''}<div class="wk">${h?`<div class="all"><b>${t('Todos los días','Every day')}</b><div><p>${esc(cap(h))}${a.anchor.trim()?` <small>${t('después de','after')} ${esc(a.anchor)}</small>`:''}</p></div></div>`:''}${acts().length?wdl().map((n,w)=>{const l=dayActs(w);return `<div class="${!pre&&w===dow(today())?'now':''}"><b>${n}</b><div>${l.length?l.map(x=>`<p class="gd" style="--g:${gc(x.g)}">${x.time?`<time>${x.time}</time> `:''}${esc(x.t)}${isF(x)?` <small class="foc">${dur()} ${t('sin interrupciones','no interruptions')}</small>`:''}</p>`).join(''):`<p class="free">${t('Libre','Free')}</p>`}</div></div>`}).join(''):''}</div></section>`}
+ <section class="card"><h3>${t('Tus otras metas','Your other goals')}</h3><p class="small">${t('Cada meta tiene su propio plan. Es mejor empezar otro cuando este ya te salga fácil.','Each goal has its own plan. It is better to start another when this one feels easy.')}</p>${more.length||waits().length?`<div>${others()}</div>`:''}<div><button class="link" data-act="newplan">+ ${t('Crear un plan para otra meta','Make a plan for another goal')}</button></div></section>
+ <div class="folds">${hasIf()||(has('one')&&a.one.trim())||(has('atomic')&&a.ident.trim())||(has('essential')&&no.length)||(has('woop')&&a.outcome.trim())?fold('rem',t('Mis recordatorios','My reminders'),`${hasIf()?`<div>${ifthen()}</div>`:''}${has('one')&&a.one.trim()?`<div><span class="small">${t('Mi prioridad número uno','My number one priority')}</span><br>${hand(a.one)}</div>`:''}${has('atomic')&&a.ident.trim()?`<div><span class="small">${t('Soy una persona que','I am a person who')}</span><br>${hand(a.ident)}</div>`:''}${has('woop')&&a.outcome.trim()?`<div><span class="small">${t('Lo mejor de lograrlo','The best part of getting there')}</span><br>${hand(a.outcome)}</div>`:''}${has('essential')&&no.length?`<div class="fields"><span class="small">${t('Le digo no a','I say no to')}</span>${noList(no)}</div>`:''}`):''}
+ ${tw?fold('cyc',t('Mi año en cuatro etapas','My year in four stages'),`<p class="small">${t('Cada etapa tiene 12 semanas de trabajo y una para revisar y descansar. Completa las siguientes cuando llegues a ellas.','Each stage has 12 weeks of work and one to review and rest. Fill in the next ones when you get there.')}</p><div class="cyc">${a.cycles.map((c,i)=>{const s=add(week1(),i*91);return `<label class="${i===ci?'cur':''}"><span><b>${short(s)} – ${short(add(s,90))}</b></span>${bind('a.cycles.'+i,c,{ph:t('Qué quiero terminar','What I want to finish')})}</label>`}).join('')}</div>`):''}
  ${fold('book',t('Qué aportó cada libro','What each book added'),`<div class="council">${ADV.filter(x=>has(x.id)).map(x=>`<div>${cv(x.id)}<p><b>${esc(name(x.id))}:</b> ${t(...GIVES[x.id])}</p></div>`).join('')}</div>`)}</div>`},
+/* One step at a time: only the next thing to do is open. */
 today(){const pre=today()<S.a.start,h=habitTxt();let d=pre?S.a.start:today();
  if(pre&&!h)for(let i=0;i<7&&!dayActs(dow(d)).length;i++)d=add(S.a.start,i);
- const mon=monday(d),l=dayActs(dow(d)),rest=acts().filter(x=>!l.some(y=>y.i===x.i)),no=S.a.no.filter(x=>x.trim());
- const it=[...l.map(x=>isDone(d,'a'+x.i)),...(h?[isDone(d,'h')]:[])],p=it.length?it.filter(Boolean).length/it.length:0;
- const side=x=>[x.time,isF(x)?dur()+' '+t('sin interrupciones','no interruptions'):''].filter(Boolean).join('<br>');
- return `<div class="hero">${scene(p,'today')}<div><h2 tabindex="-1">${cap(fmt(d,{weekday:'long',day:'numeric',month:'long'}))}</h2><p class="sub">${p===1?t('Terminaste todo por hoy.','You finished everything for today.'):pre?t('Tu primer día','Your first day'):it.length?t(`${it.filter(Boolean).length} de ${it.length} hechas`,`${it.filter(Boolean).length} of ${it.length} done`):t('Día libre','Free day')}</p></div>
- ${has('one')?`<div class="focus"><label>${t('Si hoy solo haces una cosa, que sea:','If you do only one thing today, make it:')}${bind('oneD.'+d,S.oneD[d]||'',{cls:'pen',ph:S.a.one.trim()||t('Escribe una sola cosa','Write just one thing')})}</label></div>`:''}</div>
- ${pre?`<div class="note row"><span style="flex:1 1 240px">${t(`Tu plan empieza el ${longD(S.a.start)}. Ese día podrás marcar tus acciones aquí.`,`Your plan starts on ${longD(S.a.start)}. From that day you can tick your actions here.`)}</span><button class="btn alt" data-act="startnow">${t('Empezar hoy','Start today')}</button></div>`:''}
+ const items=x=>[...(h?[{k:'h',t:h,g:-1}]:[]),...dayActs(dow(x)).map(y=>({...y,k:'a'+y.i}))];
+ const mon=monday(d),l=items(d),dn=l.filter(x=>isDone(d,x.k)).length,sk=x=>!!S.skip[d]?.[x.k]&&!isDone(d,x.k),now=l.find(x=>!isDone(d,x.k)&&!sk(x)),rest=acts().filter(x=>!l.some(y=>y.i===x.i)),no=S.a.no.filter(x=>x.trim()),tm=items(add(d,1)),pri=x=>has('one')&&x.t.trim()===S.a.one.trim();
+ const info=x=>[x.k==='h'?(S.a.anchor.trim()?t('Justo después de ','Right after ')+esc(S.a.anchor):t('Tu hábito de cada día','Your daily habit')):'',x.time||'',x.k!=='h'&&isF(x)?dur()+' '+t('sin interrupciones. Deja el teléfono lejos','no interruptions. Keep your phone away'):''].filter(Boolean).join('. ');
+ const open1=x=>`<div class="card stepc"><div class="row" style="gap:8px">${gtag(x)}${pri(x)?`<span class="gt pri">${t('Tu prioridad','Your priority')}</span>`:''}</div><h3>${esc(cap(x.t.trim()))}</h3>${info(x)?`<p class="small">${info(x)}.</p>`:''}${pre?'':hard===x.k?`<div class="alt"><p>${hasIf()?`${t('Tú decidiste esto para un día difícil:','You decided this for a hard day:')} <b>${esc(S.a.then)}</b>.`:x.k==='h'&&has('tiny')?t('Haz la versión más pequeña que puedas. También cuenta.','Do the smallest version you can. It counts too.'):t('Haz solo dos minutos. También cuenta.','Do just two minutes. It counts too.')}</p><div class="row"><button class="btn" id="small" data-act="done" data-d="${d}" data-k="${x.k}">${t('Hice algo pequeño','I did something small')}</button><button class="link" data-act="skip" data-d="${d}" data-k="${x.k}">${t('Hoy no','Not today')}</button></div></div>`:`<div class="row"><button class="btn" id="nowok" data-act="done" data-d="${d}" data-k="${x.k}">${ic('ok')}${t('Ya lo hice','I did it')}</button><button class="link" data-act="hard" data-v="${x.k}">${t('Hoy me cuesta','Today it is hard')}</button></div>`}</div>`;
+ return `<div class="hero">${scene(l.length?dn/l.length:0,'today')}<div><h2 tabindex="-1">${cap(fmt(d,{weekday:'long',day:'numeric',month:'long'}))}</h2><p class="sub">${pre?t('Así será tu primer día','This is how your first day will look'):!l.length?t('Día libre','Free day'):now?t(`Paso ${l.indexOf(now)+1} de ${l.length}`,`Step ${l.indexOf(now)+1} of ${l.length}`):t('Terminaste por hoy','You are done for today')}</p></div></div>
+ ${pre?`<div class="note row"><span style="flex:1 1 240px">${t(`Tu plan empieza el ${longD(S.a.start)}. ¿No quieres esperar?`,`Your plan starts on ${longD(S.a.start)}. Do not want to wait?`)}</span><button class="btn" data-act="startnow">${t('Empezar hoy','Start today')}</button></div>`:''}
  ${remind()?`<div class="note row"><span style="flex:1 1 260px"><b>${t('Guarda una copia de tu plan','Save a backup of your plan')}</b><br>${t('Tu progreso vive solo en este navegador.','Your progress lives only in this browser.')}</span><button class="btn" data-act="backup">${t('Descargar copia','Download backup')}</button><button class="link" data-act="later">${t('Ahora no','Not now')}</button></div>`:''}
- <div class="cols"><div>${sec(pre?t('Qué harás ese día','What you will do that day'):t('Qué hacer hoy','What to do today'),[],it.length?`<div>${l.map(x=>todo(d,'a'+x.i,x.t,side(x))).join('')}${h?todo(d,'h',h,S.a.anchor.trim()?t('después de ','after ')+esc(S.a.anchor):t('hábito','habit')):''}</div>`:`<p>${t('No hay nada en tu plan para hoy. Descansa o adelanta algo.','Nothing in your plan for today. Rest or get ahead.')}</p>`,'',it.length&&!pre?t('Toca el círculo cuando termines.','Tap the circle when you finish.'):'')}
- ${rest.length&&!pre?fold('rest',t('Hacer algo de otro día','Do something from another day'),`<div>${rest.map(x=>todo(d,'a'+x.i,x.t,x.days.map(i=>wd()[i]).join(' '))).join('')}</div>`):''}</div>
- <div>${pre||isRest(mon)?'':progress(mon)}${hasIf()?sec(t('Si hoy se complica','If today gets hard'),[],ifthen(),'dark'):''}${(has('atomic')&&S.a.ident.trim())||(has('essential')&&no.length)?sec(t('Recuerda','Remember'),[],`${has('atomic')&&S.a.ident.trim()?`<p>${t('Soy una persona que','I am a person who')} <b>${esc(S.a.ident)}</b>.</p>`:''}${has('essential')&&no.length?`<div class="fields"><span class="small">${t('Hoy le digo no a','Today I say no to')}</span>${noList(no)}</div>`:''}`):''}</div></div>`},
-progress(){const mon=add(planMon(),S.week*7),n=wd(),first=mon<=monday(S.a.start),h=habitTxt(),s=S.a.start,c=Array.from({length:66},(_,i)=>isDone(add(s,i),'h')).filter(Boolean).length,dn=diff(today(),s)+1;
- const rows=[...acts().map(x=>({k:'a'+x.i,t:x.t,days:x.days,q:need(mon,x)})),...(h?[{k:'h',t:h,days:[0,1,2,3,4,5,6],q:need(mon,{days:[0,1,2,3,4,5,6]})}]:[])];
+ <div class="cols"><div>${l.length?`<ol class="path">${l.map((x,i)=>{const D=isDone(d,x.k),on=x===now||pre;return `<li class="${D?'ok':sk(x)?'sk':on?'on':''}"><button class="node" id="k-${x.k}" data-act="done" data-d="${d}" data-k="${x.k}" aria-pressed="${D}" aria-label="${esc(x.t)}" ${open(d)?'':'disabled'}>${D?ic('ok'):i+1}</button>${on?open1(x):`<div class="nb"><b>${esc(cap(x.t.trim()))}</b>${sk(x)?`<span class="small">${t('Hoy no. Toca el número si lo haces.','Not today. Tap the number if you do it.')}</span>`:D?`<span class="small">${t('Hecho','Done')}</span>`:x.time?`<span class="small">${x.time}</span>`:''}</div>`}</li>`}).join('')}
+ <li class="${!now&&!pre?'ok':''}"><span class="node end">${ic('flag')}</span>${!now&&!pre?`<div class="card stepc"><h3>${dn===l.length?t('¡Todo listo por hoy!','All done for today!'):t('Listo por hoy','Done for today')}</h3><p>${dn===l.length?(has('tiny')&&S.a.celeb.trim()?t('Celébralo: ','Celebrate: ')+esc(S.a.celeb)+'.':t('Descansa. Mañana sigues.','Rest. You continue tomorrow.')):t('Lo que quedó puede esperar. Mañana es otro día.','The rest can wait. Tomorrow is another day.')}</p>${tm.length?`<p class="small">${t('Mañana:','Tomorrow:')} ${tm.map(x=>esc(x.t)).join(', ')}.</p>`:''}</div>`:`<div class="nb"><span class="small">${t('Fin del día','End of the day')}</span></div>`}</li></ol>`:`<section class="card"><h3>${t('Hoy no tienes nada planeado','Nothing planned for today')}</h3><p>${t('Descansa o adelanta algo de otro día.','Rest or get ahead with something from another day.')}</p></section>`}
+ ${rest.length&&!pre?fold('rest',t('Hacer algo de otro día','Do something from another day'),`<div>${rest.map(x=>todo(d,'a'+x.i,x.t,dayList(x.days))).join('')}</div>`):''}</div>
+ <div>${pre?'':misCard(mon)}${(has('atomic')&&S.a.ident.trim())||(has('essential')&&no.length)?sec(t('Recuerda','Remember'),[],`${has('atomic')&&S.a.ident.trim()?`<p>${t('Soy una persona que','I am a person who')} <b>${esc(S.a.ident)}</b>.</p>`:''}${has('essential')&&no.length?`<div class="fields"><span class="small">${t('Hoy le digo no a','Today I say no to')}</span>${noList(no)}</div>`:''}`):''}${more.length?sec(t('Tus otros planes','Your other plans'),[],`<div>${inPlan({...S,a:{...S.a,on:[]}},others)}</div>`):''}</div></div>`},
+road(){const mon=add(planMon(),S.week*7),n=wd(),h=habitTxt(),s=S.a.start,st=cycOf(mon),s0=add(week1(),st*91),cur=planMon(),warm=st===0&&week1()>s;
+ const wks=[...(warm?[add(s0,-7)]:[]),...Array.from({length:13},(_,i)=>add(s0,i*7))];
+ const rows=[...acts().map(x=>({k:'a'+x.i,t:x.t,g:x.g,days:x.days,q:need(mon,x)})),...(h?[{k:'h',t:h,g:-1,days:[0,1,2,3,4,5,6],q:need(mon,{days:[0,1,2,3,4,5,6]})}]:[])];
+ const c=Array.from({length:66},(_,i)=>isDone(add(s,i),'h')).filter(Boolean).length,dn=diff(today(),s)+1;
  const ms=Array.from({length:12},(_,i)=>{const d=day(s);return ymd(new Date(d.getFullYear(),d.getMonth()+i,1)).slice(0,7)});
  if(!ms.includes(S.month))S.month=ms.includes(today().slice(0,7))?today().slice(0,7):ms[0];const r=S.rev[S.month]||[];
- return `<div class="row" style="flex-wrap:nowrap"><div style="margin-right:auto"><h2 tabindex="-1">${t('Tu avance','Your progress')}</h2><p class="small">${short(mon)} – ${short(add(mon,6))}. ${weekName(mon)}</p></div><button class="chip" style="padding:8px 12px" id="wp" data-act="wk" data-v="-1" ${first?'disabled':''} aria-label="${t('Semana anterior','Previous week')}">${ic('left')}</button><button class="chip" style="padding:8px 12px" id="wn" data-act="wk" data-v="1" aria-label="${t('Semana siguiente','Next week')}">${ic('right')}</button></div>
- ${isRest(mon)?`<p class="note">${t('Semana 13: revisa cómo te fue, descansa y decide qué sigue.','Week 13: review how it went, rest and decide what comes next.')}</p>`:''}
- <div class="cols"><div>${rows.length?sec(t('Lo que hiciste','What you did'),[],rows.map(x=>`<div class="fields" style="gap:8px"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><b style="overflow-wrap:anywhere">${esc(x.t)}</b><span class="cnt">${t(`${count(mon,x.k)} de ${x.q}`,`${count(mon,x.k)} of ${x.q}`)}</span></div><div class="days">${n.map((l,i)=>{const d=add(mon,i);return `<button class="day ${x.days.includes(i)&&d>=s?'pl':''} ${d===today()?'now':''}" id="w-${x.k}-${i}" data-act="done" data-d="${d}" data-k="${x.k}" aria-pressed="${isDone(d,x.k)}" aria-label="${esc(x.t)}, ${fmt(d,{weekday:'long',day:'numeric'})}" ${open(d)?'':'disabled'}>${l}<br>${day(d).getDate()}</button>`}).join('')}</div></div>`).join(''),'',t('Los días más oscuros son los de tu plan. Si olvidaste marcar uno, tócalo aquí.','The darker days are the ones in your plan. If you forgot to tick one, tap it here.')):sec(t('Lo que hiciste','What you did'),[],`<div>${hand('','acts')}</div>`)}</div>
- <div>${isRest(mon)?'':progress(mon)}${sec(t('¿Cómo leerlo?','How to read it'),[],`<p>${t('<b>Hiciste casi todo:</b> sigue igual.','<b>You did almost everything:</b> keep going.')}</p><p>${t('<b>Hiciste menos de la mitad:</b> quita una acción o usa menos días.','<b>You did less than half:</b> remove an action or use fewer days.')}</p><div><button class="btn alt" data-act="edit" data-v="acts">${t('Cambiar mis acciones','Change my actions')}</button></div>`,'warm')}</div></div>
+ const gp=aGoals().map(i=>{let q=0,k=0;for(let d=wks[0]<s?s:wks[0];d<=today()&&d<=add(s0,90);d=add(d,1))for(const x of acts())if(x.g===i){const p=x.days.includes(dow(d)),o=isDone(d,'a'+x.i);q+=p;k+=o}return{i,q,k}});
+ const step=(v,dir,lab,off)=>`<button class="chip" style="padding:8px 12px" id="st${dir}" data-act="wkto" data-v="${v}" ${off?'disabled':''} aria-label="${lab}">${ic(dir)}</button>`;
+ return `<div class="row" style="flex-wrap:nowrap"><div style="margin-right:auto"><h2 tabindex="-1">${t('Tu camino','Your road')}</h2><p class="small">${t('Etapa','Stage')} ${st+1}: ${short(wks[0]<s?s:wks[0])} – ${short(add(s0,90))}</p></div>${step(add(s0,-91),'left',t('Etapa anterior','Previous stage'),st===0)}${step(add(s0,91),'right',t('Etapa siguiente','Next stage'),st===3)}</div>
+ ${gp.length?sec(t('Cómo va tu meta','How your goal is going'),[],`<div class="gp">${gp.map(x=>`<div style="--g:${gc(x.i)}"><span class="row" style="justify-content:space-between;flex-wrap:nowrap"><b>${esc(S.a.goals[x.i])}</b><span class="cnt">${x.q||x.k?t(`${x.k} de ${Math.max(x.q,x.k)}`,`${x.k} of ${Math.max(x.q,x.k)}`):t('Por empezar','Not started')}</span></span><span class="track"><u style="--p:${x.q?Math.min(1,x.k/x.q):x.k?1:0}"></u></span></div>`).join('')}</div>`,'',t('Acciones hechas hasta hoy en esta etapa.','Actions done so far in this stage.')):''}
+ <div class="cols"><section class="card"><h3>${t('Semana a semana','Week by week')}</h3><ol class="road">${wks.map((m,i)=>{const w=weekNo(m),p=m<=cur&&today()>=s?score(m):0,mi=mission(m);return `<li style="--x:${[0,1,2,1.6,.6][i%5]}"><button class="wn ${m===mon?'sel':''} ${m===cur?'cur':m<cur?'past':''}" id="wn-${m}" style="--p:${p}" data-act="wkto" data-v="${m}" aria-label="${weekName(m)}, ${mi.t}" aria-pressed="${m===mon}"><i>${w<0?ic('sun'):w%13===12?ic('flag'):w%13+1}</i></button><span><b>${mi.t}</b><small>${m===cur?(today()<s?t('Empiezas aquí','You start here'):t('Estás aquí','You are here')):m<cur?p+'%':short(m)}</small></span></li>`}).join('')}</ol></section>
+ <div id="wkd">${misCard(mon)}${rows.length?sec(weekName(mon),[],rows.map(x=>`<div class="fields" style="gap:8px"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><b class="gd" style="overflow-wrap:anywhere;--g:${gc(x.g)}">${esc(cap(x.t.trim()))}</b><span class="cnt">${t(`${count(mon,x.k)} de ${x.q}`,`${count(mon,x.k)} of ${x.q}`)}</span></div><div class="days">${n.map((l,i)=>{const d=add(mon,i);return `<button class="day ${x.days.includes(i)&&d>=s?'pl':''} ${d===today()?'now':''}" id="w-${x.k}-${i}" data-act="done" data-d="${d}" data-k="${x.k}" aria-pressed="${isDone(d,x.k)}" aria-label="${esc(x.t)}, ${fmt(d,{weekday:'long',day:'numeric'})}" ${open(d)?'':'disabled'}>${l}<br>${day(d).getDate()}</button>`}).join('')}</div></div>`).join('')+(acts().length&&mon<=cur&&today()>=s?`<p class="note"><b>${score(mon)}%</b> ${t('de tus acciones hechas.','of your actions done.')} ${mon<cur||dow(today())===6?(score(mon)>=85?t('Muy bien, sigue igual.','Very good, keep going.'):score(mon)>=50?t('Vas bien. Elige una sola cosa para mejorar.','Going well. Choose just one thing to improve.'):t('Quizá es demasiado. Quita una acción o usa menos días.','Maybe it is too much. Remove an action or use fewer days.')):t('La semana sigue.','The week is still going.')}</p>`:''),'',t('Los días de color son los de tu plan. Si olvidaste marcar uno, tócalo.','The colored days are the ones in your plan. If you forgot to tick one, tap it.')):''}</div></div>
  <div class="folds">${has('lally')&&h?fold('h66',t('Mi hábito, día por día','My habit, day by day'),`<div class="ring">${ring(c/66,'h66')}<div><b>${c}</b><span class="small">${t('días hechos de 66','days done out of 66')}${dn<1?'':dn<=66?t(`. Hoy es el día ${dn}.`,`. Today is day ${dn}.`):''}</span></div></div><div class="g66">${Array.from({length:66},(_,i)=>{const d=add(s,i);return `<button class="day ${d===today()?'now':''}" style="--f:color-mix(in oklab,#ffc04d,#823a60 ${Math.round(i/65*100)}%);--fk:${i<30?'#33203f':'#fff'}" id="h-${i}" data-act="done" data-d="${d}" data-k="h" aria-pressed="${isDone(d,'h')}" aria-label="${t('Día','Day')} ${i+1}, ${short(d)}" ${open(d)?'':'disabled'}>${i+1}</button>`}).join('')}</div><p class="note">${lallyNote()}</p>`):''}
  ${fold('rev',t('Repaso del mes: cuatro preguntas','Monthly review: four questions'),`<select id="month" aria-label="${t('Mes','Month')}">${ms.map(m=>`<option value="${m}" ${m===S.month?'selected':''}>${cap(fmt(m+'-01',{month:'long',year:'numeric'}))}</option>`).join('')}</select><div class="two">${revQ().map((q,i)=>`<label>${q}<span class="mw"><textarea id="rv-${i}" data-rev="${i}" maxlength="1500">${esc(r[i])}</textarea>${micB('rv-'+i)}</span></label>`).join('')}</div>`)}</div>`},
 more(){const c=(i,h,p,b)=>`<section class="card"><span class="badge">${ic(i)}</span><h3>${h}</h3><p>${p}</p><div class="fields">${b}</div></section>`;
@@ -489,33 +566,32 @@ more(){const c=(i,h,p,b)=>`<section class="card"><span class="badge">${ic(i)}</s
 const changeList=()=>[['edit','',t('Cambiar mis respuestas','Change my answers'),t('Tus libros se quedan igual.','Your books stay the same.')],['go','pick',t('Elegir otros libros','Choose other books'),t('Tus respuestas se quedan guardadas.','Your answers are kept.')],['reset','',t('Empezar de cero','Start from scratch'),t('Borra todo y vuelves a elegir los libros.','Deletes everything and you choose the books again.')]].map(x=>`<button class="todo" data-act="${x[0]}" data-v="${x[1]}"><span><b>${x[2]}</b><br><span class="small">${x[3]}</span></span><small>${ic('right')}</small></button>`).join('');
 const lallyNote=()=>t('66 días es una referencia, no una meta final. En el estudio de Lally y colegas (UCL, 2010) el rango fue de 18 a 254 días, y el valor más alto fue una proyección. Si fallas un día, vuelve al día siguiente.','66 days is a reference, not a finish line. In the study by Lally and colleagues (UCL, 2010) the range was 18 to 254 days, and the highest value was a projection. If you miss a day, come back the next day.');
 const revQ=()=>[t('¿Qué avancé?','What did I move forward?'),t('¿Qué no funcionó?','What did not work?'),t('¿Qué voy a cambiar?','What will I change?'),t('¿Cuál es mi prioridad para el próximo mes?','What is my priority for next month?')];
-const TABS=()=>[['plan',t('Mi plan','My plan'),'cal'],['today',t('Hoy','Today'),'sun'],['progress',t('Avance','Progress'),'flag'],['more',t('Más','More'),'send']];
+const TABS=()=>[['today',t('Hoy','Today'),'sun'],['road',t('Camino','Road'),'flag'],['plan',t('Mi plan','My plan'),'cal'],['more',t('Más','More'),'send']];
 const plan=()=>{const T=TABS();if(!T.some(x=>x[0]===S.tab))S.tab='plan';
  return `<div class="wrap app"><nav class="nav" aria-label="${t('Secciones','Sections')}">${T.map(x=>`<button id="tab-${x[0]}" data-act="tab" data-v="${x[0]}" ${x[0]===S.tab?'aria-current="page"':''}>${ic(x[2])}${x[1]}</button>`).join('')}</nav><main class="sheet">${V[S.tab]()}</main></div>`};
 
 /* ---------- text, AI prompt and print ---------- */
 const sections=()=>{const a=S.a,f=l=>l.filter(x=>x[1].trim()),o=[],h=habitTxt();const p=(h,by,l)=>{if(l.length)o.push({h,by:by.filter(i=>has(i)),l})};
- p(t('Mis metas','My goals'),['essential'],f(a.goals.map((x,i)=>[(i+1)+'.',x])));
+ p(t('Mi meta','My goal'),[],[['',mainGoal()]]);
+
  if(has('twelve'))p(t('Qué quiero terminar','What I want to finish'),['twelve'],a.cycles.map((c,i)=>{const s=add(week1(),i*91);return[`${short(s)} – ${short(add(s,90))}:`,c]}));
  p(t('Mi semana','My week'),['twelve','deep'],[...(h?[[t('Todos los días:','Every day:'),h+(a.anchor.trim()?` (${t('después de','after')} ${a.anchor.trim()})`:'')]]:[]),...(acts().length?wdl().map((n,w)=>[n+':',dayActs(w).map(x=>(x.time?x.time+' ':'')+x.t.trim()+(isF(x)?` (${dur()} ${t('sin interrupciones','no interruptions')})`:'')).join('; ')||t('libre','free')]):[])]);
  if(has('ifthen','woop'))p(t('Si un día se complica','If a day gets hard'),['ifthen','woop'],f([[t('Si pasa esto:','If this happens:'),a.obst],[t('Entonces voy a:','Then I will:'),a.then]]));
  p(t('Mis recordatorios','My reminders'),['one','atomic','tiny','essential','woop'],f([...(has('one')?[[t('Mi prioridad número uno:','My number one priority:'),a.one]]:[]),...(has('atomic')?[[t('Soy una persona que:','I am a person who:'),a.ident]]:[]),...(has('tiny')&&h?[[t('Celebro mi hábito así:','I celebrate my habit like this:'),a.celeb]]:[]),...(has('woop')?[[t('Lo mejor de lograrlo:','The best part of getting there:'),a.outcome]]:[]),...(has('essential')?a.no.map(x=>[t('Le digo no a:','I say no to:'),x]):[])]));
  return o};
 const planText=()=>t('MI PLAN 2027','MY 2027 PLAN')+'\n'+t('Empieza: ','Starts: ')+S.a.start+'\n\n'+sections().map(s=>`${s.h.toUpperCase()}${s.by.length?` (${s.by.map(name).join(', ')})`:''}\n${s.l.map(x=>`${x[0]} ${x[1].trim()||'—'}`.trim()).join('\n')}`).join('\n\n');
-const aiText=()=>{const ar=AREAS.filter(r=>S.a.areas.includes(r[0])).map(r=>t(r[1],r[2])).join(', ')||'—',ad=ADV.filter(x=>has(x.id)).map(x=>`- ${name(x.id)} (${x.by})`).join('\n');
+const aiText=()=>{const ad=ADV.filter(x=>has(x.id)).map(x=>`- ${name(x.id)} (${x.by})`).join('\n');
  return t(`Actúa como mi consejo de planificación para 2027. Responde en español, con lenguaje claro y directo.
 
 Usa solo estos métodos:
 ${ad}
-
-Áreas: ${ar}
 
 ${planText()}
 
 Haz esto, en orden:
 1. Dime qué parte del plan es vaga, demasiado ambiciosa o contradictoria. Sé honesto.
 2. Hazme hasta 3 preguntas si te falta algo importante, y espera mis respuestas.
-3. Reescribe las metas y acciones para que sean concretas y realistas.
+3. Reescribe la meta y las acciones para que sean concretas y realistas.
 4. Propón mis primeros 7 días, día por día.
 Indica qué método inspira cada recomendación. No inventes citas de los libros ni datos de los estudios.`,
 `Act as my planning council for 2027. Reply in English, in clear and direct language.
@@ -523,19 +599,17 @@ Indica qué método inspira cada recomendación. No inventes citas de los libros
 Use only these methods:
 ${ad}
 
-Areas: ${ar}
-
 ${planText()}
 
 Do this, in order:
 1. Tell me which parts of the plan are vague, too ambitious or contradictory. Be honest.
 2. Ask me up to 3 questions if something important is missing, and wait for my answers.
-3. Rewrite the goals and actions so they are concrete and realistic.
+3. Rewrite the goal and actions so they are concrete and realistic.
 4. Propose my first 7 days, day by day.
 Say which method inspires each recommendation. Do not invent quotes from the books or data from the studies.`)};
 const buildPrint=()=>{if(!S.adv.length){$('#print').innerHTML='<h1>Consejo de Libros 2027</h1>';return}
  const by=s=>s.by.length?`<small>${t('Inspirado en','Inspired by')} ${s.by.map(i=>esc(name(i))).join(', ')}</small>`:'',ac=acts();
- $('#print').innerHTML=`<h1>${t('Mi plan 2027','My 2027 plan')}</h1><br><div class="ps"><h3>${t('Cómo usar este plan','How to use this plan')}</h3><p>${t('Cada día mira qué te toca y márcalo en la hoja semanal. Los domingos revisa qué cumpliste. Si algo no funcionó, cámbialo.','Each day, check what is planned and tick it on the weekly sheet. On Sundays, review what you did. If something did not work, change it.')}</p></div>${sections().map(s=>`<div class="ps"><h3>${s.h}</h3>${s.l.map(x=>`<p><b>${esc(x[0])}</b> ${esc(x[1])}</p>`).join('')}${by(s)}</div>`).join('')}
+ $('#print').innerHTML=`<h1>${t('Mi plan 2027','My 2027 plan')}</h1><br><div class="ps"><h3>${t('Cómo usar este plan','How to use this plan')}</h3><p>${t('Cada día mira qué te toca y márcalo en la hoja semanal. Los domingos revisa qué cumpliste. Si algo no funcionó, cámbialo.','Each day, check what is planned and tick it on the weekly sheet. On Sundays, review what you did. If something did not work, change it.')}</p></div>${sections().map(s=>`<div class="ps"><h3>${esc(s.h)}</h3>${s.l.map(x=>`<p><b>${esc(x[0])}</b> ${esc(x[1])}</p>`).join('')}${by(s)}</div>`).join('')}
  <div class="pg"><h2>${t('Hoja semanal','Weekly sheet')}</h2><div class="ps"><p>${t('Semana del:','Week of:')}</p><p>${t('Lo más importante:','Most important thing:')}</p></div><table class="pt"><tr><th>${t('Acción','Action')}</th>${wd().map(x=>`<th>${x}</th>`).join('')}</tr>${[...ac.map(x=>[esc(x.t),x.days]),...(habitTxt()?[[esc(habitTxt()),[0,1,2,3,4,5,6]]]:[]),['',[]],['',[]],['',[]]].map(x=>`<tr><td>${x[0]}</td>${[0,1,2,3,4,5,6].map(i=>`<td>${x[1].includes(i)?'○':''}</td>`).join('')}</tr>`).join('')}</table>${has('twelve')?`<br><div class="ps"><p>${t('Puntaje (hechas ÷ planeadas):','Score (done ÷ planned):')}</p></div>`:''}<h3>${t('Notas','Notes')}</h3><div class="lines"></div><div class="lines"></div></div>
  ${has('lally')?`<div class="pg"><h2>${t('66 días','66 days')}</h2><div class="p66">${Array.from({length:66},(_,i)=>`<span>${i+1}</span>`).join('')}</div><br><p>${lallyNote()}</p></div>`:''}
  <div class="pg"><h2>${t('Repaso del mes','Monthly review')}</h2>${revQ().map(q=>`<div class="ps"><h3>${q}</h3><div class="lines"></div></div>`).join('')}</div>
@@ -588,21 +662,23 @@ const unpackDone=x=>{const o={};if(!Array.isArray(x)||!/^\d{4}-\d\d-\d\d$/.test(
 const pipe=async(bytes,s)=>new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(s)).arrayBuffer());
 const to64=b=>btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const from64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-const planLink=async lite=>{const p={v:1,lang:S.lang,adv:S.adv,a:S.a,d:packDone(),oneQ:S.oneQ};if(!lite)Object.assign(p,{oneW:S.oneW,oneD:S.oneD,rev:S.rev});
+const planLink=async lite=>{const p={v:1,lang:S.lang,adv:S.adv,a:S.a,d:packDone(),oneQ:S.oneQ};if(!lite)Object.assign(p,{oneW:S.oneW,oneD:S.oneD,rev:S.rev,mis:S.mis});
  const b=new TextEncoder().encode(JSON.stringify(p)),z='CompressionStream'in window;
  return (location.protocol==='https:'?location.origin+location.pathname:'https://celfiew.github.io/consejo-de-libros-2027/')+'#p='+(z?'z':'j')+to64(z?await pipe(b,new CompressionStream('deflate-raw')):b)};
-const usePlan=x=>{S=clean(x);S.screen='plan';S.ready=true;S.tab='plan';S.saved=today();render(1);toast(t('Tu plan ya está en este dispositivo.','Your plan is now on this device.'))};
+const usePlan=(x,i)=>{const l=S.lang,c=S.langSet,n=clean(x);if(i===undefined)S=n;else{if(i>=0)more.splice(i,1);swap(n)}if(c)S.lang=l;S.langSet=c;S.screen='plan';S.ready=true;S.tab='plan';S.saved=today();render(1);toast(t('Tu plan ya está en este dispositivo.','Your plan is now on this device.'))};
 const readLink=async()=>{const h=location.hash;if(!h.startsWith('#p='))return;if(cur)cur={...cur,d:cur.d+1};history.replaceState(cur,'',location.pathname+location.search);await 0;
  try{if(h.length>4000)throw 0;const b=from64(h.slice(4)),x=JSON.parse(new TextDecoder().decode(h[3]==='z'?await pipe(b,new DecompressionStream('deflate-raw')):b));
   if(!x||x.v!==1||!x.a)throw 0;x.done=unpackDone(x.d);
-  if(S.adv.length)confirmBox(t('Este enlace trae otro plan. Reemplaza el que tienes en este dispositivo.','This link brings another plan. It replaces the one on this device.'),t('Usar el plan nuevo','Use the new plan'),()=>usePlan(x));else usePlan(x)}
+  const g=goalOf(clean(x)),i=more.findIndex(p=>goalOf(p)===g),R=[t('Este enlace trae una copia de este plan. Reemplaza la que tienes en este dispositivo.','This link brings a copy of this plan. It replaces the one on this device.'),t('Usar esta copia','Use this copy')];
+  if(!S.adv.length&&!more.length)usePlan(x);else if(S.ready&&goalOf(S)===g)confirmBox(...R,()=>usePlan(x));else if(i>=0)confirmBox(...R,()=>usePlan(x,i));
+  else confirmBox(t('Este enlace trae un plan para otra meta. Se agrega a los tuyos.','This link brings a plan for another goal. It is added to yours.'),t('Agregar el plan','Add the plan'),()=>usePlan(x,-1))}
  catch{toast(t('No se pudo leer ese código. Usa una copia de seguridad.','That code could not be read. Use a backup instead.'))}};
 
 /* ---------- render and events ---------- */
 let toastT;const toast=m=>{const e=$('.toast');e.textContent=m;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,3200)};
 const copy=async x=>{let ok=false;try{await navigator.clipboard.writeText(x);ok=true}catch{const e=document.createElement('textarea');e.value=x;document.body.append(e);e.select();try{ok=document.execCommand('copy')}catch{}e.remove()}
  toast(ok?t('Copiado. Ya puedes pegarlo.','Copied. You can paste it now.'):t('No se pudo copiar en este navegador.','This browser could not copy it.'))};
-const render=(move)=>{if(rec){const x=rec;rec=null;x.abort()}if(move){err='';timeAt=-1;$('.toast').hidden=true}
+const render=(move)=>{if(rec){const x=rec;rec=null;x.abort()}if(move){err='';hard='';timeAt=-1;$('.toast').hidden=true}
  const keep=document.activeElement?.id,nx=$('.nav')?.scrollLeft||0;
  document.documentElement.lang=S.lang;document.title=t('Consejo de Libros 2027','The Book Council 2027');
  $('#goback').setAttribute('aria-label',t('Atrás','Back'));$('.brand').textContent=t('Consejo de Libros 2027','The Book Council 2027');
@@ -622,6 +698,7 @@ const same=(a,b)=>!!a&&!!b&&a.screen===b.screen&&a.step===b.step&&a.tab===b.tab;
 const track=()=>{const k=spot();if(cur&&!same(k,cur)){cur={...k,d:cur.d+1};history.pushState(cur,'')}};
 const startHistory=()=>{history.scrollRestoration='manual';const k=spot(),old=history.state;
  if(old&&Number.isInteger(old.d)){cur={...k,d:old.d};return history.replaceState(cur,'')}
+ if(S.screen==='plan'&&today()>=S.a.start&&S.tab!=='today'){S.tab='today';render(1);return startHistory()}
  /* Opened directly on a later screen: put the earlier ones behind it. */
  const e=(screen,step=0,tab='')=>({screen,step,tab}),l=[e('cover')];
  if(k.screen==='pick'||k.screen==='ask')l.push(e('pick'));
@@ -648,40 +725,47 @@ const listen=id=>{const el=()=>document.getElementById(id),mark=on=>document.que
  try{r.start();mark(true);toast(t('Te escucho. Habla ahora.','Listening. Speak now.'))}catch{rec=null;mark(false);toast(t('La voz no funcionó en este navegador. Puedes escribir tu respuesta.','Voice did not work in this browser. You can type your answer.'))}};
 const ACT={
  home(){S.screen='cover';render(1)},
- lang(v){S.lang=v;render()},
+ lang(v){S.lang=v;S.langSet=true;const u=new URL(location.href);u.searchParams.set('lang',v);history.replaceState(history.state,'',u);render()},
  go(v){S.screen=v==='pick'&&S.ready&&S.adv.length&&!$('.sheet')?'plan':v;render(1)},
  adv(v){toggle(S.adv,v);render()},
- idea(p,b){const l=S.a[p],x=b.dataset.x;if(!Array.isArray(l))S.a[p]=x;else{let i=l.findIndex(y=>!(y.t??y).trim());if(i<0){if(l.length>=MAX)return;i=l.push(newRow(p))-1}if(p==='acts')l[i].t=x;else l[i]=x}err='';render()},
+ idea(v,b){const[p,g]=v.split(':'),x=b.dataset.x;let l=S.a[p];if(p==='acts'){let e=l.find(y=>y.g===+g&&!y.t.trim());if(!e){if(l.length>=MAX)return;l.push(e={...newRow(p),g:+g,days:freeDays(1)})}e.t=x;err='';return render()}if(p==='goals'&&l.length===1&&IDEAS.goals&&Object.values(IDEAS.goals).flat(2).includes(l[0]))l[0]=x;else if(!Array.isArray(l))S.a[p]=x;else{let i=l.findIndex(y=>!(y.t??y).trim());if(i<0){if(l.length>=MAX)return;i=l.push(newRow(p))-1}l[i]=x}err='';render()},
  day(v){const[i,j]=v.split('.').map(Number),x=S.a.acts[i];toggle(x.days,j);x.days.sort();err='';render()},
  addtime(v){timeAt=+v;render();document.getElementById('f-a-acts-'+v+'-time')?.focus()},
  focus(v){S.a.acts[v].focus=!S.a.acts[v].focus;render()},
  finish(){S.screen='plan';S.tab='plan';render(1)},
+ ongoal(v){S.a.on=[+v];err='';render()},
+ openplan(v){const n=more.splice(+v,1)[0];if(!n)return;swap(n);S.screen=n.ready?'plan':'pick';if(S.tab==='more'||S.tab==='road')S.tab='plan';render(1);toast(t('Abriste otro plan.','You opened another plan.'))},
+ newplan(v){const n=blank(),i=v===undefined||v===''?-1:+v;n.adv=[...S.adv];if(i>=0){n.a.goals=[S.a.goals[i]];n.a.on=[0];S.a.goals[i]=''}swap(n);S.screen='pick';render(1)},
+ hard(v){hard=v;render();document.getElementById('small')?.focus()},
+ skip(_,b){(S.skip[b.dataset.d]??={})[b.dataset.k]=1;hard='';render()},
+ mis(v){if(S.mis[v])delete S.mis[v];else S.mis[v]=1;render()},
+ wkto(v){S.week=Math.round(diff(v,planMon())/7);render();if(innerWidth<981)$('#wkd').scrollIntoView({block:'start',behavior:'smooth'})},
  change(){const d=$('#dlg');d.className='wide';d.innerHTML=`<h3>${t('¿Qué quieres cambiar?','What do you want to change?')}</h3><div style="margin:14px 0">${changeList()}</div><button class="btn alt" id="dn">${t('Cancelar','Cancel')}</button>`;d.showModal();$('#dn').onclick=()=>d.close()},
  mic(id){if(rec)return rec.stop();if(S.mic)return listen(id);
   confirmBox(t('Vas a responder con la voz. Tu navegador convierte el audio en texto y puede enviarlo a su proveedor, por ejemplo Google o Apple. Nosotros no lo guardamos.','You will answer by voice. Your browser turns the audio into text and may send it to its provider, for example Google or Apple. We do not store it.'),t('Usar mi voz','Use my voice'),()=>{S.mic=true;save();listen(id)})},
  pack(v){const p=PACKS.find(x=>x.id===v),on=packOn(p);S.adv=S.adv.filter(i=>!p.ids.includes(i));if(!on)S.adv.push(...p.ids);render()},
  packall(){S.adv=S.adv.length===ADV.length?[]:ADV.map(a=>a.id);render()},
- addrow(k){const l=S.a[k];if(l.length<MAX)l.push(newRow(k));render();document.getElementById('f-a-'+k+'-'+(l.length-1)+(k==='acts'?'-t':''))?.focus()},
+ addrow(v){const[k,g]=v.split(':'),l=S.a[k];if(l.length<MAX)l.push(k==='acts'?{...newRow(k),g:+g,days:freeDays(1)}:newRow(k));render();document.getElementById('f-a-'+k+'-'+(l.length-1)+(k==='acts'?'-t':''))?.focus()},
  toask(){S.screen='ask';S.step=0;render(1)},
  area(v){toggle(S.a.areas,v);render()},
  time(v){S.a.time=+v;render()},
  back(){if(cur?.d>0)history.back();else{S.screen='cover';render(1)}},
  next(){const q=steps(),s=q[S.step];if(s.need&&!s.full()){err=s.need;render();$('.err')?.scrollIntoView({block:'center'});return}
-  if(S.step<q.length-1)S.step++;else{S.screen='plan';S.ready=true;S.tab='plan';S.week=0}render(1)},
- edit(v){S.screen='ask';S.step=Math.max(0,steps().findIndex(x=>x.id===v));render(1)},
+  if(s.id==='goals'){const l=S.a.goals.map((x,i)=>i).filter(i=>S.a.goals[i].trim()),was=S.a.on[0];if(l.length===1){if(was!==undefined&&was!==l[0])S.a.acts.forEach(x=>{if(x.g===was)x.g=l[0]});S.a.on=l}else S.a.on=S.a.on.filter(i=>l.includes(i))}
+  const n=steps();if(S.step<n.length-1)S.step++;else{S.screen='plan';S.ready=true;S.tab='plan';S.week=0}render(1)},
+ edit(v){S.screen='ask';S.step=Math.max(0,steps().findIndex(x=>v&&x.id.startsWith(v)));render(1)},
  tab(v){S.tab=v;S.week=0;render(1)},
- wk(v){S.week+=+v;render()},
  startnow(){S.a.start=today();render()},
- done(_,b){const{d,k}=b.dataset,o=S.done[d]??={};if(o[k])delete o[k];else o[k]=1;render();if(o[k])document.getElementById(b.id)?.classList.add('pop')},
+ done(_,b){const{d,k}=b.dataset,o=S.done[d]??={};if(o[k])delete o[k];else o[k]=1;hard='';render();if(o[k])document.getElementById(b.id)?.classList.add('pop')},
  copyai(){copy(aiText())},copyplan(){copy(planText())},
  print(){buildPrint();print()},
  later(){S.saved=today();render()},
  async phone(){let lite=false,M=qr(await planLink());if(!M){lite=true;M=qr(await planLink(true))}const d=$('#dlg');d.className='wide';
   d.innerHTML=M?`<h3>${t('Escanéalo con la cámara de tu teléfono','Scan it with your phone camera')}</h3>${qrSvg(M)}<p class="note">${t('Este código contiene tu plan. No lo muestres en videos ni lo compartas.','This code contains your plan. Do not show it in videos or share it.')}${lite?' '+t('Tus notas diarias y repasos no caben en el código; para llevarlos, usa una copia de seguridad.','Your daily notes and reviews do not fit in the code; use a backup to move them.'):''}</p><button class="btn" id="dn">${t('Listo','Done')}</button>`:`<h3>${t('Tu plan es muy largo para un código','Your plan is too long for a code')}</h3><p class="note">${t('Descarga una copia, envíala a tu teléfono y ábrela en Llevar.','Download a backup, send it to your phone and open it in Take it.')}</p><button class="btn" id="dn">${t('Entendido','Got it')}</button>`;
   d.showModal();$('#dn').onclick=()=>d.close()},
- backup(){S.saved=today();render();const u=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='planner-2027.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),2000)},
+ backup(){S.saved=today();render();const u=URL.createObjectURL(new Blob([JSON.stringify({...S,more})],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='planner-2027.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),2000)},
  restore(){$('#file').click()},
- reset(){confirmBox(t('Se borran tus respuestas y tu progreso en este navegador. No se puede deshacer.','This deletes your answers and progress in this browser. It cannot be undone.'),t('Borrar todo','Delete everything'),()=>{const l=S.lang,m=S.mic;S=blank();S.lang=l;S.mic=m;S.screen='pick';render(1)})}
+ reset(){confirmBox(more.length?t('Se borra este plan y su progreso en este navegador. Tus otros planes se quedan. No se puede deshacer.','This deletes this plan and its progress in this browser. Your other plans stay. It cannot be undone.'):t('Se borran tus respuestas y tu progreso en este navegador. No se puede deshacer.','This deletes your answers and progress in this browser. It cannot be undone.'),t('Borrar todo','Delete everything'),()=>{const l=S.lang,m=S.mic,c=S.langSet,o=more.at(-1);if(o)o.a.goals.push(...waits().map(i=>S.a.goals[i]).slice(0,Math.max(0,MAX-o.a.goals.length)));S=blank();S.lang=l;S.mic=m;S.langSet=c;S.screen='pick';render(1)})}
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b&&!b.disabled){if(b.closest('#dlg'))$('#dlg').close();ACT[b.dataset.act](b.dataset.v,b)}});
 document.addEventListener('input',e=>{const el=e.target;
@@ -694,9 +778,11 @@ document.addEventListener('change',e=>{if(e.target.id==='month'){S.month=e.targe
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&S.screen==='ask'&&e.target.matches('input'))ACT.next()});
 $('#file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
  try{const x=JSON.parse(await f.text());if(!x||x.v!==1||!x.a)throw 0;
-  confirmBox(t('La copia reemplaza el plan que tienes ahora.','The backup replaces your current plan.'),t('Usar la copia','Use the backup'),()=>{S=clean(x);S.screen='plan';S.saved=today();render(1);toast(t('Plan recuperado.','Plan restored.'))})}
+  confirmBox(more.length?t('La copia reemplaza todos los planes que tienes ahora.','The backup replaces all the plans you have now.'):t('La copia reemplaza el plan que tienes ahora.','The backup replaces your current plan.'),t('Usar la copia','Use the backup'),()=>{S=clean(x);more=readMore(x.more);S.screen='plan';S.saved=today();render(1);toast(t('Plan recuperado.','Plan restored.'))})}
  catch{toast(t('Ese archivo no es una copia de este planificador.','That file is not a backup of this planner.'))}});
 addEventListener('beforeprint',buildPrint);
+/* The planner open in two tabs: the one left behind takes the newer plan instead of overwriting it. */
+let quiet=false;addEventListener('storage',e=>{if(e.key===MORE){try{more=readMore(JSON.parse(e.newValue))}catch{}return}if(e.key!==KEY||!e.newValue)return;try{const{screen,step,tab}=S,x=clean(JSON.parse(e.newValue));S={...x,step,screen:screen!=='cover'&&!x.adv.length?'cover':screen==='plan'&&!x.ready?'cover':screen,tab};quiet=true;render()}catch{}finally{quiet=false}});
 let seen=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&today()!==seen){seen=today();render()}});
 render();
 addEventListener('hashchange',readLink);readLink();startHistory();
