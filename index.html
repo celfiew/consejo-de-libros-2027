@@ -64,7 +64,9 @@ main{padding-block:20px 72px}
 .book strong{display:block;font:700 19px/1.15 var(--disp);padding-right:28px}.book small{display:block;color:var(--soft);font-size:14px;margin:3px 0 7px}.book p{font-size:15.5px;line-height:1.4}
 .tick{position:absolute;top:14px;right:14px;width:28px;height:28px;border-radius:50%;background:#f6eaea;display:grid;place-items:center;color:transparent}
 .tick svg{width:16px;height:16px;stroke-width:3.4}[aria-pressed=true]>.tick{background:var(--coral);color:#fff}
-.group{margin-top:34px}
+.group{margin-top:34px}.aims{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:16px 0}
+.aim{display:flex;flex-direction:column;gap:10px;text-align:left;background:#fff;border-radius:22px;padding:20px;position:relative;box-shadow:var(--sh);transition:transform .2s,box-shadow .2s}.aim:hover{transform:translateY(-4px)}.aim[aria-pressed=true]{box-shadow:0 0 0 3px var(--coral),var(--sh);background:#fffaf7}
+.aim strong{font:700 22px/1.15 var(--disp)}.aim small{color:var(--soft);font-size:14px;margin-top:auto}.aim .fan{display:flex;padding-left:4px}.aim .cv{width:46px;margin-right:-8px}
 .bar{position:sticky;bottom:0;background:#fff;box-shadow:0 -8px 30px #5a273514;padding-block:14px;z-index:4}.bar .row{justify-content:space-between}
 .minis{display:flex;align-items:center;gap:12px;font-weight:600}.minis .cv{width:30px;margin-right:-20px;border-radius:2px 4px 4px 2px;box-shadow:0 0 0 2px #fff}.minis span:last-child{margin-left:20px}
 .chip{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:99px;background:#fff;font-weight:600;box-shadow:var(--sh);transition:background .15s}
@@ -117,7 +119,7 @@ input.pen.line{border-bottom:2px solid #ecd6d3}input.pen:focus{box-shadow:0 2px 
 .g66{display:grid;grid-template-columns:repeat(11,1fr);gap:9px}.g66 .day{min-height:0;aspect-ratio:1;border-radius:50%}
 .goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
 .goal{border-radius:26px;padding:24px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;font:700 24px/1.15 var(--disp);overflow-wrap:anywhere;box-shadow:var(--sh)}
-.goal i{font:600 15px Figtree,sans-serif}.goal:nth-child(1){background:var(--coral);color:#fff}.goal:nth-child(2){background:var(--sun)}.goal:nth-child(3){background:#0f6672;color:#fff}
+.goal i{font:600 15px Figtree,sans-serif}.goal:nth-child(3n+2){background:var(--sun)}.goal:nth-child(3n){background:#0f6672;color:#fff}.goal:nth-child(3n+4){background:#823a60;color:#fff}.goal:nth-child(1){background:var(--coral);color:#fff}
 .cyc,.woop{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .cyc div,.woop div{background:#fbf1ee;border-radius:18px;padding:16px;display:grid;gap:6px;align-content:start}.cyc .cur{background:#fff0c9}
 .track{height:8px;border-radius:9px;background:#fff;overflow:hidden;display:block}.track u{display:block;height:100%;width:calc(var(--p,0)*100%);background:var(--coral);border-radius:9px}
@@ -135,7 +137,7 @@ input.pen.line{border-bottom:2px solid #ecd6d3}input.pen:focus{box-shadow:0 2px 
 dialog{border:0;border-radius:28px;padding:30px;max-width:430px;color:var(--ink)}dialog::backdrop{background:#33203f88}
 footer{font-size:14px;color:var(--soft);padding-block:20px 30px}
 #print{display:none}
-@media(max-width:980px){.shelf{grid-template-columns:repeat(2,1fr)}.cols,.council{grid-template-columns:minmax(0,1fr)}.cyc,.woop{grid-template-columns:1fr 1fr}.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.shelf{grid-template-columns:repeat(2,1fr)}.aims{grid-template-columns:minmax(0,1fr)}.cols,.council{grid-template-columns:minmax(0,1fr)}.cyc,.woop{grid-template-columns:1fr 1fr}.three{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){
  .app{display:block}.nav{position:fixed;inset:auto 0 0;top:auto;margin:0;z-index:9;background:#fff;grid-template-columns:repeat(auto-fit,minmax(48px,1fr));gap:0;padding:6px 6px max(8px,env(safe-area-inset-bottom));box-shadow:0 -8px 30px #5a27351f}
  .nav button{flex-direction:column;gap:2px;padding:6px 0;font-size:12.5px;justify-content:center;min-height:54px}.nav [aria-current]{box-shadow:none;background:var(--tint)}
@@ -147,7 +149,7 @@ footer{font-size:14px;color:var(--soft);padding-block:20px 30px}
  header .wrap{min-height:66px}.prog{display:none}.wrap{padding:0 16px}.shelf,.two{grid-template-columns:minmax(0,1fr)}
  .book{grid-template-columns:84px 1fr}.skyline .cv{width:21%}.skyline .cv:nth-child(n+6){display:none}
  .hero{padding:22px;min-height:300px;border-radius:26px;--sz:84px;--sx:70%}.card{padding:20px 18px;border-radius:22px}.days{gap:5px}.g66{grid-template-columns:repeat(6,1fr)}.day{border-radius:12px}
- .act{grid-template-columns:1fr 108px}.act select{padding-inline:12px}.bar .minis .cv{display:none}.minis span:last-child{margin:0}.form .btn{flex:1}.todo{padding:10px 14px}
+ .act{grid-template-columns:1fr 108px}.act select{padding-inline:12px}.bar .minis .cv{display:none}.bar .btn{padding-inline:20px}.minis span:last-child{margin:0}.form .btn{flex:1}.todo{padding:10px 14px}
 }
 @media(max-width:420px){.cyc,.woop{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.pop .box,.day.pop{animation:pop .4s}@keyframes pop{40%{transform:scale(1.25)}}[data-s=ask] .form{animation:in .35s}@keyframes in{from{opacity:0;transform:translateY(10px)}}}
@@ -207,7 +209,7 @@ const ADV=[
  say:['Yo traje una sola idea a la reunión. Era la única que hacía falta.','I brought one idea to the meeting. It was the only one we needed.']},
 {id:'essential',c:'#3a3f55',n:'Essentialism',by:'Greg McKeown',y:2014,
  d:['Menos, pero mejor. Incluye una lista de cosas a las que dices no.','Less but better, with a list of things you say no to.'],
- say:['Yo dejé tus metas en tres como máximo. Quería dos, pero negociamos.','I capped your goals at three. I wanted two, but we negotiated.']},
+ say:['Yo te pregunté a qué le vas a decir no. Hacerlo todo también es una forma de no elegir.','I asked what you will say no to. Doing everything is also a way of not choosing.']},
 {id:'deep',c:'#0b6e75',n:'Deep Work',by:'Cal Newport',y:2016,
  d:['Bloques de trabajo sin distracciones en tu calendario.','Distraction-free work blocks on your calendar.'],
  say:['Yo reservé tus bloques de concentración. El teléfono no está invitado.','I booked your focus blocks. Your phone is not invited.']},
@@ -241,8 +243,11 @@ const merge=(base,x)=>{
   const k=Object.keys(base);
   return k.length?Object.fromEntries(k.map(n=>[n,merge(base[n],x[n])])):{...x}}
  return typeof x===typeof base?x:base};
+/* Goals, actions and the NO list can grow. The cap only protects the page from a damaged file. */
+const MAX=30,newRow=k=>k==='acts'?{t:'',n:3}:'';
 const clean=x=>{
- const s=merge(blank(),x),isD=v=>/^\d{4}-\d\d-\d\d$/.test(v)&&ymd(day(v))===v;
+ const b=blank();for(const k of['goals','acts','no']){const l=x?.a?.[k];if(Array.isArray(l))while(b.a[k].length<Math.min(MAX,l.length))b.a[k].push(newRow(k))}
+ const s=merge(b,x),isD=v=>/^\d{4}-\d\d-\d\d$/.test(v)&&ymd(day(v))===v;
  s.adv=s.adv.filter(i=>A[i]);s.a.areas=s.a.areas.filter(i=>AREAS.some(r=>r[0]===i));
  s.a.dDays=s.a.dDays.filter(n=>Number.isInteger(n)&&n>=0&&n<7);
  s.a.acts.forEach(r=>r.n=Math.min(7,Math.max(1,r.n|0)));
@@ -306,31 +311,39 @@ const cover=()=>`<main class="cover">${scene(1,'cover')}<div class="txt">
 <p class="small" style="color:#5b4564">${t('Gratis y sin cuenta. Tus respuestas se quedan en este navegador.','Free, no account. Your answers stay in this browser.')}</p></div>
 <div class="skyline" aria-hidden="true">${['tiny','deep','atomic','one','woop','essential','twelve','lally','ifthen'].map((id,i)=>cv(id,`--y:${[8,-8,4,-16,0,-10,6,-6,8][i]}px;--r:${[-5,2,-2,1,-1,2,-2,3,5][i]}deg`)).join('')}</div></main>`;
 
+const PACKS=[
+{id:'habit',ids:['atomic','tiny','lally'],n:['Crear un hábito','Build a habit'],d:['Eliges un hábito pequeño, lo unes a algo que ya haces y marcas cada día que lo cumples.','You pick a small habit, attach it to something you already do and tick each day you do it.']},
+{id:'focus',ids:['one','essential','deep'],n:['Enfocarme','Focus'],d:['Defines lo más importante, a qué le dices no y en qué horas trabajas sin distracciones.','You define what matters most, what you say no to and when you work without distractions.']},
+{id:'goal',ids:['twelve','ifthen','woop'],n:['Cumplir una meta','Reach a goal'],d:['Divides el año en ciclos de 12 semanas, mides tu avance y decides qué hacer si algo te frena.','You split the year into 12-week cycles, track your progress and decide what to do if something stops you.']}];
+const packOn=p=>p.ids.every(i=>has(i));
 const card=a=>`<button class="book" id="b-${a.id}" data-act="adv" data-v="${a.id}" aria-pressed="${has(a.id)}">${cv(a.id)}<span><strong>${esc(name(a.id))}</strong><small>${esc(a.by)}${a.id==='woop'?'':', '+a.y}</small><p>${t(...a.d)}</p></span><span class="tick" aria-hidden="true">${ic('ok')}</span></button>`;
-const pick=()=>`<div class="wrap"><main><h2 tabindex="-1">${t('¿Quién se sienta en tu consejo?','Who sits on your council?')}</h2>
-<p class="lead" style="margin:10px 0 20px">${t('Elige los que quieras. Si es tu primera vez, tres es un buen comienzo.','Pick as many as you like. If this is your first time, three is a good start.')}</p>
-<div class="row"><button class="chip" id="p1" data-act="pack" data-v="atomic,tiny,lally">${t('Para crear un hábito','To build a habit')}</button><button class="chip" id="p2" data-act="pack" data-v="one,essential,deep">${t('Para enfocarme','To focus')}</button><button class="chip" id="p3" data-act="pack" data-v="twelve,ifthen,woop">${t('Para cumplir una meta','To reach a goal')}</button><button class="chip" id="p4" data-act="pack" data-v="${ADV.map(a=>a.id)}">${t('Elegir todo el consejo','Choose the whole council')}</button></div>
+const pick=()=>`<div class="wrap"><main><h2 tabindex="-1">${t('Elige a tus consejeros','Choose your advisors')}</h2>
+<p class="lead" style="margin:10px 0 0">${t('Cada consejero es un libro o un estudio que aporta una parte de tu plan.','Each advisor is a book or a study that adds one part to your plan.')}</p>
+<h3 class="group">${t('¿Para qué quieres tu plan?','What do you want your plan for?')}</h3><p class="small">${t('Puedes elegir más de una opción. Activamos los consejeros por ti.','You can choose more than one. We select the advisors for you.')}</p>
+<div class="aims">${PACKS.map(p=>`<button class="aim" id="p-${p.id}" data-act="pack" data-v="${p.id}" aria-pressed="${packOn(p)}"><span class="fan">${p.ids.map((x,i)=>cv(x,`transform:rotate(${(i-1)*5}deg)`)).join('')}</span><strong>${t(...p.n)}</strong><span>${t(...p.d)}</span><small>${p.ids.map(x=>esc(name(x))).join(', ')}</small><span class="tick" aria-hidden="true">${ic('ok')}</span></button>`).join('')}</div>
+<button class="chip" id="p-all" data-act="packall" aria-pressed="${S.adv.length===ADV.length}">${t('Elegir todos','Choose all')}</button>
+<h3 class="group" style="margin-bottom:-14px">${t('O elige uno por uno','Or choose one by one')}</h3>
 <h3 class="group">${t('Libros','Books')}</h3><div class="shelf">${ADV.filter(a=>!a.s).map(card).join('')}</div>
 <h3 class="group">${t('Estudios','Studies')}</h3><div class="shelf">${ADV.filter(a=>a.s).map(card).join('')}</div></main></div>
-<div class="bar"><div class="wrap row"><div class="minis">${ADV.filter(a=>has(a.id)).map(a=>cv(a.id)).join('')}<span>${S.adv.length===1?t('1 elegido','1 chosen'):S.adv.length+t(' elegidos',' chosen')}</span></div><button class="btn" data-act="toask" ${S.adv.length?'':'disabled'}>${t('Continuar','Continue')}</button></div></div>`;
+<div class="bar"><div class="wrap row"><button class="btn alt" data-act="home">${t('Atrás','Back')}</button><div class="minis">${ADV.filter(a=>has(a.id)).map(a=>cv(a.id)).join('')}<span>${S.adv.length===1?t('1 elegido','1 chosen'):S.adv.length+t(' elegidos',' chosen')}</span></div><button class="btn" data-act="toask" ${S.adv.length?'':'disabled'}>${t('Continuar','Continue')}</button></div></div>`;
 
 const steps=()=>{const a=S.a,L=(txt,f)=>`<label>${txt}${f}</label>`,out=[];
- const put=(q,sub,by,html)=>out.push({q,sub,by,html});
- put(t('¿Qué áreas importan más en 2027?','Which areas matter most in 2027?'),t('Elige hasta 3.','Choose up to 3.'),[],
+ const put=(q,sub,by,html)=>out.push({q,sub,by,html}),more=(k,txt)=>a[k].length<MAX?`<div><button class="link" id="add-${k}" data-act="addrow" data-v="${k}">+ ${txt}</button></div>`:'';
+ put(t('¿Qué áreas importan más en 2027?','Which areas matter most in 2027?'),t('Elige todas las que quieras.','Choose as many as you like.'),[],
   `<div class="row">${AREAS.map(r=>`<button class="chip" id="r-${r[0]}" data-act="area" data-v="${r[0]}" aria-pressed="${a.areas.includes(r[0])}">${t(r[1],r[2])}</button>`).join('')}</div>${L(t('¿Qué día empiezas?','What day do you start?'),bind('a.start',a.start,{type:'date'}))}`);
- put(t('¿Qué quieres lograr en 2027?','What do you want to achieve in 2027?'),t('De 1 a 3 metas. La primera es la principal.','1 to 3 goals. The first one is your main goal.'),['essential'],
-  [0,1,2].map(i=>bind('a.goals.'+i,a.goals[i],{aria:t('Meta ','Goal ')+(i+1),ph:[t('Ej.: Publicar 40 videos','E.g. Publish 40 videos'),t('Ej.: Ahorrar para tres meses de gastos','E.g. Save three months of expenses'),t('Opcional','Optional')][i]})).join(''));
+ put(t('¿Qué quieres lograr en 2027?','What do you want to achieve in 2027?'),t('Agrega todas las que necesites. La primera es tu meta principal.','Add as many as you need. The first one is your main goal.'),['essential'],
+  a.goals.map((g,i)=>bind('a.goals.'+i,g,{aria:t('Meta ','Goal ')+(i+1),ph:[t('Ej.: Publicar 40 videos','E.g. Publish 40 videos'),t('Ej.: Ahorrar para tres meses de gastos','E.g. Save three months of expenses')][i]||t('Opcional','Optional')})).join('')+more('goals',t('Agregar otra meta','Add another goal')));
  if(has('atomic'))put(t('¿Quién quieres ser al final de 2027?','Who do you want to be at the end of 2027?'),t('Completa la frase.','Finish the sentence.'),['atomic'],L(t('Soy una persona que…','I am a person who…'),bind('a.ident',a.ident,{ph:t('Ej.: termina lo que empieza','E.g. finishes what they start')})));
  if(has('one'))put(t('¿Cuál es la única cosa que haría más fácil todo lo demás?','What one thing would make everything else easier?'),t('Una sola para todo el año.','Just one for the whole year.'),['one'],bind('a.one',a.one,{aria:'ONE Thing',ph:t('Ej.: Grabar todos los martes','E.g. Record every Tuesday')}));
  put(t('¿Qué vas a hacer cada semana?','What will you do every week?'),t('Acciones que puedas marcar como hechas, y cuántos días por semana.','Actions you can tick off, and how many days a week.'),['twelve'],
-  a.acts.map((x,i)=>`<div class="act">${bind(`a.acts.${i}.t`,x.t,{aria:t('Acción ','Action ')+(i+1),ph:[t('Ej.: Escribir un guion','E.g. Write a script'),t('Ej.: Caminar 30 minutos','E.g. Walk 30 minutes')][i]||t('Opcional','Optional')})}<select id="n-${i}" data-b="a.acts.${i}.n" data-num aria-label="${t('Días por semana, acción ','Days per week, action ')+(i+1)}">${[1,2,3,4,5,6,7].map(n=>`<option value="${n}" ${n===x.n?'selected':''}>${n} ${n>1?t('días','days'):t('día','day')}</option>`).join('')}</select></div>`).join(''));
+  a.acts.map((x,i)=>`<div class="act">${bind(`a.acts.${i}.t`,x.t,{aria:t('Acción ','Action ')+(i+1),ph:[t('Ej.: Escribir un guion','E.g. Write a script'),t('Ej.: Caminar 30 minutos','E.g. Walk 30 minutes')][i]||t('Opcional','Optional')})}<select id="n-${i}" data-b="a.acts.${i}.n" data-num aria-label="${t('Días por semana, acción ','Days per week, action ')+(i+1)}">${[1,2,3,4,5,6,7].map(n=>`<option value="${n}" ${n===x.n?'selected':''}>${n} ${n>1?t('días','days'):t('día','day')}</option>`).join('')}</select></div>`).join('')+more('acts',t('Agregar otra acción','Add another action')));
  if(has('twelve'))put(t('¿Qué termina en cada ciclo?','What gets finished in each cycle?'),t('Doce semanas de trabajo y una para repasar y descansar. Define el primero; los demás pueden esperar.','Twelve weeks of work and one to review and rest. Define the first; the others can wait.'),['twelve'],
   [0,1,2,3].map(i=>L(`${t('Ciclo ','Cycle ')+(i+1)}`,bind('a.cycles.'+i,a.cycles[i],{ph:i?t('Opcional','Optional'):t('Ej.: 10 videos publicados','E.g. 10 published videos')}))).join(''));
  if(has('atomic','tiny','lally','ifthen'))put(t('Diseña un hábito','Design one habit'),t('Pégalo a algo que ya haces todos los días.','Attach it to something you already do every day.'),['atomic','tiny','lally','ifthen'],
   L(t('El hábito que quiero','The habit I want'),bind('a.habit',a.habit,{ph:t('Ej.: Leer todas las noches','E.g. Read every night')}))+L(t('Después de…','After…'),bind('a.anchor',a.anchor,{ph:t('Ej.: cepillarme los dientes','E.g. brushing my teeth')}))+L(t('voy a… (la versión de dos minutos)','I will… (the two-minute version)'),bind('a.mini',a.mini,{ph:t('Ej.: leer una página','E.g. read one page')}))+(has('tiny')?L(t('y lo celebro así','and I celebrate like this'),bind('a.celeb',a.celeb,{ph:t('Ej.: decir "¡eso!" con una sonrisa','E.g. say "yes!" with a smile')})):''));
  if(has('deep'))put(t('¿Cuándo vas a trabajar sin distracciones?','When will you work without distractions?'),t('Reserva los bloques ahora.','Book the blocks now.'),['deep'],
   `<div class="days">${wd().map((n,i)=>`<button class="day" id="dd-${i}" data-act="dday" data-v="${i}" aria-pressed="${a.dDays.includes(i)}">${n}</button>`).join('')}</div><div class="two">${L(t('Hora de inicio','Start time'),bind('a.dTime',a.dTime,{type:'time'}))}${L(t('¿En qué vas a trabajar?','What will you work on?'),bind('a.dTask',a.dTask,{ph:t('Ej.: Editar el video','E.g. Edit the video')}))}</div>`);
- if(has('essential'))put(t('¿A qué le dices no en 2027?','What do you say no to in 2027?'),t('Lo que sacas deja espacio para lo que entra.','What you remove makes room for what matters.'),['essential'],[0,1,2].map(i=>bind('a.no.'+i,a.no[i],{aria:'No '+(i+1),ph:i?t('Opcional','Optional'):t('Ej.: Reuniones sin agenda','E.g. Meetings with no agenda')})).join(''));
+ if(has('essential'))put(t('¿A qué le dices no en 2027?','What do you say no to in 2027?'),t('Lo que sacas deja espacio para lo que entra.','What you remove makes room for what matters.'),['essential'],a.no.map((x,i)=>bind('a.no.'+i,x,{aria:'No '+(i+1),ph:i?t('Opcional','Optional'):t('Ej.: Reuniones sin agenda','E.g. Meetings with no agenda')})).join('')+more('no',t('Agregar otra','Add another')));
  put(t('¿Qué te suele frenar?','What usually stops you?'),t('Mejor saberlo hoy que en febrero.','Better to know today than in February.'),['ifthen','woop'],
   L(t('Mi obstáculo','My obstacle'),bind('a.obst',a.obst,{ph:t('Ej.: Llego cansado del trabajo','E.g. I get home tired from work')}))+(has('ifthen','woop')?L(t('Si eso pasa, entonces voy a…','If that happens, then I will…'),bind('a.then',a.then,{ph:t('Ej.: hacer solo 10 minutos','E.g. do just 10 minutes')})):'')+(has('woop')?L(t('Si logro mi meta principal, lo mejor será…','If I reach my main goal, the best part will be…'),bind('a.outcome',a.outcome,{ph:t('Ej.: trabajar en lo que me gusta','E.g. working on what I love')})):'')+
   `<div class="lab">${t('¿Cuánto tiempo tienes al día para lo importante?','How much time per day do you have for what matters?')}<div class="row">${TIMES.map(r=>`<button class="chip" id="t-${r[0]}" data-act="time" data-v="${r[0]}" aria-pressed="${a.time===r[0]}">${r[1]}</button>`).join('')}</div></div>`);
@@ -500,12 +513,13 @@ const qr=txt=>{
   for(let y=0;y<n;y++)for(let x=0;x<n;x++){dark+=M[y][x];if(x&&y&&M[y][x]===M[y-1][x]&&M[y][x]===M[y][x-1]&&M[y][x]===M[y-1][x-1])s+=3}return s+Math.floor(Math.abs(dark*20-n*n*10)/(n*n))*10};
  let best=0,low=1/0;for(let m=0;m<8;m++){mask(m);format(m);const s=bad();if(s<low){low=s;best=m}mask(m)}mask(best);format(best);return M};
 const qrSvg=M=>{const n=M.length+8;let d='';M.forEach((r,y)=>r.forEach((b,x)=>{if(b)d+=`M${x+4} ${y+4}h1v1h-1z`}));return `<svg class="qr" role="img" aria-label="QR" viewBox="0 0 ${n} ${n}" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h${n}v${n}H0z"/><path fill="#000" d="${d}"/></svg>`};
-/* Each day's ticks become one character, so a whole year stays small. */
-const B64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',KEYS=['h','a0','a1','a2','a3','a4'];
-const packDone=()=>{const ds=Object.keys(S.done).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)&&KEYS.some(k=>S.done[d][k])).sort();if(!ds.length)return['',''];
- let s='';for(let i=0,n=Math.min(800,diff(ds.at(-1),ds[0]));i<=n;i++){const o=S.done[add(ds[0],i)]||{};s+=B64[KEYS.reduce((m,k,j)=>m|(o[k]?1<<j:0),0)]}return[ds[0],s]};
+/* Each day's ticks become one character per 6 items (habit + actions), so a whole year stays small. */
+const B64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_',KEYS=['h',...Array.from({length:MAX},(_,i)=>'a'+i)];
+const packDone=()=>{const ds=Object.keys(S.done).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)&&KEYS.some(k=>S.done[d][k])).sort();if(!ds.length)return['','',1];
+ const w=Math.ceil((1+Math.max(0,...KEYS.map((k,j)=>ds.some(d=>S.done[d][k])?j:0)))/6);
+ let s='';for(let i=0,n=Math.min(800,diff(ds.at(-1),ds[0]));i<=n;i++){const o=S.done[add(ds[0],i)]||{};for(let c=0;c<w;c++)s+=B64[KEYS.slice(c*6,c*6+6).reduce((m,k,j)=>m|(o[k]?1<<j:0),0)]}return[ds[0],s,w]};
 const unpackDone=x=>{const o={};if(!Array.isArray(x)||!/^\d{4}-\d\d-\d\d$/.test(x[0])||typeof x[1]!=='string')return o;
- [...x[1].slice(0,801)].forEach((c,i)=>{const m=B64.indexOf(c);if(m>0){const e=o[add(x[0],i)]={};KEYS.forEach((k,j)=>{if(m>>j&1)e[k]=1})}});return o};
+ const w=Math.min(6,Math.max(1,x[2]|0));[...x[1].slice(0,801*w)].forEach((c,i)=>{const m=B64.indexOf(c);if(m>0){const e=o[add(x[0],i/w|0)]??={};KEYS.slice(i%w*6,i%w*6+6).forEach((k,j)=>{if(m>>j&1)e[k]=1})}});return o};
 const pipe=async(bytes,s)=>new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(s)).arrayBuffer());
 const to64=b=>btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const from64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
@@ -538,16 +552,18 @@ const render=(move)=>{
  moveSun();save()};
 /* The sun and the rings travel from their last position to the new one. */
 const last={},moveSun=()=>document.querySelectorAll('[data-p]').forEach(e=>{const{k,p}=e.dataset;e.style.setProperty('--p',last[k]??0);e.getBoundingClientRect();getComputedStyle(e).top;e.style.setProperty('--p',p);last[k]=p});
-const toggle=(l,v,max=99)=>{const i=l.indexOf(v);if(i>=0)l.splice(i,1);else if(l.length<max)l.push(v);else return false;return true};
+const toggle=(l,v)=>{const i=l.indexOf(v);if(i>=0)l.splice(i,1);else l.push(v)};
 const confirmBox=(txt,yes,fn)=>{const d=$('#dlg');d.className='';d.innerHTML=`<p style="margin-bottom:18px">${txt}</p><div class="row"><button class="btn alt" id="dn">${t('Cancelar','Cancel')}</button><button class="btn" id="dy">${yes}</button></div>`;d.showModal();$('#dn').onclick=()=>d.close();$('#dy').onclick=()=>{d.close();fn()}};
 const ACT={
  home(){S.screen='cover';render(1)},
  lang(v){S.lang=v;render()},
  go(v){S.screen=v==='pick'&&S.ready&&S.adv.length&&!$('.sheet')?'plan':v;render(1)},
  adv(v){toggle(S.adv,v);render()},
- pack(v){S.adv=v.split(',');render()},
+ pack(v){const p=PACKS.find(x=>x.id===v),on=packOn(p);S.adv=S.adv.filter(i=>!p.ids.includes(i));if(!on)S.adv.push(...p.ids);render()},
+ packall(){S.adv=S.adv.length===ADV.length?[]:ADV.map(a=>a.id);render()},
+ addrow(k){const l=S.a[k];if(l.length<MAX)l.push(newRow(k));render();document.getElementById('f-a-'+k+'-'+(l.length-1)+(k==='acts'?'-t':''))?.focus()},
  toask(){S.screen='ask';S.step=0;render(1)},
- area(v){toggle(S.a.areas,v,3)?render():toast(t('Máximo 3 áreas.','3 areas at most.'))},
+ area(v){toggle(S.a.areas,v);render()},
  time(v){S.a.time=+v;render()},
  dday(v){toggle(S.a.dDays,+v);render()},
  back(){if(S.step)S.step--;else S.screen='pick';render(1)},
