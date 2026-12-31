@@ -264,7 +264,7 @@ const ES={atomic:'Hábitos atómicos',tiny:'Hábitos mínimos',twelve:'El año d
 const name=id=>S.lang==='es'&&ES[id]||A[id].n;
 const orig=id=>S.lang==='es'&&ES[id]&&!A[id].s?t('Título original: ','')+A[id].n:'';
 /* Amazon Associates ID, for example 'myname-20'. Empty: plain links, no commission and no notice. */
-const TAG='';
+const TAG='consejolibros-20';
 const shop=id=>'https://www.amazon.com/s?i=stripbooks&k='+encodeURIComponent(name(id)+' '+A[id].by.split(',')[0])+(TAG?'&tag='+TAG:'');
 const shopNote=()=>TAG?`<p class="small">${t('En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.','As an Amazon Associate I earn from qualifying purchases.')}</p>`:'';
 const shopA=(id,cls,html)=>`<a class="${cls}" href="${esc(shop(id))}" target="_blank" rel="noopener${TAG?' sponsored':''}">${html}</a>`;
